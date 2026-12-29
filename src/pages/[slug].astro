@@ -1,0 +1,32 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { base, getArticles, isoDate } from '../articles';
+
+export async function getStaticPaths() {
+  const articles = await getArticles();
+  return articles
+    .filter((article) => !article.data.externalUrl)
+    .map((article) => ({ params: { slug: article.id }, props: { article } }));
+}
+
+const { article } = Astro.props;
+const { title, description, date, updated, topic, canonicalUrl } = article.data;
+const { Content } = await render(article);
+---
+<Base title={`${title}｜Dino Peng`} description={description} type="article" canonical={canonicalUrl}>
+  <article class="article">
+    <header>
+      <h1>{title}</h1>
+      <p class="page-intro">{description}</p>
+      <p class="meta">
+        <time datetime={isoDate(date)}>{isoDate(date).replaceAll('-', '/')}</time>
+        {updated && <span>更新於 <time datetime={isoDate(updated)}>{isoDate(updated).replaceAll('-', '/')}</time></span>}
+        <span>{topic}</span>
+        {canonicalUrl && <a href={canonicalUrl}>原始發表處</a>}
+      </p>
+    </header>
+    <div class="prose"><Content /></div>
+    <p class="back"><a href={base}>所有文章</a></p>
+  </article>
+</Base>

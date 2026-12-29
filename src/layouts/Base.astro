@@ -1,0 +1,56 @@
+---
+import '../styles/global.css';
+import { base } from '../articles';
+
+interface Props {
+  title: string;
+  description: string;
+  type?: 'website' | 'article';
+  canonical?: string;
+  noindex?: boolean;
+}
+
+const { title, description, type = 'website', canonical, noindex = false } = Astro.props;
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const image = 'https://dinopeng.com/assets/og.png';
+---
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#07100f" />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical ?? pageUrl} />}
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={image} />
+    <meta property="og:locale" content="zh_TW" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href={`${base}favicon.png`} />
+    <link rel="alternate" type="application/rss+xml" title="Dino Peng 文章精選" href={`${base}rss.xml`} />
+    <link rel="sitemap" href={`${base}sitemap-index.xml`} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+    <header class="site-header">
+      <a class="brand" href="https://dinopeng.com/">Dino Peng</a>
+      <nav aria-label="主要導覽">
+        <a href={base}>文章</a>
+        <a href="https://dinopeng.com/#gallery">作品</a>
+        <a href="https://dinopeng.com/#designer-profile">簡介</a>
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <span>© Dino Peng</span>
+      <nav aria-label="訂閱與其他平台">
+        <a href="https://medium.com/@dinopeng">Medium</a>
+        <a href={`${base}rss.xml`}>RSS</a>
+      </nav>
+    </footer>
+  </body>
+</html>
