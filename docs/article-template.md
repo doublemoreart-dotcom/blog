@@ -12,8 +12,6 @@ topic: AI
 
 # 以下為選填
 # updated: 2027-01-10
-# externalUrl: https://medium.com/...
-# canonicalUrl: https://medium.com/...
 # draft: true
 ---
 

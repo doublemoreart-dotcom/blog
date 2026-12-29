@@ -6,14 +6,10 @@ Dino Peng 的文章精選，發布於 <https://dinopeng.com/blog/>。使用 Astr
 
 在 `src/content/articles/` 新增一個 Markdown 檔，檔名使用英文小寫與連字號。範本見 [docs/article-template.md](docs/article-template.md)。
 
-| 類型 | 做法 | 結果 |
-|---|---|---|
-| 外部文章 | 填 `externalUrl`，不寫內文 | 列表直接連到原文 |
-| 站內全文 | 不填 `externalUrl`，在下方寫內文 | 產生 `/blog/<檔名>/` |
+每個檔案會產生一個全文頁 `/blog/<檔名>/`。文章與圖片都存放在這個 repo，不依賴其他平台。
 
-- 從精選移除：刪除該檔案。
-- 站內全文發布後不要改檔名，否則舊網址會失效。
-- 全文若已先在別處發表，填 `canonicalUrl` 指向原文。
+- 從精選移除：刪除該檔案與它的圖片。
+- 文章發布後不要改檔名，否則舊網址會失效。
 - `draft: true` 只會讓文章不出現在網站上。這個 repo 是公開的，草稿內容仍看得到。
 
 ## 本機操作
@@ -28,7 +24,7 @@ npm test       # 建置並檢查連結、RSS
 
 ## 結構
 
-- `src/content/articles/`：文章，每篇一個檔案
+- `src/content/articles/`：文章，每篇一個檔案；圖片在 `images/`
 - `src/content.config.ts`：欄位規則與主題清單
 - `src/pages/`：列表、文章頁、404、RSS
 - `src/styles/global.css`：樣式，色彩沿用首頁

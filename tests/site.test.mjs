@@ -23,6 +23,15 @@ test('站內連結與資源都在 /blog/ 底下且存在', () => {
   }
 });
 
+test('頁內錨點都有對應的標題', () => {
+  for (const page of pages) {
+    const html = read(page);
+    for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) {
+      assert.ok(html.includes(`id="${decodeURIComponent(id)}"`), `${page}：找不到 #${decodeURIComponent(id)}`);
+    }
+  }
+});
+
 test('列表與 RSS 收錄相同數量的文章', () => {
   const listed = read('index.html').match(/class="entry"/g)?.length ?? 0;
   const feed = read('rss.xml').match(/<item>/g)?.length ?? 0;

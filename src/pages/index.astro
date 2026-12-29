@@ -16,7 +16,7 @@ for (const article of await getArticles()) {
       <h2 id={`y${year}`}>{year}</h2>
       <ul>
         {articles.map((article) => {
-          const { title, description, date, topic, externalUrl } = article.data;
+          const { title, description, date, topic } = article.data;
           return (
             <li class="entry">
               <h3><a href={hrefOf(article)}>{title}</a></h3>
@@ -24,7 +24,6 @@ for (const article of await getArticles()) {
               <p class="meta">
                 <time datetime={isoDate(date)}>{isoDate(date).slice(5).replace('-', '/')}</time>
                 <span>{topic}</span>
-                {externalUrl && <span>在 {new URL(externalUrl).hostname.endsWith('medium.com') ? 'Medium' : new URL(externalUrl).hostname} 閱讀 <span aria-hidden="true">↗</span></span>}
               </p>
             </li>
           );
