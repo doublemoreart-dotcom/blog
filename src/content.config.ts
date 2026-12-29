@@ -1,8 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-
-export const topics = ['AI', '設計', '社會與商業'] as const;
+import { tagNames, topicNames } from './taxonomy';
 
 const articles = defineCollection({
   // 檔名就是網址；底線開頭的檔案不會發布。
@@ -12,7 +11,8 @@ const articles = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
-    topic: z.enum(topics),
+    topic: z.enum(topicNames),
+    tags: z.array(z.enum(tagNames)).min(1).max(2),
     draft: z.boolean().default(false),
   }),
 });

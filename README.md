@@ -25,7 +25,8 @@ npm test       # 建置並檢查連結、RSS
 ## 結構
 
 - `src/content/articles/`：文章，每篇一個檔案；圖片在 `images/`
-- `src/content.config.ts`：欄位規則與主題清單
-- `src/pages/`：列表、文章頁、404、RSS
+- `src/taxonomy.ts`：分類與標籤清單，以及它們的網址代稱
+- `src/content.config.ts`：欄位規則
+- `src/pages/`：列表、分類頁、標籤頁、文章頁、404、RSS
 - `src/styles/global.css`：樣式，色彩沿用首頁
 - `astro.config.mjs`：`base` 必須與 repo 名稱 `blog` 相同

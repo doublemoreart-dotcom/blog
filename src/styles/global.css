@@ -89,6 +89,13 @@ h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
 }
 .page-intro { max-width: 40em; margin: 1.25rem 0 0; color: var(--muted); font-size: 1.1rem; }
 
+.browse { display: grid; gap: 0.25rem; margin-top: 2rem; }
+.topics, .tags { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.topics a, .tags a { display: inline-flex; min-height: 44px; align-items: center; gap: 0.4em; text-decoration: none; }
+.tags { gap: 0 1.1rem; color: var(--muted); font-size: 0.9rem; }
+.count { color: var(--muted); font-family: var(--mono); font-size: 0.8em; }
+.browse a[aria-current] { color: var(--lime); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em; }
+
 .year {
   display: grid;
   grid-template-columns: 8rem minmax(0, 1fr);
@@ -111,11 +118,14 @@ h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
 /* 整列都可以點，但連結文字只有標題。 */
 .entry h3 a::after { position: absolute; inset: 0; content: ""; }
 .entry h3 a:focus-visible { outline: none; }
-.entry:has(a:focus-visible) { outline: 2px solid var(--lime); outline-offset: 4px; }
+.entry:has(h3 a:focus-visible) { outline: 2px solid var(--lime); outline-offset: 4px; }
 .entry:hover h3 a { color: var(--lime); }
 .entry > p { max-width: 42em; margin: 0.6rem 0 0; color: var(--muted); }
 
 .meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; color: var(--muted); font-size: 0.875rem; }
+.meta a { text-decoration: none; }
+/* 疊在整列連結之上，分類與標籤才點得到。 */
+.entry .meta a { position: relative; z-index: 1; }
 .meta time { font-family: var(--mono); }
 
 .article { max-width: 42rem; margin-inline: auto; }

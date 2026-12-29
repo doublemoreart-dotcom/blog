@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { base, getArticles, isoDate } from '../articles';
+import { base, getArticles, isoDate, tagHref, topicHref } from '../articles';
 
 export async function getStaticPaths() {
   const articles = await getArticles();
@@ -9,7 +9,7 @@ export async function getStaticPaths() {
 }
 
 const { article } = Astro.props;
-const { title, description, date, updated, topic } = article.data;
+const { title, description, date, updated, topic, tags } = article.data;
 const { Content } = await render(article);
 ---
 <Base title={`${title}｜Dino Peng`} description={description} type="article">
@@ -19,7 +19,8 @@ const { Content } = await render(article);
       <p class="meta">
         <time datetime={isoDate(date)}>{isoDate(date).replaceAll('-', '/')}</time>
         {updated && <span>更新於 <time datetime={isoDate(updated)}>{isoDate(updated).replaceAll('-', '/')}</time></span>}
-        <span>{topic}</span>
+        <a href={topicHref(topic)}>{topic}</a>
+        {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
       </p>
     </header>
     <div class="prose"><Content /></div>

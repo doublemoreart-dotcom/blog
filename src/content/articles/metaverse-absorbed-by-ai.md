@@ -2,7 +2,8 @@
 title: "元宇宙死了嗎？不，它只是被 AI 吃掉了"
 description: "幾年前才剛開始參與的「我們」，忽然像做夢一樣快速切換了場景，正透過親身見證市場的殘酷與另一場革命崛起。"
 date: 2026-06-20
-topic: AI
+topic: AI 與科技
+tags: [AI 應用, Web3]
 ---
 
 ![元宇宙死了嗎？不，它只是被 AI 吃掉了](./images/metaverse-absorbed-by-ai-01.png)
