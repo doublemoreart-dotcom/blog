@@ -9,6 +9,6 @@ export async function getArticles(): Promise<Article[]> {
 
 export const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
-export const hrefOf = (article: Article) => article.data.externalUrl ?? `${base}${article.id}/`;
+export const hrefOf = (article: Article) => `${base}${article.id}/`;
 
 export const isoDate = (date: Date) => date.toISOString().slice(0, 10);
