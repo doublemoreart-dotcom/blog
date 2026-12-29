@@ -150,6 +150,8 @@ h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
 .prose :not(pre) > code { padding: 0.1em 0.35em; background: var(--surface); font-size: 0.9em; }
 .prose table { display: block; overflow-x: auto; border-collapse: collapse; }
 .prose th, .prose td { padding: 0.5rem 0.8rem; border: 1px solid var(--line); text-align: left; }
+.prose .gallery p { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 0.75rem; margin: 0; }
+.prose .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.5em; }
 
 .back { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
