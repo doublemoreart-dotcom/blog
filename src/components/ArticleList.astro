@@ -1,0 +1,55 @@
+---
+import { base, getArticles, hrefOf, isoDate, tagHref, topicHref, type Article } from '../articles';
+import { tagNames, topicNames, type Tag, type Topic } from '../taxonomy';
+
+interface Props {
+  topic?: Topic;
+  tag?: Tag;
+}
+
+const { topic, tag } = Astro.props;
+const all = await getArticles();
+const inTopic = (name: Topic) => all.filter(({ data }) => data.topic === name);
+const withTag = (name: Tag) => all.filter(({ data }) => data.tags.includes(name));
+const shown = topic ? inTopic(topic) : tag ? withTag(tag) : all;
+
+const years = new Map<number, Article[]>();
+for (const article of shown) {
+  const year = article.data.date.getUTCFullYear();
+  years.set(year, [...(years.get(year) ?? []), article]);
+}
+---
+<div class="browse">
+  <nav class="topics" aria-label="文章分類">
+    <a href={base} aria-current={!topic && !tag ? 'page' : undefined}>全部 <span class="count">{all.length}</span></a>
+    {topicNames.filter((name) => inTopic(name).length > 0).map((name) => (
+      <a href={topicHref(name)} aria-current={name === topic ? 'page' : undefined}>{name} <span class="count">{inTopic(name).length}</span></a>
+    ))}
+  </nav>
+  <nav class="tags" aria-label="文章標籤">
+    {tagNames.filter((name) => withTag(name).length > 0).map((name) => (
+      <a href={tagHref(name)} aria-current={name === tag ? 'page' : undefined}>#{name}</a>
+    ))}
+  </nav>
+</div>
+{[...years].map(([year, articles]) => (
+  <section class="year" aria-labelledby={`y${year}`}>
+    <h2 id={`y${year}`}>{year}</h2>
+    <ul>
+      {articles.map((article) => {
+        const { title, description, date, topic, tags } = article.data;
+        return (
+          <li class="entry">
+            <h3><a href={hrefOf(article)}>{title}</a></h3>
+            <p>{description}</p>
+            <p class="meta">
+              <time datetime={isoDate(date)}>{isoDate(date).slice(5).replace('-', '/')}</time>
+              <a href={topicHref(topic)}>{topic}</a>
+              {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
+            </p>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+))}

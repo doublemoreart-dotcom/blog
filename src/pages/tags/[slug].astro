@@ -1,0 +1,19 @@
+---
+import { getArticles } from '../../articles';
+import ArticleList from '../../components/ArticleList.astro';
+import Base from '../../layouts/Base.astro';
+import { tags, tagNames } from '../../taxonomy';
+
+export async function getStaticPaths() {
+  const articles = await getArticles();
+  return tagNames
+    .filter((name) => articles.some(({ data }) => data.tags.includes(name)))
+    .map((name) => ({ params: { slug: tags[name] }, props: { name } }));
+}
+
+const { name } = Astro.props;
+---
+<Base title={`#${name}｜文章精選｜Dino Peng`} description={`Dino Peng 的文章精選，標籤：${name}。`}>
+  <h1 class="page-title">#{name}</h1>
+  <ArticleList tag={name} />
+</Base>

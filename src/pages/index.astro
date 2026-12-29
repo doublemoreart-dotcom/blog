@@ -1,34 +1,9 @@
 ---
+import ArticleList from '../components/ArticleList.astro';
 import Base from '../layouts/Base.astro';
-import { getArticles, hrefOf, isoDate, type Article } from '../articles';
-
-const years = new Map<number, Article[]>();
-for (const article of await getArticles()) {
-  const year = article.data.date.getUTCFullYear();
-  years.set(year, [...(years.get(year) ?? []), article]);
-}
 ---
-<Base title="文章精選｜Dino Peng" description="Dino Peng 的文章精選，主題包括 AI、設計、社會與商業。">
+<Base title="文章精選｜Dino Peng" description="Dino Peng 的文章精選，主題包括 AI 與科技、設計、團隊與工作、社會與商業。">
   <h1 class="page-title">文章精選</h1>
-  <p class="page-intro">關於 AI、設計、社會與商業的觀察與筆記。</p>
-  {[...years].map(([year, articles]) => (
-    <section class="year" aria-labelledby={`y${year}`}>
-      <h2 id={`y${year}`}>{year}</h2>
-      <ul>
-        {articles.map((article) => {
-          const { title, description, date, topic } = article.data;
-          return (
-            <li class="entry">
-              <h3><a href={hrefOf(article)}>{title}</a></h3>
-              <p>{description}</p>
-              <p class="meta">
-                <time datetime={isoDate(date)}>{isoDate(date).slice(5).replace('-', '/')}</time>
-                <span>{topic}</span>
-              </p>
-            </li>
-          );
-        })}
-      </ul>
-    </section>
-  ))}
+  <p class="page-intro">關於 AI、設計、團隊、社會與商業的觀察與筆記。</p>
+  <ArticleList />
 </Base>

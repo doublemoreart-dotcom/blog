@@ -32,6 +32,16 @@ test('頁內錨點都有對應的標題', () => {
   }
 });
 
+test('分類加總等於文章總數，且每篇文章都有標籤', () => {
+  const count = (path) => read(path).match(/class="entry"/g)?.length ?? 0;
+  const list = (dir) => pages.filter((page) => page.startsWith(`${dir}/`));
+  const total = count('index.html');
+  assert.equal(list('topics').reduce((sum, page) => sum + count(page), 0), total);
+  assert.ok(list('tags').every((page) => count(page) > 0), '有空的標籤頁');
+  const tagged = new Set(list('tags').flatMap((page) => [...read(page).matchAll(/<h3><a href="([^"]+)"/g)].map(([, url]) => url)));
+  assert.equal(tagged.size, total);
+});
+
 test('列表與 RSS 收錄相同數量的文章', () => {
   const listed = read('index.html').match(/class="entry"/g)?.length ?? 0;
   const feed = read('rss.xml').match(/<item>/g)?.length ?? 0;
