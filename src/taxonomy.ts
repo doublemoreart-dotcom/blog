@@ -16,6 +16,7 @@ export const tags = {
   活動筆記: 'event-notes',
   媒體與內容: 'media-content',
   平台經濟: 'platform-economy',
+  消費與品牌: 'consumer-brands',
   台灣觀察: 'taiwan',
 } as const;
 
