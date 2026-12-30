@@ -100,6 +100,19 @@ test('每篇文章的作者名字都連到簡介', () => {
   }
 });
 
+test('首頁、分類頁與標籤頁都能篩選年份並展開全部標籤', () => {
+  const tagLinks = (html) => [...(html.match(/<nav class="tags"[\s\S]*?<\/nav>/)?.[0] ?? '').matchAll(/href="([^"]+)"/g)].map(([, href]) => href);
+  const all = tagLinks(read('index.html'));
+  for (const page of ['index.html', 'topics/design/index.html', 'tags/web3/index.html']) {
+    const html = read(page);
+    const listed = [...html.matchAll(/class="year" data-year="(\d{4})"/g)].map(([, year]) => year);
+    const options = [...html.matchAll(/<option>(\d{4})<\/option>/g)].map(([, year]) => year);
+    assert.ok(listed.length > 0);
+    assert.deepEqual(options, listed, `${page}：年份選項與列表不符`);
+    assert.deepEqual(tagLinks(html), all, `${page}：標籤不完整`);
+  }
+});
+
 test('搜尋資料涵蓋所有文章，文章都有閱讀時間', () => {
   const home = read('index.html');
   const ids = [...home.matchAll(/class="entry" data-id="([^"]+)"/g)].map(([, id]) => id);

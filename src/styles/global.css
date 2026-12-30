@@ -99,21 +99,35 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .masthead img { width: clamp(3.5rem, 10vw, 6rem); height: auto; border: 1px solid var(--line); border-radius: 50%; }
 .page-intro { max-width: 40em; margin: 1.25rem 0 0; color: var(--muted); font-size: 1.1rem; }
 
-/* 找文章：只有一列。平常是分類與放大鏡，搜尋時換成搜尋框。 */
+/* 找文章：只有一列。平常是分類、年份與放大鏡，搜尋時搜尋框取代分類。 */
 .browse { display: flex; min-height: 44px; align-items: center; justify-content: space-between; gap: 0 1.25rem; margin-top: 2rem; }
-.topics { display: flex; min-width: 0; gap: 0 1.5rem; overflow-x: auto; scrollbar-width: none; }
+.topics { display: flex; flex: 1; min-width: 0; gap: 0 1.5rem; overflow-x: auto; scrollbar-width: none; }
 .topics a { display: inline-flex; flex: none; min-height: 44px; align-items: center; gap: 0.4em; text-decoration: none; }
 .topics a:focus-visible { outline-offset: -2px; }
 .count { color: var(--muted); font-family: var(--mono); font-size: 0.8em; }
 .browse a[aria-current] { color: var(--lime); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em; }
 
+.years {
+  flex: none;
+  height: 44px;
+  padding: 0 1.3rem 0 0;
+  border: 0;
+  appearance: none;
+  background: linear-gradient(45deg, transparent 50%, currentColor 50%) right 6px center / 5px 5px no-repeat, linear-gradient(-45deg, transparent 50%, currentColor 50%) right 1px center / 5px 5px no-repeat;
+  color: var(--paper);
+  font: inherit;
+  cursor: pointer;
+}
+.years option { background: var(--surface); }
+.years:hover, .years:has(option:checked:not([value=""])) { color: var(--lime); }
+.years:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
 .search-open { display: inline-flex; flex: none; width: 44px; height: 44px; align-items: center; justify-content: center; margin-right: -11px; padding: 0; border: 0; background: none; color: var(--paper); cursor: pointer; }
 .search-open:hover { color: var(--lime); }
 .search-open:focus-visible { outline: 2px solid var(--lime); }
 .search-open .icon { width: 24px; height: 24px; }
 .browse:not(.searching) :is(.search, .found, .tags),
 .browse.searching :is(.topics, .search-open) { display: none; }
-.browse.searching { flex-wrap: wrap; }
+.browse.searching { flex-wrap: wrap; justify-content: flex-start; }
 .tags { display: flex; flex-basis: 100%; flex-wrap: wrap; gap: 0 1.1rem; margin-top: 0.5rem; color: var(--muted); font-size: 0.9rem; }
 .tags a { display: inline-flex; min-height: 44px; align-items: center; text-decoration: none; }
 .tags a:hover { color: var(--lime); }
@@ -134,7 +148,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
 }
 .search input::placeholder { color: var(--muted); opacity: 1; }
 .search input:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
-.found { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.found { margin: 0 0 0 auto; color: var(--muted); font-size: 0.9rem; }
 .entry mark { background: none; color: var(--lime); }
 [hidden] { display: none !important; }
 
@@ -301,6 +315,5 @@ h1, h2, h3, h4 { line-height: 1.35; }
   .year, .month { display: block; }
   .year h2 { padding-block: 1rem; }
   .month h3 { padding-block: 0.8rem; }
-  .browse.searching .search { flex: 1 1 100%; }
   .found:not(:empty) { flex-basis: 100%; padding-top: 0.75rem; }
 }
