@@ -12,6 +12,7 @@ export const tags = {
   UX: 'ux',
   視覺設計: 'visual-design',
   藝術: 'art',
+  影視: 'film-tv',
   設計師職涯: 'design-careers',
   設計管理: 'design-management',
   活動筆記: 'event-notes',
