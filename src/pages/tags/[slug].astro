@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 
 const { name } = Astro.props;
 ---
-<Base title={`#${name}｜文章精選｜Dino Peng`} description={`Dino Peng 的文章精選，標籤：${name}。`}>
+<Base title={`#${name}｜Dino's Blog`} description={`Dino Peng 的文章，標籤：${name}。`}>
   <h1 class="page-title">#{name}</h1>
   <ArticleList tag={name} />
 </Base>
