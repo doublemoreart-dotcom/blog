@@ -42,6 +42,8 @@ LV集團除了與 Beeple\
 
 </div>
 
+[iOS 下載處](https://apps.apple.com/us/app/louis-the-game/id1574401807)
+
 ＊Android整體評價偏低，大概太吃效能＋各廠硬體整合差異性不齊，除了很多人異口同聲說，玩起來太暈了之外，後續效應持續觀察。
 
 > Louis Vuitton is issuing its first NFT collection along with, “Louis The Game”. WENEW is proud to partner on LOUIS200 by presenting the NFTs minted from the Louis Vuitton Ethereum wallet. Download the game here: https://louisvuitton.com/eng-us/stories/louis-200#!/videogame
