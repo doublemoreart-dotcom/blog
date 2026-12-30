@@ -92,7 +92,7 @@ test('每篇文章都有下一步可走，圖片都有替代文字，且只有�
   assert.ok(articles.some((slug) => read(`${slug}/index.html`).includes('fetchpriority="high"')), '沒有任何主圖優先載入');
 });
 
-test('搜尋資料涵蓋所有文章，年份與閱讀時間都有顯示', () => {
+test('搜尋資料涵蓋所有文章，文章都有閱讀時間', () => {
   const home = read('index.html');
   const ids = [...home.matchAll(/class="entry" data-id="([^"]+)"/g)].map(([, id]) => id);
   const index = JSON.parse(read('search.json'));
@@ -102,6 +102,4 @@ test('搜尋資料涵蓋所有文章，年份與閱讀時間都有顯示', () =>
     assert.doesNotMatch(text, /https?:\/\/|<\/?[a-z]+[ >]|!\[/, `${id}：搜尋內文殘留網址或標記`);
     assert.match(read(`${id}/index.html`), /約 [1-9]\d* 分鐘/, `${id}：缺少閱讀時間`);
   }
-  const years = [...home.matchAll(/<h2 id="(y\d{4})"/g)].map(([, id]) => id);
-  for (const year of years) assert.ok(home.includes(`href="#${year}"`), `缺少 ${year} 的跳轉連結`);
 });
