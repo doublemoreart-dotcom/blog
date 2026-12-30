@@ -177,10 +177,13 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .return { margin: 0 0 0.75rem; }
 .return a { display: inline-flex; min-height: 44px; align-items: center; gap: 0.6em; color: var(--muted); font-size: 0.95rem; text-decoration: none; }
 .return a:hover { color: var(--lime); }
-.byline { display: flex; align-items: center; gap: 0.8rem; margin-top: 1.5rem; }
+.byline { position: relative; display: flex; align-items: center; gap: 0.8rem; margin-top: 1.5rem; }
 .byline img { border: 1px solid var(--line); border-radius: 50%; }
 .byline p { display: grid; margin: 0; color: var(--muted); font-size: 0.85rem; line-height: 1.5; }
-.byline .author { color: var(--ink); font-size: 0.95rem; font-weight: 650; }
+.byline .author { justify-self: start; color: var(--ink); font-size: 0.95rem; font-weight: 650; text-decoration-color: var(--faint); }
+/* 頭像也屬於同一個連結，不必另外加一個重複的連結。 */
+.byline .author::before { content: ""; position: absolute; left: 0; top: 50%; width: 48px; height: 48px; border-radius: 50%; transform: translateY(-50%); }
+.byline .author:hover { color: var(--lime); text-decoration-color: currentColor; }
 .byline time { font-family: var(--mono); }
 .article .meta { margin: 1rem 0 0; }
 .article .meta a { display: inline-flex; min-height: 32px; align-items: center; }

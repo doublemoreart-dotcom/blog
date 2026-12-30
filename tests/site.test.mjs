@@ -92,6 +92,14 @@ test('每篇文章都有下一步可走，圖片都有替代文字，且只有�
   assert.ok(articles.some((slug) => read(`${slug}/index.html`).includes('fetchpriority="high"')), '沒有任何主圖優先載入');
 });
 
+test('每篇文章的作者名字都連到簡介', () => {
+  const articles = [...read('index.html').matchAll(/<h4><a href="\/blog\/([^"]+)\/"/g)].map(([, slug]) => slug);
+  assert.ok(articles.length > 0);
+  for (const slug of articles) {
+    assert.match(read(`${slug}/index.html`), /<a class="author" href="\/blog\/about\/"/, `${slug}：作者名字沒有連到簡介`);
+  }
+});
+
 test('搜尋資料涵蓋所有文章，文章都有閱讀時間', () => {
   const home = read('index.html');
   const ids = [...home.matchAll(/class="entry" data-id="([^"]+)"/g)].map(([, id]) => id);
