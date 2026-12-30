@@ -15,15 +15,24 @@ const { Content } = await render(article);
 <Base title={`${title}｜Dino Peng`} description={description} type="article">
   <article class="article">
     <header>
+      <p class="return"><a href={base}><span aria-hidden="true">‹</span>所有文章</a></p>
       <h1>{title}</h1>
+      <div class="byline">
+        <img src={`${base}avatar.jpg`} alt="" width="48" height="48" />
+        <p>
+          <span class="author">Dino Peng</span>
+          <time datetime={isoDate(date)}>{isoDate(date).replaceAll('-', '/')}</time>
+          {updated && <span>更新於 <time datetime={isoDate(updated)}>{isoDate(updated).replaceAll('-', '/')}</time></span>}
+        </p>
+      </div>
       <p class="meta">
-        <time datetime={isoDate(date)}>{isoDate(date).replaceAll('-', '/')}</time>
-        {updated && <span>更新於 <time datetime={isoDate(updated)}>{isoDate(updated).replaceAll('-', '/')}</time></span>}
         <a href={topicHref(topic)}>{topic}</a>
         {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
       </p>
     </header>
-    <div class="prose"><Content /></div>
-    <p class="back"><a href={base}>所有文章</a></p>
+    <div class="article-body">
+      <div class="prose"><Content /></div>
+      <p class="back"><a href={base}>所有文章</a></p>
+    </div>
   </article>
 </Base>
