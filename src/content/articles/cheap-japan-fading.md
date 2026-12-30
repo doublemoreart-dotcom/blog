@@ -48,4 +48,8 @@ tags: [台灣觀察]
 
 ---
 
+<div class="sources">
+
 引述來源｜ Financial Times、Bank of Japan、日本財務省／美國財政部 TIC、台灣經濟部國際貿易署。
+
+</div>

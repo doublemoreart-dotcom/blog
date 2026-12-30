@@ -186,7 +186,11 @@ tags: [平台經濟]
 -   [餓了麼、美團、京東齊被約談,市場監管總局要求規範促銷行為 | 鉅亨網 - 大陸政經](<https://news.cnyes.com/news/id/6071176>)
 
 ↓  
+<div class="sources">
+
 ※ 本文內容來源：小翠時政財經
+
+</div>
 
 <iframe class="video" src="https://www.youtube-nocookie.com/embed/3LSFJN5rqaI" title="YouTube 影片" loading="lazy" allowfullscreen></iframe>
 

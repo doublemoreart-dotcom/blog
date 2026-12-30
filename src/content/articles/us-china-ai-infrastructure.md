@@ -62,4 +62,8 @@ AI 不會永遠只活在排行榜裡。它會進入 Coding、客服、金融、�
 
 ---
 
+<div class="sources">
+
 引述來源：Stanford HAI《AI Index Report 2026》；TSMC 美國投資官方公告；Reuters 關於 Amazon × Qualcomm AI 晶片合作、Big Tech 2026 AI 基礎設施支出，以及中國 AI 晶片、算力、開源模型與產業投資的相關報導。
+
+</div>
