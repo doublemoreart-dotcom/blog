@@ -234,6 +234,8 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose th, .prose td { padding: 0.5rem 0.8rem; border: 1px solid var(--line); text-align: left; }
 .prose .gallery p { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 0.75rem; margin: 0; }
 .prose .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+/* 橫式畫面截圖用寬版比例，避免裁掉左右內容。 */
+.prose .gallery.wide img { aspect-ratio: 16 / 9; }
 /* 參考來源：字級最小、顏色最暗，和內文分出層級。 */
 .prose .sources { margin-top: 2.5rem; color: var(--faint); font-size: 0.8125rem; line-height: 1.7; }
 .prose .sources :is(h2, h3) { margin: 1.4em 0 0.4em; color: inherit; font-size: inherit; }
