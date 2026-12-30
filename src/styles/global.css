@@ -197,6 +197,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.5em; }
 
 .about { max-width: 42rem; }
+.about .note { margin-top: 3rem; color: var(--muted); font-size: 0.875rem; }
 
 .back { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 

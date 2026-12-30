@@ -42,7 +42,7 @@ const services = [
   <p>分享<span role="status"></span></p>
   <div class="share-links">
     {services.map(({ name, href, icon }) => (
-      <a href={href} target="_blank" rel="noopener noreferrer" aria-label={`分享到 ${name}（另開視窗）`} title={name}>
+      <a href={href} target="_blank" rel="noopener noreferrer" data-method={name} aria-label={`分享到 ${name}（另開視窗）`} title={name}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon} /></svg>
       </a>
     ))}
@@ -58,6 +58,8 @@ const services = [
 </div>
 
 <script>
+  type Gtag = (command: 'event', name: string, params: Record<string, string>) => void;
+
   for (const share of document.querySelectorAll<HTMLElement>('.share')) {
     const { url = '', title = '' } = share.dataset;
     const status = share.querySelector<HTMLElement>('[role="status"]')!;
@@ -65,11 +67,20 @@ const services = [
     const more = share.querySelector<HTMLButtonElement>('[data-native]');
     let timer = 0;
 
+    // 本機預覽沒有載入 Google Analytics，gtag 不存在時略過。
+    const track = (method: string) =>
+      (window as { gtag?: Gtag }).gtag?.('event', 'share', { method, content_type: 'article', item_id: new URL(url).pathname });
+
+    for (const link of share.querySelectorAll<HTMLAnchorElement>('[data-method]')) {
+      link.addEventListener('click', () => track(link.dataset.method!));
+    }
+
     copy.hidden = !navigator.clipboard;
     copy.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(url);
         status.textContent = '已複製連結';
+        track('複製連結');
       } catch {
         status.textContent = '無法複製，請從網址列複製';
       }
@@ -80,7 +91,7 @@ const services = [
     if (more && 'share' in navigator) {
       more.hidden = false;
       // 使用者關閉分享選單時會拋出錯誤，不需要處理。
-      more.addEventListener('click', () => navigator.share({ title, url }).catch(() => {}));
+      more.addEventListener('click', () => navigator.share({ title, url }).then(() => track('系統分享選單')).catch(() => {}));
     }
   }
 </script>

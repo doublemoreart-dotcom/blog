@@ -63,3 +63,9 @@ test('每篇文章都能分享自己的網址，且分享縮圖存在', () => {
     if (image.startsWith('/blog/')) assert.ok(existsSync(new URL(decodeURIComponent(image.slice(6)), dist)), `${slug}：找不到 ${image}`);
   }
 });
+
+test('每一頁都有 Google Analytics 追蹤碼', () => {
+  for (const page of pages.filter((file) => !/^google[0-9a-f]+\.html$/.test(file))) {
+    assert.equal(read(page).split('"G-58P1G2HS6C"').length, 2, `${page}：追蹤碼應該剛好一組`);
+  }
+});
