@@ -87,6 +87,8 @@ h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
   letter-spacing: -0.03em;
   line-height: 1.1;
 }
+.masthead { display: flex; align-items: center; gap: clamp(0.9rem, 2.5vw, 1.5rem); }
+.masthead img { width: clamp(3.5rem, 10vw, 6rem); height: auto; border: 1px solid var(--line); border-radius: 50%; }
 .page-intro { max-width: 40em; margin: 1.25rem 0 0; color: var(--muted); font-size: 1.1rem; }
 
 .browse { display: grid; gap: 0.25rem; margin-top: 2rem; }
