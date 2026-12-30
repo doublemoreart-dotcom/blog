@@ -13,6 +13,11 @@ interface Props {
 const { title, description, type = 'website', noindex = false, image } = Astro.props;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 const imageUrl = new URL(image ?? '/assets/og.png', Astro.site).href;
+const nav = [
+  { href: base, label: '文章' },
+  { href: `${base}about/`, label: '簡介' },
+];
+const email = 'doublemore.art@gmail.com';
 ---
 <!doctype html>
 <html lang="zh-Hant">
@@ -42,14 +47,12 @@ const imageUrl = new URL(image ?? '/assets/og.png', Astro.site).href;
     <header class="site-header">
       <a class="brand" href="https://dinopeng.com/">Dino Peng</a>
       <nav aria-label="主要導覽">
-        <a href={base}>文章</a>
-        <a href="https://dinopeng.com/#gallery">作品</a>
-        <a href="https://dinopeng.com/#designer-profile">簡介</a>
+        {nav.map(({ href, label }) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined}>{label}</a>)}
       </nav>
     </header>
     <main id="main"><slot /></main>
     <footer class="site-footer">
-      <span>© Dino Peng</span>
+      <p>© Dino Peng<span>歡迎 Email 交流想法：<a href={`mailto:${email}`}>{email}</a></span></p>
       <a href={`${base}rss.xml`}>RSS</a>
     </footer>
   </body>
