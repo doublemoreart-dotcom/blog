@@ -38,7 +38,7 @@ test('分類加總等於文章總數，且每篇文章都有標籤', () => {
   const total = count('index.html');
   assert.equal(list('topics').reduce((sum, page) => sum + count(page), 0), total);
   assert.ok(list('tags').every((page) => count(page) > 0), '有空的標籤頁');
-  const tagged = new Set(list('tags').flatMap((page) => [...read(page).matchAll(/<h3><a href="([^"]+)"/g)].map(([, url]) => url)));
+  const tagged = new Set(list('tags').flatMap((page) => [...read(page).matchAll(/<h4><a href="([^"]+)"/g)].map(([, url]) => url)));
   assert.equal(tagged.size, total);
 });
 

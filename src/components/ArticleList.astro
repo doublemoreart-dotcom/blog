@@ -13,10 +13,13 @@ const inTopic = (name: Topic) => all.filter(({ data }) => data.topic === name);
 const withTag = (name: Tag) => all.filter(({ data }) => data.tags.includes(name));
 const shown = topic ? inTopic(topic) : tag ? withTag(tag) : all;
 
-const years = new Map<number, Article[]>();
+// 先依年份、再依月份分組。
+const years = new Map<string, Map<string, Article[]>>();
 for (const article of shown) {
-  const year = article.data.date.getUTCFullYear();
-  years.set(year, [...(years.get(year) ?? []), article]);
+  const [year, month] = isoDate(article.data.date).split('-');
+  const months = years.get(year) ?? new Map<string, Article[]>();
+  months.set(month, [...(months.get(month) ?? []), article]);
+  years.set(year, months);
 }
 ---
 <div class="browse">
@@ -32,24 +35,31 @@ for (const article of shown) {
     ))}
   </nav>
 </div>
-{[...years].map(([year, articles]) => (
+{[...years].map(([year, months]) => (
   <section class="year" aria-labelledby={`y${year}`}>
     <h2 id={`y${year}`}>{year}</h2>
-    <ul>
-      {articles.map((article) => {
-        const { title, description, date, topic, tags } = article.data;
-        return (
-          <li class="entry">
-            <h3><a href={hrefOf(article)}>{title}</a></h3>
-            <p>{description}</p>
-            <p class="meta">
-              <time datetime={isoDate(date)}>{isoDate(date).slice(5).replace('-', '/')}</time>
-              <a href={topicHref(topic)}>{topic}</a>
-              {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
-            </p>
-          </li>
-        );
-      })}
-    </ul>
+    <div>
+      {[...months].map(([month, articles]) => (
+        <section class="month" aria-labelledby={`y${year}-${month}`}>
+          <h3 id={`y${year}-${month}`}>{Number(month)}月</h3>
+          <ul>
+            {articles.map((article) => {
+              const { title, description, date, topic, tags } = article.data;
+              return (
+                <li class="entry">
+                  <h4><a href={hrefOf(article)}>{title}</a></h4>
+                  <p>{description}</p>
+                  <p class="meta">
+                    <time datetime={isoDate(date)}>{isoDate(date).slice(5).replace('-', '/')}</time>
+                    <a href={topicHref(topic)}>{topic}</a>
+                    {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
+                  </p>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+    </div>
   </section>
 ))}
