@@ -215,6 +215,8 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose h3 { font-size: 1.25rem; }
 .prose a { color: var(--lime); }
 .prose img { display: block; max-width: 100%; height: auto; margin-inline: auto; }
+/* 主圖在並排圖組裡時，整組一起圓角。 */
+.prose img[data-lead], .prose .gallery:has(img[data-lead]) img { border-radius: 8px; }
 .prose figure { margin: 2em 0; }
 .prose figure p { margin: 0; }
 .prose figcaption { margin-top: 0.7rem; color: var(--muted); font-size: 0.875rem; line-height: 1.6; text-align: center; }
