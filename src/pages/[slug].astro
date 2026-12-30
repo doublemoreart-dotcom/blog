@@ -4,7 +4,7 @@ import MoreArticles from '../components/MoreArticles.astro';
 import Prose from '../components/Prose.astro';
 import Share from '../components/Share.astro';
 import Base from '../layouts/Base.astro';
-import { base, coverOf, getArticles, isoDate, tagHref, topicHref } from '../articles';
+import { base, coverOf, getArticles, isoDate, readingMinutes, tagHref, topicHref } from '../articles';
 
 export async function getStaticPaths() {
   const articles = await getArticles();
@@ -25,7 +25,7 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
         <img src={`${base}avatar.jpg`} alt="" width="48" height="48" />
         <p>
           <span class="author">Dino Peng</span>
-          <time datetime={isoDate(date)}>{isoDate(date).replaceAll('-', '/')}</time>
+          <span><time datetime={isoDate(date)}>{isoDate(date).replaceAll('-', '/')}</time>・約 {readingMinutes(article)} 分鐘</span>
           {updated && <span>更新於 <time datetime={isoDate(updated)}>{isoDate(updated).replaceAll('-', '/')}</time></span>}
         </p>
       </div>

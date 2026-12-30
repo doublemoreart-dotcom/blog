@@ -1,0 +1,74 @@
+---
+import { base } from '../articles';
+---
+<search class="search" data-index={`${base}search.json`}>
+  <label for="q">搜尋文章</label>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m20 20-4.5-4.5M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z" /></svg>
+  <input id="q" type="search" placeholder="搜尋標題、標籤或內文" enterkeyhint="search" />
+</search>
+<p class="found" role="status"></p>
+<noscript><style is:inline>.search, .found { display: none; }</style></noscript>
+
+<script>
+  const search = document.querySelector<HTMLElement>('.search')!;
+  const input = search.querySelector('input')!;
+  const status = document.querySelector<HTMLElement>('.found')!;
+  // 全形英數視同半形。逐字轉換、長度不變，摘錄才能對回原文的位置。
+  const normalize = (text: string) =>
+    text.replace(/[\uFF01-\uFF5E]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 0xfee0)).toLowerCase();
+
+  const entries = [...document.querySelectorAll<HTMLElement>('.entry')].map((element) => {
+    const summary = element.querySelector<HTMLElement>('h4 + p')!;
+    return { element, summary, description: summary.textContent!, listed: normalize(element.textContent!), id: element.dataset.id!, body: '', text: '' };
+  });
+  const groups = [...document.querySelectorAll<HTMLElement>('.month, .year')];
+  const years = document.querySelector<HTMLElement>('.years');
+
+  // 內文等到要搜尋時才下載；下載前或失敗時，仍可搜尋標題、摘要與標籤。
+  let loading: Promise<void> | undefined;
+  let ready = false;
+  const load = () =>
+    (loading ??= fetch(search.dataset.index!)
+      .then((response) => (response.ok ? response.json() : Promise.reject(response.status)))
+      .then((index: Record<string, string>) => {
+        for (const entry of entries) {
+          entry.body = index[entry.id] ?? '';
+          entry.text = normalize(entry.body);
+        }
+      })
+      .catch(() => { loading = undefined; })
+      .finally(() => { ready = true; update(); }));
+
+  /** 只在內文找到時，用前後文取代摘要，讓讀者知道為什麼出現這一篇。 */
+  function summarize({ summary, description, listed, body, text }: (typeof entries)[number], words: string[]) {
+    const word = words.find((item) => !listed.includes(item));
+    const at = word ? text.indexOf(word) : -1;
+    if (!word || at < 0) return void (summary.textContent = description);
+    const mark = document.createElement('mark');
+    mark.textContent = body.slice(at, at + word.length);
+    const start = Math.max(0, at - 24);
+    summary.replaceChildren(start > 0 ? '…' : '', body.slice(start, at), mark, `${body.slice(at + word.length, at + word.length + 48)}…`);
+  }
+
+  function update() {
+    const words = normalize(input.value).split(/\s+/).filter(Boolean);
+    let found = 0;
+    for (const entry of entries) {
+      const match = words.every((word) => entry.listed.includes(word) || entry.text.includes(word));
+      entry.element.hidden = !match;
+      if (match) found += 1;
+      summarize(entry, match ? words : []);
+    }
+    for (const group of groups) group.hidden = !group.querySelector('.entry:not([hidden])');
+    // 搜尋時，年份跳轉的位置改為顯示篇數。
+    if (years) years.hidden = words.length > 0;
+    status.textContent = !words.length ? '' : !ready ? '搜尋中…' : found ? `找到 ${found} 篇` : '找不到相關文章，試試較短的關鍵字';
+  }
+
+  input.addEventListener('focus', load, { once: true });
+  input.addEventListener('input', () => { load(); update(); });
+  // 手機鍵盤按「搜尋」後收起鍵盤，讓結果露出來。
+  input.addEventListener('keydown', (event) => { if (event.key === 'Enter' && !event.isComposing) input.blur(); });
+  // 從文章按「上一頁」回來時，瀏覽器會還原關鍵字，這裡還原結果。
+  addEventListener('pageshow', () => { if (input.value) { load(); update(); } });
+</script>

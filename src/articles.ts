@@ -30,3 +30,24 @@ export function relatedTo(article: Article, others: Article[], limit = 3): Artic
     .sort((a, b) => score(b) - score(a) || distance(a) - distance(b))
     .slice(0, limit);
 }
+
+/** 內文的純文字：去掉圖片、網址與排版符號，供搜尋與估算閱讀時間使用。 */
+export const plainText = (article: Article) =>
+  (article.body ?? '')
+    .replace(/<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g, ' ')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\]\(<[^>]*>\)|\]\([^)]*\)/g, ' ')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/https?:\/\/[^\s)>\]]+/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\\(?=\s)|\\(?=[^\w\s])|[*_`[\]]|^\s*(?:#{1,6}|>|-|\d+\.)\s+/gm, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+/** 估算閱讀分鐘數：中文每分鐘約 400 字，英文每分鐘約 220 字。 */
+export function readingMinutes(article: Article): number {
+  const text = plainText(article);
+  const han = text.match(/\p{Script=Han}/gu)?.length ?? 0;
+  const words = text.match(/[A-Za-z0-9]+/g)?.length ?? 0;
+  return Math.max(1, Math.round(han / 400 + words / 220));
+}

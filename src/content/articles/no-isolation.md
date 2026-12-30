@@ -7,7 +7,7 @@ tags: [UX]
 ---
 
 北歐新創產品\
-https://www.noisolation.com/\
+<https://www.noisolation.com/>\
 No Isolation 於2015創立於挪威，是今年 Oslo Innovation Week 中 The 2020 award 的獲獎公司。
 
 ---
