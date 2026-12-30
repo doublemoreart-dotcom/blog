@@ -1,9 +1,13 @@
 ---
 import ArticleList from '../components/ArticleList.astro';
 import Base from '../layouts/Base.astro';
+import { base } from '../articles';
 ---
 <Base title="Dino's Blog" description="Dino Peng 的文章，主題包括 AI 與科技、設計、團隊與工作、社會與商業。">
-  <h1 class="page-title">Dino's Blog</h1>
+  <div class="masthead">
+    <img src={`${base}avatar.jpg`} alt="" width="240" height="240" />
+    <h1 class="page-title">Dino's Blog</h1>
+  </div>
   <p class="page-intro">關於 AI、設計、團隊、社會與商業的觀察與筆記。</p>
   <ArticleList />
 </Base>
