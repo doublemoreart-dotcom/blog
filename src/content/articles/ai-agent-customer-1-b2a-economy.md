@@ -1,5 +1,6 @@
 ---
 title: "當 AI Agent 成為產品的客戶，UI/UX 還在為誰設計？（一）B2A 經濟正在形成"
+listTitle: "B2A 經濟正在形成｜當 AI Agent 成為產品的客戶（一）"
 description: "過去 UI/UX 研究人如何使用產品，接下來還需要研究 AI 如何代表人使用產品。"
 date: 2026-11-25
 topic: 設計
@@ -84,9 +85,18 @@ B2A 經濟正在改變企業的服務對象、產品分發與價值交換方式�
 
 ---
 
+<div class="sources">
+
 參考來源
 
-a16z《Building Search for AI Agents with Exa CEO Will Bryk》（2026年6月6日）、《Welcome to the B2A Economy》（2026年11月10日）、《Welcome to the B2A Economy: How Agents Buy》（2026年11月23日）；The Prompting Company 代理任務實驗、Shopify、Vercel 平台統計數據。
+- a16z
+  - 《Building Search for AI Agents with Exa CEO Will Bryk》（2026年6月6日）
+  - 《Welcome to the B2A Economy》（2026年11月10日）
+  - 《Welcome to the B2A Economy: How Agents Buy》（2026年11月23日）
+- The Prompting Company 代理任務實驗
+- Shopify、Vercel 平台統計數據
+
+</div>
 
 ---
 

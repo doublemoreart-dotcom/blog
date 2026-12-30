@@ -1,5 +1,5 @@
 ---
-import { getArticles, hrefOf, relatedTo, type Article } from '../articles';
+import { getArticles, hrefOf, listTitle, relatedTo, type Article } from '../articles';
 
 interface Props {
   article: Article;
@@ -15,13 +15,13 @@ const related = relatedTo(article, all.filter((other) => other !== newer && othe
 ---
 <nav class="more" aria-label="更多文章">
   <div class="pager">
-    {older && <a href={hrefOf(older)}><span>上一篇</span>{older.data.title}</a>}
-    {newer && <a class="newer" href={hrefOf(newer)}><span>下一篇</span>{newer.data.title}</a>}
+    {older && <a href={hrefOf(older)}><span>上一篇</span>{listTitle(older)}</a>}
+    {newer && <a class="newer" href={hrefOf(newer)}><span>下一篇</span>{listTitle(newer)}</a>}
   </div>
   <section>
     <h2>相關文章</h2>
     <ul>
-      {related.map((other) => <li><a href={hrefOf(other)}>{other.data.title}</a></li>)}
+      {related.map((other) => <li><a href={hrefOf(other)}>{listTitle(other)}</a></li>)}
     </ul>
   </section>
 </nav>

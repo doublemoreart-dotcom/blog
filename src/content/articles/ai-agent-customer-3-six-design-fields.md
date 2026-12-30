@@ -1,5 +1,6 @@
 ---
 title: "當 AI Agent 成為產品的客戶，UI/UX 還在為誰設計？（三）UI/UX 的六個設計領域正在重新定義"
+listTitle: "UI/UX 的六個設計領域正在重新定義｜當 AI Agent 成為產品的客戶（三）"
 description: "這不只是設計工具的演進，而是設計方法、交付成果與品質標準的重新定義。"
 date: 2026-12-03
 topic: 設計
@@ -100,9 +101,20 @@ AI Agent 帶給 UI/UX 更深層的改變，是設計開始從產品的交付過�
 
 ---
 
+<div class="sources">
+
 參考來源
 
-a16z《Welcome to the B2A Economy: How Agents Buy》（2026/11/23）、《Winning the Relay Race: Long-Running Agents in High-Value Customer Journeys》（2026/10/14）、《You Are Not a Model. Don’t Price per Token.》（2026/8/27）、《Knowing When to Stop: The Art of Making a Loop Converge》（2026/8/6）、《Can Agents Use a Computer Yet? We’ve Got the Data》（2026/8/10）。本文六個設計領域的延伸架構為綜合研究推演。
+- a16z
+  - 《Welcome to the B2A Economy: How Agents Buy》（2026/11/23）
+  - 《Winning the Relay Race: Long-Running Agents in High-Value Customer Journeys》（2026/10/14）
+  - 《You Are Not a Model. Don’t Price per Token.》（2026/8/27）
+  - 《Knowing When to Stop: The Art of Making a Loop Converge》（2026/8/6）
+  - 《Can Agents Use a Computer Yet? We’ve Got the Data》（2026/8/10）
+
+本文六個設計領域的延伸架構為綜合研究推演。
+
+</div>
 
 ---
 

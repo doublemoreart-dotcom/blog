@@ -1,5 +1,5 @@
 ---
-title: "工作筆記-#IDEOCoLab"
+title: "工作筆記：IDEO CoLab"
 description: "我們的思維大多停留在解決現有資源與看得見的問題，對於數位化的聯想與創造，我們仍是匱乏的。"
 date: 2021-06-20
 topic: AI 與科技

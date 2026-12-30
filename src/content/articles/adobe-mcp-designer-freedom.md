@@ -56,9 +56,15 @@ Adobe MCP 讓部分製作工作具備自動化的條件，也讓設計產業面�
 
 ---
 
+<div class="sources">
+
 參考來源
 
-Adobe MAX 2026 官方公告、Adobe Illustrator MCP 技術文件、The Next Web｜Adobe MCP 展示報導（2026年11月）。
+- Adobe MAX 2026 官方公告
+- Adobe Illustrator MCP 技術文件
+- The Next Web｜Adobe MCP 展示報導（2026年11月）
+
+</div>
 
 ---
 

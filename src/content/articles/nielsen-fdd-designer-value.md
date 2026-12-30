@@ -90,6 +90,13 @@ Nielsen 的 FDD 論述提醒我們，當設計的執行工作逐漸被重新分�
 
 ---
 
+<div class="sources">
+
 參考來源
 
-Jakob Nielsen〈Forward Deployed Designers: From FDE to FDD〉（2026/05/28）；Figma《2026 AI Report》；Figma Workflow Lab（2026/11/04）；Adobe Creative Cloud 官方公告（2026/11/10）。
+- Jakob Nielsen〈Forward Deployed Designers: From FDE to FDD〉（2026/05/28）
+- Figma《2026 AI Report》
+- Figma Workflow Lab（2026/11/04）
+- Adobe Creative Cloud 官方公告（2026/11/10）
+
+</div>

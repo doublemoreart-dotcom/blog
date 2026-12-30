@@ -70,6 +70,15 @@ AI Bot 正在降低設計工作的執行門檻，但設計師的專業升級，�
 
 ---
 
+<div class="sources">
+
 參考來源
 
-Figma《State of the Designer 2026》、Designer Fund 與 Foundation Capital《AI in Design Report 2026》、Stack Overflow《2026 Developer Survey》及 Gartner《AI Inference Costs Per Agentic Workflow》相關研究。數據分別涉及設計師使用經驗、跨職能工作、技術工作者對 AI 的信任及代理成本預測，不應直接視為所有設計團隊的實際表現。
+- Figma《State of the Designer 2026》
+- Designer Fund 與 Foundation Capital《AI in Design Report 2026》
+- Stack Overflow《2026 Developer Survey》
+- Gartner《AI Inference Costs Per Agentic Workflow》相關研究
+
+數據分別涉及設計師使用經驗、跨職能工作、技術工作者對 AI 的信任及代理成本預測，不應直接視為所有設計團隊的實際表現。
+
+</div>

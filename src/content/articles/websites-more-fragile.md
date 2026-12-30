@@ -50,6 +50,15 @@ PHP2Shell 不代表 PHP 從此不安全，也不意味著 AI 必然帶來更多�
 
 ---
 
+<div class="sources">
+
 參考資料
 
-PHP 官方安全公告、Wiz Research、W3Techs、PHP Foundation（2026 年 10 月）。
+- PHP 官方安全公告
+- Wiz Research
+- W3Techs
+- PHP Foundation
+
+2026 年 10 月。
+
+</div>

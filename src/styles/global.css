@@ -227,6 +227,11 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose th, .prose td { padding: 0.5rem 0.8rem; border: 1px solid var(--line); text-align: left; }
 .prose .gallery p { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 0.75rem; margin: 0; }
 .prose .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+/* 參考資料：一行一筆，字級比內文小。 */
+.prose .sources { margin-top: 2.5em; color: var(--muted); font-size: 0.9rem; line-height: 1.7; }
+.prose .sources p { margin: 0 0 0.6em; }
+.prose .sources ul { margin: 0 0 0.8em; padding-left: 1.25em; }
+.prose .sources li + li, .prose .sources li ul { margin: 0.2em 0 0; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.5em; }
 
 /* 文末只有一條線：手機版在分享上方，寬螢幕在這一區上方。其餘用留白與字重區分。 */

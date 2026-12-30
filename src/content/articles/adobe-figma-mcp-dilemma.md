@@ -74,9 +74,19 @@ MCP 讓工具開始聽懂指令，下一階段的挑戰，是讓設計系統真�
 
 ---
 
+<div class="sources">
+
 參考來源
 
-Adobe MAX 2026 官方公告、Adobe Illustrator MCP 技術文件、Figma MCP 官方文件、Figma Write to Canvas、Figma Code Connect（2026年11月查閱）。
+- Adobe MAX 2026 官方公告
+- Adobe Illustrator MCP 技術文件
+- Figma MCP 官方文件
+- Figma Write to Canvas
+- Figma Code Connect
+
+2026年11月查閱。
+
+</div>
 
 ---
 
