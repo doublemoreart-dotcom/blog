@@ -144,6 +144,29 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .article .meta { margin: 1rem 0 0; }
 .article .meta a { display: inline-flex; min-height: 32px; align-items: center; }
 
+.share p { margin: 0; color: var(--muted); font-size: 0.875rem; }
+.share [role="status"] { margin-left: 0.8em; color: var(--lime); }
+.share-links { display: flex; flex-wrap: wrap; margin-left: -12px; }
+.share a, .share button {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--paper);
+  cursor: pointer;
+}
+.share [hidden] { display: none; }
+.share a:hover, .share button:hover { color: var(--lime); }
+.share button:focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; }
+.share svg { width: 20px; height: 20px; fill: currentColor; }
+.share svg.stroke { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.article > header .share { display: none; }
+.article-body .share { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+
 .prose { margin-top: 2.5rem; color: var(--paper); font-size: 1.0625rem; line-height: 1.9; }
 .prose > * { margin-block: 0 1.4em; }
 .prose > :first-child { margin-top: 0; }
@@ -185,6 +208,9 @@ h1, h2, h3, h4 { line-height: 1.35; }
 /* 視窗太矮時不固定，避免左欄下半部看不到。 */
 @media (min-width: 960px) and (min-height: 640px) {
   .article > header { position: sticky; top: 2rem; }
+  /* 左欄一直看得到分享按鈕，文末就不重複。 */
+  .article > header .share { display: block; margin-top: 1.5rem; }
+  .article-body .share { display: none; }
 }
 
 @media (max-width: 700px) {

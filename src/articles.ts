@@ -16,3 +16,6 @@ export const topicHref = (topic: Topic) => `${base}topics/${topics[topic]}/`;
 export const tagHref = (tag: Tag) => `${base}tags/${tags[tag]}/`;
 
 export const isoDate = (date: Date) => date.toISOString().slice(0, 10);
+
+/** 文章第一張圖的檔名，用來產生分享縮圖。 */
+export const coverOf = (article: Article) => article.body?.match(/\.\/images\/([^)"'\s]+)/)?.[1];
