@@ -1,6 +1,8 @@
 ---
 // 開頭主圖一進頁面就看得到，改為優先載入；其餘圖片維持捲到才載入。
-const html = await Astro.slots.render('default');
+const source = await Astro.slots.render('default');
+// 第一張圖就是主圖，加上標記供樣式使用。
+const html = source.replace('<img', '<img data-lead');
 const start = html.indexOf('<img');
 const intro = html.slice(0, start).replace(/<[^>]*>|\s/g, '');
 // 前言太長時，圖片不在第一個畫面內，不需要搶先載入。
