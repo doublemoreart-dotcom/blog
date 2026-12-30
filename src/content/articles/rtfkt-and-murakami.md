@@ -3,7 +3,7 @@ title: "RTFKT 與村上隆：3D 不是 IP"
 description: "對於大多數的終端用戶而言，NFT 要如何與人們生活共存，我們的確需要多點想像力。"
 date: 2022-09-06
 topic: AI 與科技
-tags: [Web3, 消費與品牌]
+tags: [Web3, 藝術]
 ---
 
 ![簡報頁：左為村上隆的實體雕塑，右為 CloneX 虛擬角色，標示從實體到虛擬](./images/rtfkt-and-murakami-01.jpg)
