@@ -6,6 +6,14 @@ topic: 設計
 tags: [視覺設計]
 ---
 
+<figure>
+
+![2018 年 PAX West 展場的 Discord 攤位，招牌為改版前的舊標誌](./images/discord-rebrand-01.jpg)
+
+<figcaption>2018 年 PAX West 的 Discord 攤位，當時仍使用改版前的舊標誌。照片：<a href="https://commons.wikimedia.org/wiki/File:Discord_booth_(43507601795).jpg">Gage Skidmore</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant">CC BY-SA 2.0</a>，已縮小尺寸</figcaption>
+
+</figure>
+
 台灣不易接觸到的類型 —— 大型社群平台的品牌改版
 
 ## 故事
