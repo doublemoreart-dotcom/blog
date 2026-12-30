@@ -14,7 +14,7 @@ tags: [AI 應用, Web3]
 
 <figure>
 
-![](./images/metaverse-absorbed-by-ai-02.jpg)
+![電影《一級玩家》海報，主角戴著 VR 頭戴裝置](./images/metaverse-absorbed-by-ai-02.jpg)
 
 <figcaption>
 

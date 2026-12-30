@@ -6,7 +6,7 @@ topic: 設計
 tags: [設計師職涯]
 ---
 
-![](./images/design-thoughts-2021-01.jpg)
+![透過水晶球放大的 EchoX 標誌](./images/design-thoughts-2021-01.jpg)
 
 ❶\
 設計，重點不是你做了什麼？\

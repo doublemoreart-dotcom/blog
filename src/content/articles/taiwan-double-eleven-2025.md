@@ -17,7 +17,7 @@ tags: [台灣觀察, 平台經濟]
 
 <figure>
 
-![](./images/taiwan-double-eleven-2025-01.png)
+![Google 搜尋趨勢：台灣過去 30 天，蝦皮與 momo 的搜尋熱度最高，並在雙 11 前後達到高峰](./images/taiwan-double-eleven-2025-01.png)
 
 <figcaption>
 
@@ -47,7 +47,7 @@ tags: [台灣觀察, 平台經濟]
 
 <figcaption>
 
-[直播電商成長迅猛 賣貨模式重塑零售生態](<https://money.udn.com/money/story/5612/8791959>)
+直播電商成長迅猛 賣貨模式重塑零售生態（連結已失效）
 
 </figcaption>
 </figure>
@@ -91,7 +91,7 @@ tags: [台灣觀察, 平台經濟]
 -   整體而言，雙十一仍是台灣電商的年度盛事，但它不再是單純的「價格節」。
 -   在蝦皮的使用黏性、momo 的品牌合作、PChome 的調整期，以及 Coupang 的速度挑戰之間，台灣的電商生態正朝「信任與體驗」重新洗牌。
 
-[雙11購物節在「氣氛冷淡」中落幕 理性消費成主流 熱情不如往年 | 大陸政經 | 兩岸 | 經濟日報](<https://money.udn.com/money/story/5603/9135304>)
+雙11購物節在「氣氛冷淡」中落幕 理性消費成主流 熱情不如往年 | 大陸政經 | 兩岸 | 經濟日報（連結已失效）
 
 <figure>
 

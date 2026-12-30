@@ -6,7 +6,7 @@ topic: 團隊與工作
 tags: [設計管理, 活動筆記]
 ---
 
-![](./images/lcg-design-sharing-2021-01.png)
+![設計團隊主視覺：虎紋圖樣的「虎」字，中間寫著「大虎過癮」](./images/lcg-design-sharing-2021-01.png)
 
 #起因\
 近幾年的職涯中，一直不斷地思考有限的時間內，如何槓桿資源的連結，怎麼做比較好？如果不做也是一種選項？
@@ -69,22 +69,22 @@ tags: [設計管理, 活動筆記]
 數位廣告行銷&amp;GA — 大四\
 UX提案解密 — Rock
 
-![](./images/lcg-design-sharing-2021-02.jpg)
+![三人在 LeadBest 標誌牆前合影，中間的人拿著紅色海報](./images/lcg-design-sharing-2021-02.jpg)
 
-![](./images/lcg-design-sharing-2021-03.jpg)
+![七人在畫滿插圖的白板前合影](./images/lcg-design-sharing-2021-03.jpg)
 
-![](./images/lcg-design-sharing-2021-04.jpg)
+![五人戴著口罩，在畫滿插圖的白板前合影](./images/lcg-design-sharing-2021-04.jpg)
 
-![](./images/lcg-design-sharing-2021-05.jpg)
+![七人在標誌牆前合影，其中兩人拿著海報](./images/lcg-design-sharing-2021-05.jpg)
 
-![](./images/lcg-design-sharing-2021-06.jpg)
+![六人在標誌牆前合影，蹲著的人舉起兩張海報](./images/lcg-design-sharing-2021-06.jpg)
 
-![](./images/lcg-design-sharing-2021-07.jpg)
+![六人在標誌牆前合影，中間兩人拿著海報](./images/lcg-design-sharing-2021-07.jpg)
 
-![](./images/lcg-design-sharing-2021-08.jpg)
+![八人在標誌牆前合影，左側有橘色 X 造型裝置](./images/lcg-design-sharing-2021-08.jpg)
 
-![](./images/lcg-design-sharing-2021-09.jpg)
+![五人在標誌牆前合影，其中一人坐在高腳椅上](./images/lcg-design-sharing-2021-09.jpg)
 
-![](./images/lcg-design-sharing-2021-10.jpg)
+![六人在標誌牆前並肩合影](./images/lcg-design-sharing-2021-10.jpg)
 
-![](./images/lcg-design-sharing-2021-11.jpg)
+![六人在標誌牆前合影，中間兩人拿著海報，前方兩人席地而坐或蹲下](./images/lcg-design-sharing-2021-11.jpg)

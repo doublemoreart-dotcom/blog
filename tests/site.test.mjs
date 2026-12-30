@@ -69,3 +69,21 @@ test('每一頁都有 Google Analytics 追蹤碼', () => {
     assert.equal(read(page).split('"G-58P1G2HS6C"').length, 2, `${page}：追蹤碼應該剛好一組`);
   }
 });
+
+test('每篇文章都有下一步可走，圖片都有替代文字，且只有第一張圖優先載入', () => {
+  const articles = [...read('index.html').matchAll(/<h4><a href="\/blog\/([^"]+)\/"/g)].map(([, slug]) => slug);
+  articles.forEach((slug, index) => {
+    const html = read(`${slug}/index.html`);
+    const more = html.slice(html.indexOf('<nav class="more"'));
+    if (index > 0) assert.ok(more.includes(`class="newer" href="/blog/${articles[index - 1]}/"`), `${slug}：缺少下一篇`);
+    if (index < articles.length - 1) assert.ok(more.includes(`href="/blog/${articles[index + 1]}/"`), `${slug}：缺少上一篇`);
+    const related = more.match(/<li><a href="[^"]+"/g) ?? [];
+    assert.equal(related.length, 3, `${slug}：相關文章應有 3 篇`);
+    assert.ok(related.every((link) => !link.includes(`/blog/${slug}/"`)), `${slug}：相關文章包含自己`);
+
+    const images = html.slice(html.indexOf('class="prose"')).match(/<img[^>]*>/g) ?? [];
+    for (const image of images) assert.match(image, /alt="[^"]+"/, `${slug}：圖片缺少替代文字`);
+    assert.ok(images.slice(1).every((image) => image.includes('loading="lazy"')), `${slug}：後面的圖片不該優先載入`);
+  });
+  assert.ok(articles.some((slug) => read(`${slug}/index.html`).includes('fetchpriority="high"')), '沒有任何主圖優先載入');
+});

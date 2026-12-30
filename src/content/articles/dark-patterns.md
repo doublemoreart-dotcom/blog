@@ -44,7 +44,7 @@ UX 不再只是設計「好用」的體驗，而是設計「捨不得關掉」�
 
 ## 四種你可能掉進的設計陷阱
 
-![](./images/dark-patterns-02.png)
+![標題卡：第 1 種，confirmshaming（確認羞辱）](./images/dark-patterns-02.png)
 
 <figure>
 
@@ -67,7 +67,7 @@ UX 不再只是設計「好用」的體驗，而是設計「捨不得關掉」�
 
 語言學習平台 [Duolingo](<https://www.duolingo.com/>) 的貓頭鷹角色會在你試圖離開時顯得悲傷甚至落淚，使你產生罪惡感。這樣的情緒設計，令人難以忽視。
 
-![](./images/dark-patterns-04.png)
+![標題卡：第 2 種，misdirection（誤導）](./images/dark-patterns-04.png)
 
 <figure>
 
@@ -88,7 +88,7 @@ UX 不再只是設計「好用」的體驗，而是設計「捨不得關掉」�
 
 [StubHub](<https://www.stubhub.com/>) 曾將 30% 的附加費隱藏至購物流程最後一頁，讓使用者來不及反悔。這種設計讓平均消費提高了 21%。
 
-![](./images/dark-patterns-06.png)
+![標題卡：第 3 種，trick question（陷阱問題）](./images/dark-patterns-06.png)
 
 <figure>
 
@@ -109,7 +109,7 @@ UX 不再只是設計「好用」的體驗，而是設計「捨不得關掉」�
 
 [GameStation](<https://en.wikipedia.org/wiki/Gamestation>) 在條款中寫入「你同意交出靈魂」，高達 88% 的使用者未曾察覺。這不只是惡作劇，更突顯條款設計的操控性。
 
-![](./images/dark-patterns-08.png)
+![標題卡：第 4 種，privacy Zuckering（隱私條例的欺騙）](./images/dark-patterns-08.png)
 
 <figure>
 
@@ -176,9 +176,9 @@ UX 不再只是設計「好用」的體驗，而是設計「捨不得關掉」�
 -   **YouTube** 以觀看時長優化推薦演算法，強化內容黏性
 -   **TikTok** 幾秒內分析反應，自動建立個人化推薦清單
 
-![](./images/dark-patterns-12.jpg)
+![Messenger 與 Facebook 的立體圖示](./images/dark-patterns-12.jpg)
 
-![](./images/dark-patterns-13.jpg)
+![YouTube 的立體播放圖示](./images/dark-patterns-13.jpg)
 
 <figure>
 

@@ -19,3 +19,14 @@ export const isoDate = (date: Date) => date.toISOString().slice(0, 10);
 
 /** 文章第一張圖的檔名，用來產生分享縮圖。 */
 export const coverOf = (article: Article) => article.body?.match(/\.\/images\/([^)"'\s]+)/)?.[1];
+
+/** 相關文章：共同標籤多的優先，其次同分類，再來是日期接近的。內文已經連到的不重複列出。 */
+export function relatedTo(article: Article, others: Article[], limit = 3): Article[] {
+  const { tags, topic, date } = article.data;
+  const score = ({ data }: Article) => 2 * data.tags.filter((tag) => tags.includes(tag)).length + Number(data.topic === topic);
+  const distance = ({ data }: Article) => Math.abs(data.date.valueOf() - date.valueOf());
+  return others
+    .filter((other) => other.id !== article.id && !article.body?.includes(`../${other.id}/`) && score(other) > 0)
+    .sort((a, b) => score(b) - score(a) || distance(a) - distance(b))
+    .slice(0, limit);
+}
