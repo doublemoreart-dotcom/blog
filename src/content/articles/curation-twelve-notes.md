@@ -3,7 +3,7 @@ title: "策展筆記：十二個想法"
 description: "策展是情境演出，任何在展覽內陳列的大大小小，都會成為觀眾的記憶印象。"
 date: 2022-08-29
 topic: 設計
-tags: [活動筆記, 視覺設計]
+tags: [活動筆記, 藝術]
 ---
 
 ![展場一角：黃色牆面前的復古工作桌](./images/curation-twelve-notes-01.jpg)

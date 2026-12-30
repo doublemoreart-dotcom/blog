@@ -3,7 +3,7 @@ title: "《浮世繪女兒》：北齋背後的光之女畫師"
 description: "父親「北齋」代表的是畫匠傲骨，女兒卻是害怕自己的生命被看見。"
 date: 2026-03-09
 topic: 設計
-tags: [視覺設計]
+tags: [藝術]
 ---
 
 ![電影《おーい、応為》海報：手持畫筆的葛飾應為](./images/ukiyoe-daughter-oi-01.jpg)

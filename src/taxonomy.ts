@@ -11,6 +11,7 @@ export const tags = {
   Web3: 'web3',
   UX: 'ux',
   視覺設計: 'visual-design',
+  藝術: 'art',
   設計師職涯: 'design-careers',
   設計管理: 'design-management',
   活動筆記: 'event-notes',
