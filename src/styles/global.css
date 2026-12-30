@@ -128,12 +128,24 @@ h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
 .entry .meta a { position: relative; z-index: 1; }
 .meta time { font-family: var(--mono); }
 
+/* 文章頁：寬螢幕時左欄固定標題與作者，右欄是內文。 */
 .article { max-width: 42rem; margin-inline: auto; }
-.article h1 { margin: 0; font-size: clamp(2rem, 5vw, 2.9rem); letter-spacing: -0.02em; }
 .article > header { padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+.article h1 { margin: 0; font-size: clamp(1.85rem, 5vw, 2.5rem); letter-spacing: -0.02em; }
+.return { margin: 0 0 0.75rem; }
+.return a { display: inline-flex; min-height: 44px; align-items: center; gap: 0.6em; color: var(--muted); font-size: 0.95rem; text-decoration: none; }
+.return a:hover { color: var(--lime); }
+.byline { display: flex; align-items: center; gap: 0.8rem; margin-top: 1.5rem; }
+.byline img { border: 1px solid var(--line); border-radius: 50%; }
+.byline p { display: grid; margin: 0; color: var(--muted); font-size: 0.85rem; line-height: 1.5; }
+.byline .author { color: var(--ink); font-size: 0.95rem; font-weight: 650; }
+.byline time { font-family: var(--mono); }
+.article .meta { margin: 1rem 0 0; }
+.article .meta a { display: inline-flex; min-height: 32px; align-items: center; }
 
 .prose { margin-top: 2.5rem; color: var(--paper); font-size: 1.0625rem; line-height: 1.9; }
 .prose > * { margin-block: 0 1.4em; }
+.prose > :first-child { margin-top: 0; }
 .prose h2, .prose h3 { margin-top: 2.2em; margin-bottom: 0.7em; color: var(--ink); }
 .prose h2 { font-size: 1.55rem; }
 .prose h3 { font-size: 1.25rem; }
@@ -155,6 +167,24 @@ h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.5em; }
 
 .back { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+
+@media (min-width: 960px) {
+  .article {
+    display: grid;
+    max-width: none;
+    grid-template-columns: 17rem minmax(0, 42rem);
+    justify-content: space-between;
+    align-items: start;
+  }
+  .article > header { padding: 0; border: 0; }
+  .article h1 { font-size: 1.75rem; }
+  .prose { margin-top: 0; }
+  .article .back { display: none; }
+}
+/* 視窗太矮時不固定，避免左欄下半部看不到。 */
+@media (min-width: 960px) and (min-height: 640px) {
+  .article > header { position: sticky; top: 2rem; }
+}
 
 @media (max-width: 700px) {
   .year { display: block; }
