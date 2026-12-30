@@ -74,6 +74,11 @@ main {
 }
 .site-header nav,
 .site-footer nav { display: flex; gap: 1.5rem; }
+.site-header nav a[aria-current] { color: var(--lime); }
+.site-footer { padding-block: 0.75rem; }
+.site-footer p { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; margin: 0; }
+.site-footer p a { color: var(--paper); text-decoration: underline; }
+.site-footer p a:hover { color: var(--lime); }
 .brand { font-weight: 700; }
 
 main { flex: 1; padding-block: clamp(3rem, 8vw, 6rem); }
@@ -190,6 +195,8 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.5em; }
 
+.about { max-width: 42rem; }
+
 .back { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 
 @media (min-width: 960px) {
@@ -202,7 +209,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
   }
   .article > header { padding: 0; border: 0; }
   .article h1 { font-size: 1.75rem; }
-  .prose { margin-top: 0; }
+  .article .prose { margin-top: 0; }
   .article .back { display: none; }
 }
 /* 視窗太矮時不固定，避免左欄下半部看不到。 */
