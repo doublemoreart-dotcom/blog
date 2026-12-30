@@ -38,6 +38,10 @@ tags: [媒體與內容]
 
 ---
 
+<div class="sources">
+
 影片來源\
 <https://www.youtube.com/watch?v=-BT_j92b3jA>\
 「レコードの聖地」だった渋谷に新たな動き。宇田川町と公園通りで、立役者たちに話を聴く【速水健朗の“B面”街歩き】
+
+</div>

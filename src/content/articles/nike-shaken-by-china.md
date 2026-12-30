@@ -80,4 +80,8 @@ Nike 現在兩邊不討好：美國逼它重組供應鏈，中國逼它重新證
 
 ---
 
+<div class="sources">
+
 資料來源：NIKE FY2021、FY2026 Annual Report／Form 10-K；Reuters 關於 Nike 中國通路、折扣與品牌修復的專題報導；Nike 財報揭露之越南、印尼、中國鞋類生產配置。
+
+</div>

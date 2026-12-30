@@ -52,6 +52,10 @@ AI 加快了生產，卻無法替工作現場建立共識。
 
 ---
 
+<div class="sources">
+
 相關參考與引述來源
 
 Figma 官方 MCP Server 與 Code Connect 技術文件、Storybook Visual Testing 介面驗證方法，以及 Google DORA 的 2025 AI 輔助軟體開發研究 與 Balancing AI Tensions（2026），作為設計工程整合、自動化與開發效率分析的參考。
+
+</div>

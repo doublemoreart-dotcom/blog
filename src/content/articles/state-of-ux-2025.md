@@ -194,6 +194,8 @@ End.
 
 ↓
 
+<div class="sources">
+
 ## 外部來源 **Works Cited**
 
 ### **AI & design**
@@ -270,3 +272,5 @@ End.
 \[55\] [Three things I know](<https://jarango.com/2024/06/09/three-things-i-know/>)  
 \[56\] [It’s time for design to think less and feel more](<https://uxdesign.cc/its-time-for-design-to-think-less-and-feel-more-3fd77ff72986?sk=a147a82cbe55696c5857fd00ab96eae4>)  
 \[57\] [Rewriting the narrative of success](<https://uxdesign.cc/rewriting-the-narrative-of-success-a54f199929ec>)
+
+</div>

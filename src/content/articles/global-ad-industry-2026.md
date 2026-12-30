@@ -101,4 +101,8 @@ Search、Social、Retail Media、CTV / Streaming、Digital Video、Creator / KOL
 
 ---
 
+<div class="sources">
+
 *資料來源：WPP Media 2026、dentsu 2026、WARC。
+
+</div>

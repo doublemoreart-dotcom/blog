@@ -85,5 +85,9 @@ IDEO CoLab 早於2019年，與 #Amazon、#Deloitte、#Messari 等公司跨界聯
 
 6月，風險管理平臺「Sherlock」獲得 150 萬美元 Pre-Seed 輪融資，由「IDEO CoLab Ventures」領投。
 
+<div class="sources">
+
 以上來源 #鏈聞\
 [https://www.ideocolab.com/](<https://www.ideocolab.com/>)
+
+</div>

@@ -52,4 +52,8 @@ tags: [設計師職涯]
 
 在個人有限腦力下（探索特質，累積經驗），可先思考如何創建自己的道路系統（拓展系統思維）。
 
+<div class="sources">
+
 Source : https://twitter.com/mitsmr/status/1532924606071316486/photo/1
+
+</div>
