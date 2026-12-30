@@ -6,6 +6,14 @@ topic: 設計
 tags: [設計師職涯, UX]
 ---
 
+<figure>
+
+![黑白街拍：行人的腳步走過地磚與導盲磚](./images/notes-on-design-2019-01.jpg)
+
+<figcaption>釜山街拍，2019 年 5 月。攝影：Dino Peng</figcaption>
+
+</figure>
+
 #無聊的念想 #不要拿筆戳我
 
 1\

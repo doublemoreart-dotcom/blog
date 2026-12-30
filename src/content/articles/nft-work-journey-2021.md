@@ -6,6 +6,14 @@ topic: AI 與科技
 tags: [Web3]
 ---
 
+<figure>
+
+![簡報畫面：成為NFT設計師（劃掉），NFT是我們重新理解這世界的入口之一](./images/nft-work-journey-2021-01.jpg)
+
+<figcaption>我在台藝大講座的簡報，2022 年 4 月，晚於本文寫作時間</figcaption>
+
+</figure>
+
 ❶\
 技術人 / 創作圈\
 對於NFT市場感知不同\
