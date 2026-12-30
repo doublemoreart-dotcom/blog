@@ -196,7 +196,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.5em; }
 
-.about { max-width: 42rem; }
+.page-text { max-width: 42rem; }
 
 .back { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 

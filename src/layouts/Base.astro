@@ -18,6 +18,7 @@ const nav = [
   { href: `${base}about/`, label: '簡介' },
 ];
 const email = 'doublemore.art@gmail.com';
+const analyticsId = 'G-58P1G2HS6C';
 ---
 <!doctype html>
 <html lang="zh-Hant">
@@ -41,6 +42,19 @@ const email = 'doublemore.art@gmail.com';
     <link rel="icon" type="image/png" href={`${base}favicon.png`} />
     <link rel="alternate" type="application/rss+xml" title="Dino's Blog" href={`${base}rss.xml`} />
     <link rel="sitemap" href={`${base}sitemap-index.xml`} />
+    <!-- Google Analytics：只在正式網站載入，本機預覽不計入流量。 -->
+    <script is:inline define:vars={{ analyticsId }}>
+      if (location.hostname === 'dinopeng.com') {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', analyticsId);
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = `https://www.googletagmanager.com/gtag/js?id=${analyticsId}`;
+        document.head.append(script);
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要內容</a>
@@ -57,7 +71,10 @@ const email = 'doublemore.art@gmail.com';
     <main id="main"><slot /></main>
     <footer class="site-footer">
       <p>© Dino Peng<span>歡迎 Email 交流想法：<a href={`mailto:${email}`}>{email}</a></span></p>
-      <a href={`${base}rss.xml`}>RSS</a>
+      <nav aria-label="頁尾">
+        <a href={`${base}privacy/`}>隱私權</a>
+        <a href={`${base}rss.xml`}>RSS</a>
+      </nav>
     </footer>
   </body>
 </html>
