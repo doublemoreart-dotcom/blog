@@ -15,6 +15,7 @@
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
+.icon { flex: none; width: 20px; height: 20px; fill: currentColor; }
 
 body {
   display: flex;
@@ -109,7 +110,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .search-open { display: inline-flex; flex: none; width: 44px; height: 44px; align-items: center; justify-content: center; margin-right: -11px; padding: 0; border: 0; background: none; color: var(--paper); cursor: pointer; }
 .search-open:hover { color: var(--lime); }
 .search-open:focus-visible { outline: 2px solid var(--lime); }
-.search-open svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.search-open .icon { width: 24px; height: 24px; }
 .browse:not(.searching) :is(.search, .found, .tags),
 .browse.searching :is(.topics, .search-open) { display: none; }
 .browse.searching { flex-wrap: wrap; }
@@ -118,7 +119,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .tags a:hover { color: var(--lime); }
 .search { position: relative; display: flex; flex: 1; min-width: 0; align-items: center; max-width: 34rem; }
 .search label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.search svg { position: absolute; left: 0.9rem; width: 18px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
+.search .icon { position: absolute; left: 0.8rem; fill: var(--muted); pointer-events: none; }
 .search input {
   flex: 1;
   min-width: 0;
@@ -203,7 +204,10 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .share a:hover, .share button:hover { color: var(--lime); }
 .share button:focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; }
 .share svg { width: 20px; height: 20px; fill: currentColor; }
-.share svg.stroke { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.share .icon { width: 22px; height: 22px; }
+.share .copied { color: var(--lime); }
+.share :is(.icon-check, .copied .icon-link) { display: none; }
+.share .copied .icon-check { display: block; }
 .article > header .share { display: none; }
 .article-body .share { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 
@@ -244,12 +248,14 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .more h2, .pager span { margin: 0; color: var(--muted); font-size: 0.875rem; font-weight: 400; line-height: 1.5; }
 .pager { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.5rem 2.5rem; }
 .pager a { padding-block: 0; font-weight: 650; }
-.pager span { display: block; margin-bottom: 0.35rem; }
+.pager span { display: flex; align-items: center; gap: 0.35rem; margin-bottom: 0.35rem; }
+.pager .icon { width: 18px; height: 18px; }
 .more ul { margin: 0; padding: 0; list-style: none; }
 
 .page-text { max-width: 42rem; }
 
 .back { margin: 2.5rem 0 0; }
+.article .back a { display: inline-flex; align-items: center; gap: 0.5em; }
 
 @media (min-width: 960px) {
   .article {

@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 import { getArticles, hrefOf, listTitle, relatedTo, type Article } from '../articles';
 
 interface Props {
@@ -15,8 +16,8 @@ const related = relatedTo(article, all.filter((other) => other !== newer && othe
 ---
 <nav class="more" aria-label="更多文章">
   <div class="pager">
-    {older && <a href={hrefOf(older)}><span>上一篇</span>{listTitle(older)}</a>}
-    {newer && <a class="newer" href={hrefOf(newer)}><span>下一篇</span>{listTitle(newer)}</a>}
+    {older && <a href={hrefOf(older)}><span><Icon name="arrow_back" />上一篇</span>{listTitle(older)}</a>}
+    {newer && <a class="newer" href={hrefOf(newer)}><span>下一篇<Icon name="arrow_forward" /></span>{listTitle(newer)}</a>}
   </div>
   <section>
     <h2>相關文章</h2>
