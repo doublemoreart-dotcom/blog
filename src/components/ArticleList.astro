@@ -13,17 +13,14 @@ const inTopic = (name: Topic) => all.filter(({ data }) => data.topic === name);
 const withTag = (name: Tag) => all.filter(({ data }) => data.tags.includes(name));
 const shown = topic ? inTopic(topic) : tag ? withTag(tag) : all;
 
-// 依年月分組，鍵值如 2026-12。
-const months = new Map<string, Article[]>();
+// 先依年份、再依月份分組。
+const years = new Map<string, Map<string, Article[]>>();
 for (const article of shown) {
-  const month = isoDate(article.data.date).slice(0, 7);
+  const [year, month] = isoDate(article.data.date).split('-');
+  const months = years.get(year) ?? new Map<string, Article[]>();
   months.set(month, [...(months.get(month) ?? []), article]);
+  years.set(year, months);
 }
-const groups = [...months].map(([month, articles], i, list) => ({
-  month,
-  articles,
-  newYear: month.slice(0, 4) !== list[i - 1]?.[0].slice(0, 4),
-}));
 ---
 <div class="browse">
   <nav class="topics" aria-label="文章分類">
@@ -38,24 +35,31 @@ const groups = [...months].map(([month, articles], i, list) => ({
     ))}
   </nav>
 </div>
-{groups.map(({ month, articles, newYear }) => (
-  <section class:list={['month', { 'new-year': newYear }]} aria-labelledby={`m${month}`}>
-    <h2 id={`m${month}`}><time datetime={month}>{month.replace('-', '/')}</time></h2>
-    <ul>
-      {articles.map((article) => {
-        const { title, description, date, topic, tags } = article.data;
-        return (
-          <li class="entry">
-            <h3><a href={hrefOf(article)}>{title}</a></h3>
-            <p>{description}</p>
-            <p class="meta">
-              <time datetime={isoDate(date)}>{isoDate(date).slice(5).replace('-', '/')}</time>
-              <a href={topicHref(topic)}>{topic}</a>
-              {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
-            </p>
-          </li>
-        );
-      })}
-    </ul>
+{[...years].map(([year, months]) => (
+  <section class="year" aria-labelledby={`y${year}`}>
+    <h2 id={`y${year}`}>{year}</h2>
+    <div>
+      {[...months].map(([month, articles]) => (
+        <section class="month" aria-labelledby={`y${year}-${month}`}>
+          <h3 id={`y${year}-${month}`}>{Number(month)}月</h3>
+          <ul>
+            {articles.map((article) => {
+              const { title, description, date, topic, tags } = article.data;
+              return (
+                <li class="entry">
+                  <h4><a href={hrefOf(article)}>{title}</a></h4>
+                  <p>{description}</p>
+                  <p class="meta">
+                    <time datetime={isoDate(date)}>{isoDate(date).slice(5).replace('-', '/')}</time>
+                    <a href={topicHref(topic)}>{topic}</a>
+                    {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
+                  </p>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+    </div>
   </section>
 ))}
