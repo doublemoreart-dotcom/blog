@@ -1,5 +1,6 @@
 ---
 import { render } from 'astro:content';
+import Icon from '../components/Icon.astro';
 import MoreArticles from '../components/MoreArticles.astro';
 import Prose from '../components/Prose.astro';
 import Share from '../components/Share.astro';
@@ -19,7 +20,7 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 <Base title={`${title}｜Dino Peng`} description={description} type="article" image={coverOf(article) && `${base}og/${article.id}.jpg`}>
   <article class="article">
     <header>
-      <p class="return"><a href={base}><span aria-hidden="true">‹</span>所有文章</a></p>
+      <p class="return"><a href={base}><Icon name="arrow_back" />所有文章</a></p>
       <h1>{title}</h1>
       <div class="byline">
         <img src={`${base}avatar.jpg`} alt="" width="48" height="48" />
@@ -39,7 +40,7 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
       <Prose><Content /></Prose>
       <Share url={pageUrl} title={title} native />
       <MoreArticles article={article} />
-      <p class="back"><a href={base}>所有文章</a></p>
+      <p class="back"><a href={base}><Icon name="arrow_back" />所有文章</a></p>
     </div>
   </article>
 </Base>
