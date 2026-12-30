@@ -30,16 +30,16 @@ for (const article of shown) {
       <a href={topicHref(name)} aria-current={name === topic ? 'page' : undefined}>{name} <span class="count">{inTopic(name).length}</span></a>
     ))}
   </nav>
-  {shown === all && (
-    <Search>
-      <nav class="tags" aria-label="文章標籤">
-        {tagNames.filter((name) => withTag(name).length > 0).map((name) => <a href={tagHref(name)}>#{name}</a>)}
-      </nav>
-    </Search>
-  )}
+  <Search years={[...years.keys()]} scope={topic ?? (tag && `#${tag}`)}>
+    <nav class="tags" aria-label="文章標籤">
+      {tagNames.filter((name) => withTag(name).length > 0).map((name) => (
+        <a href={tagHref(name)} aria-current={name === tag ? 'page' : undefined}>#{name}</a>
+      ))}
+    </nav>
+  </Search>
 </div>
 {[...years].map(([year, months]) => (
-  <section class="year" aria-labelledby={`y${year}`}>
+  <section class="year" data-year={year} aria-labelledby={`y${year}`}>
     <h2 id={`y${year}`}>{year}</h2>
     <div>
       {[...months].map(([month, articles]) => (

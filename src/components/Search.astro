@@ -1,22 +1,35 @@
 ---
 import Icon from './Icon.astro';
 import { base } from '../articles';
+
+interface Props {
+  years: string[];
+  /** 分類或標籤頁只搜尋該頁的文章。 */
+  scope?: string;
+}
+
+const { years, scope } = Astro.props;
 ---
-<button type="button" class="search-open" aria-label="搜尋文章"><Icon name="search" /></button>
+<select class="years" aria-label="篩選年份">
+  <option value="">年份</option>
+  {years.map((year) => <option>{year}</option>)}
+</select>
+<button type="button" class="search-open" aria-label="搜尋文章與標籤"><Icon name="search" /></button>
 <search class="search" data-index={`${base}search.json`}>
   <label for="q">搜尋文章</label>
   <Icon name="search" />
-  <input id="q" type="search" placeholder="搜尋標題、標籤或內文" enterkeyhint="search" />
+  <input id="q" type="search" placeholder={scope ? `在「${scope}」中搜尋` : '搜尋標題、標籤或內文'} enterkeyhint="search" />
 </search>
 <p class="found" role="status"></p>
 <slot />
-<noscript><style is:inline>.search-open { display: none !important; }</style></noscript>
+<noscript><style is:inline>.search-open, .years { display: none !important; }</style></noscript>
 
 <script>
   const search = document.querySelector<HTMLElement>('.search')!;
   const input = search.querySelector('input')!;
   const browse = search.closest<HTMLElement>('.browse')!;
   const opener = browse.querySelector<HTMLButtonElement>('.search-open')!;
+  const years = browse.querySelector<HTMLSelectElement>('.years')!;
   const tags = browse.querySelector<HTMLElement>('.tags')!;
   const status = document.querySelector<HTMLElement>('.found')!;
   // 全形英數視同半形。逐字轉換、長度不變，摘錄才能對回原文的位置。
@@ -25,7 +38,7 @@ import { base } from '../articles';
 
   const entries = [...document.querySelectorAll<HTMLElement>('.entry')].map((element) => {
     const summary = element.querySelector<HTMLElement>('h4 + p')!;
-    return { element, summary, description: summary.textContent!, listed: normalize(`${element.textContent} ${element.dataset.title ?? ''}`), id: element.dataset.id!, body: '', text: '' };
+    return { element, summary, description: summary.textContent!, listed: normalize(`${element.textContent} ${element.dataset.title ?? ''}`), id: element.dataset.id!, year: element.closest<HTMLElement>('.year')!.dataset.year!, body: '', text: '' };
   });
   const groups = [...document.querySelectorAll<HTMLElement>('.month, .year')];
 
@@ -59,7 +72,7 @@ import { base } from '../articles';
     const words = normalize(input.value).split(/\s+/).filter(Boolean);
     let found = 0;
     for (const entry of entries) {
-      const match = words.every((word) => entry.listed.includes(word) || entry.text.includes(word));
+      const match = (!years.value || entry.year === years.value) && words.every((word) => entry.listed.includes(word) || entry.text.includes(word));
       entry.element.hidden = !match;
       if (match) found += 1;
       summarize(entry, match ? words : []);
@@ -80,7 +93,7 @@ import { base } from '../articles';
   // 按下標籤時不讓搜尋框失去焦點，否則標籤會在點到之前先收起來。
   tags.addEventListener('mousedown', (event) => event.preventDefault());
   browse.addEventListener('keydown', (event) => {
-    if (event.key !== 'Escape' || event.isComposing) return;
+    if (event.key !== 'Escape' || event.isComposing || !browse.classList.contains('searching')) return;
     event.preventDefault();
     input.value = '';
     update();
@@ -88,10 +101,14 @@ import { base } from '../articles';
     opener.focus();
   });
 
+  years.addEventListener('change', update);
   input.addEventListener('focus', load);
   input.addEventListener('input', () => { load(); update(); });
   // 手機鍵盤按「搜尋」後收起鍵盤，讓結果露出來。
   input.addEventListener('keydown', (event) => { if (event.key === 'Enter' && !event.isComposing) input.blur(); });
-  // 從文章按「上一頁」回來時，瀏覽器會還原關鍵字，這裡還原結果。
-  addEventListener('pageshow', () => { if (input.value) { toggle(true); load(); update(); } });
+  // 從文章按「上一頁」回來時，瀏覽器會還原關鍵字與年份，這裡還原結果。
+  addEventListener('pageshow', () => {
+    if (input.value) { toggle(true); load(); }
+    if (input.value || years.value) update();
+  });
 </script>
