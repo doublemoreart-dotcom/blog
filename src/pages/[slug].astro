@@ -25,7 +25,7 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
       <div class="byline">
         <img src={`${base}avatar.jpg`} alt="" width="48" height="48" />
         <p>
-          <span class="author">Dino Peng</span>
+          <a class="author" href={`${base}about/`}>Dino Peng</a>
           <span><time datetime={isoDate(date)}>{isoDate(date).replaceAll('-', '/')}</time>・約 {readingMinutes(article)} 分鐘</span>
           {updated && <span>更新於 <time datetime={isoDate(updated)}>{isoDate(updated).replaceAll('-', '/')}</time></span>}
         </p>
