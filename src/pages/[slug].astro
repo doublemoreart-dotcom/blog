@@ -1,7 +1,8 @@
 ---
 import { render } from 'astro:content';
+import Share from '../components/Share.astro';
 import Base from '../layouts/Base.astro';
-import { base, getArticles, isoDate, tagHref, topicHref } from '../articles';
+import { base, coverOf, getArticles, isoDate, tagHref, topicHref } from '../articles';
 
 export async function getStaticPaths() {
   const articles = await getArticles();
@@ -11,8 +12,9 @@ export async function getStaticPaths() {
 const { article } = Astro.props;
 const { title, description, date, updated, topic, tags } = article.data;
 const { Content } = await render(article);
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 ---
-<Base title={`${title}｜Dino Peng`} description={description} type="article">
+<Base title={`${title}｜Dino Peng`} description={description} type="article" image={coverOf(article) && `${base}og/${article.id}.jpg`}>
   <article class="article">
     <header>
       <p class="return"><a href={base}><span aria-hidden="true">‹</span>所有文章</a></p>
@@ -29,9 +31,11 @@ const { Content } = await render(article);
         <a href={topicHref(topic)}>{topic}</a>
         {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
       </p>
+      <Share url={pageUrl} title={title} />
     </header>
     <div class="article-body">
       <div class="prose"><Content /></div>
+      <Share url={pageUrl} title={title} native />
       <p class="back"><a href={base}>所有文章</a></p>
     </div>
   </article>

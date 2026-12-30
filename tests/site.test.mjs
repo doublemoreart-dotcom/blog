@@ -48,3 +48,18 @@ test('列表與 RSS 收錄相同數量的文章', () => {
   assert.ok(listed > 0, '列表是空的');
   assert.equal(feed, listed);
 });
+
+test('每篇文章都能分享自己的網址，且分享縮圖存在', () => {
+  const articles = [...read('index.html').matchAll(/<h4><a href="\/blog\/([^"]+)\/"/g)].map(([, slug]) => slug);
+  assert.ok(articles.length > 0);
+  for (const slug of articles) {
+    const html = read(`${slug}/index.html`);
+    const url = encodeURIComponent(`https://dinopeng.com/blog/${slug}/`);
+    for (const host of ['www.facebook.com', 'social-plugins.line.me', 'www.threads.com', 'x.com', 'www.linkedin.com']) {
+      assert.ok(html.split('href="').some((part) => part.startsWith(`https://${host}/`) && part.split('"')[0].includes(url)), `${slug}：缺少 ${host}`);
+    }
+    const image = html.match(/property="og:image" content="https:\/\/dinopeng\.com([^"]+)"/)?.[1];
+    assert.ok(image, `${slug}：缺少分享縮圖`);
+    if (image.startsWith('/blog/')) assert.ok(existsSync(new URL(decodeURIComponent(image.slice(6)), dist)), `${slug}：找不到 ${image}`);
+  }
+});
