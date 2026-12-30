@@ -264,7 +264,18 @@ h1, h2, h3, h4 { line-height: 1.35; }
   .more { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 }
 
+/* 簡介頁的工作經歷：左邊時間、右邊內容，只用留白分隔。 */
+.career { max-width: 46rem; margin-top: 4rem; }
+.career h2 { margin: 0; font-size: 1.55rem; }
+.career ol { display: grid; gap: 2.25rem; margin: 1.75rem 0 0; padding: 0; list-style: none; }
+.career li { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.35rem 1.5rem; }
+.career .period { margin: 0; color: var(--muted); font-family: var(--mono); font-size: 0.875rem; line-height: 1.8rem; }
+.career h3 { display: flex; flex-wrap: wrap; gap: 0 0.75rem; margin: 0; font-size: 1.125rem; line-height: 1.8rem; }
+.career h3 span { color: var(--muted); font-size: 1rem; font-weight: 400; }
+.career li div p { margin: 0.4rem 0 0; color: var(--paper); line-height: 1.8; }
+
 @media (max-width: 700px) {
+  .career li { grid-template-columns: minmax(0, 1fr); }
   .year, .month { display: block; }
   .year h2 { padding-block: 1rem; }
   .month h3 { padding-block: 0.8rem; }
