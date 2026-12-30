@@ -71,7 +71,10 @@ const analyticsId = 'G-58P1G2HS6C';
     <main id="main"><slot /></main>
     <footer class="site-footer">
       <p>© Dino Peng<span>歡迎 Email 交流想法：<a href={`mailto:${email}`}>{email}</a></span></p>
-      <a href={`${base}rss.xml`}>RSS</a>
+      <nav aria-label="頁尾">
+        <a href={`${base}privacy/`}>隱私權</a>
+        <a href={`${base}rss.xml`}>RSS</a>
+      </nav>
     </footer>
   </body>
 </html>
