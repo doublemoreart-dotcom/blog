@@ -13,11 +13,17 @@ const inTopic = (name: Topic) => all.filter(({ data }) => data.topic === name);
 const withTag = (name: Tag) => all.filter(({ data }) => data.tags.includes(name));
 const shown = topic ? inTopic(topic) : tag ? withTag(tag) : all;
 
-const years = new Map<number, Article[]>();
+// 依年月分組，鍵值如 2026-12。
+const months = new Map<string, Article[]>();
 for (const article of shown) {
-  const year = article.data.date.getUTCFullYear();
-  years.set(year, [...(years.get(year) ?? []), article]);
+  const month = isoDate(article.data.date).slice(0, 7);
+  months.set(month, [...(months.get(month) ?? []), article]);
 }
+const groups = [...months].map(([month, articles], i, list) => ({
+  month,
+  articles,
+  newYear: month.slice(0, 4) !== list[i - 1]?.[0].slice(0, 4),
+}));
 ---
 <div class="browse">
   <nav class="topics" aria-label="文章分類">
@@ -32,9 +38,9 @@ for (const article of shown) {
     ))}
   </nav>
 </div>
-{[...years].map(([year, articles]) => (
-  <section class="year" aria-labelledby={`y${year}`}>
-    <h2 id={`y${year}`}>{year}</h2>
+{groups.map(({ month, articles, newYear }) => (
+  <section class:list={['month', { 'new-year': newYear }]} aria-labelledby={`m${month}`}>
+    <h2 id={`m${month}`}><time datetime={month}>{month.replace('-', '/')}</time></h2>
     <ul>
       {articles.map((article) => {
         const { title, description, date, topic, tags } = article.data;
