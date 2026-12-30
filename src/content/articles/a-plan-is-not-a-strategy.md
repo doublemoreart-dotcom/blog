@@ -6,6 +6,8 @@ topic: 團隊與工作
 tags: [設計管理]
 ---
 
+![以 Miro 整理的 Strategy 戰略心智圖：關鍵思路、避免陷阱、解釋、與 Planning 的比較](./images/a-plan-is-not-a-strategy-01.jpg)
+
 做計畫，它不是戰略。\
 沒有設定終點，它也不是戰略。戰略實行的過程，它是持續性的，而且令你的心理狀態非常不舒服。
 
@@ -20,6 +22,8 @@ tags: [設計管理]
 ## 影片筆記
 
 > An integrative set of choices that positions you on playing field of your choice in a way that you win.
+
+![影片畫面：Strategy 與 Planning 的特點對照](./images/a-plan-is-not-a-strategy-02.jpg)
 
 ### Strategy
 

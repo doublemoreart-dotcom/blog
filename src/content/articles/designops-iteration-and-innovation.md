@@ -6,6 +6,8 @@ topic: 團隊與工作
 tags: [設計管理, 活動筆記]
 ---
 
+![長條圖「Why innovation fails?」：開發時間過長 42%、選對點子 32%、規避風險的文化 31%、缺乏協調 25%、好點子不足 22%、行銷創新 20%](./images/designops-iteration-and-innovation-01.jpg)
+
 附圖為講者截於BCG的圖，滿有意思的\
 感謝 Richard Tsai 哥對於設計生態的付出\
 讓最後一場學習收穫圓滿
@@ -109,3 +111,9 @@ tags: [設計管理, 活動筆記]
 當前者完成了一段旅程\
 前面的旅人即成為我們的師父\
 人生與職場何嘗不是如此
+
+<div class="sources">
+
+圖片來源：2015 BCG Global Innovation Survey，截自講者簡報
+
+</div>

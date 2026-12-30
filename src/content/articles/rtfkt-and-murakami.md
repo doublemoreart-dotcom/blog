@@ -6,6 +6,8 @@ topic: AI 與科技
 tags: [Web3, 消費與品牌]
 ---
 
+![簡報頁：左為村上隆的實體雕塑，右為 CloneX 虛擬角色，標示從實體到虛擬](./images/rtfkt-and-murakami-01.jpg)
+
 今日碰巧看到 RTFKT 發布了，最新虛擬穿搭的應用內容，就回憶起去年第一次將案例，帶上論壇分享時的心流。
 
 時間回到 2021 第 4 季，我代表 EchoX 在一些校園設計論壇演講時。因擁有對外的機會也幫自己梳理 NFT 的所見心得。簡報內暢談舉例了 RTFKT 的落地案例，在去年的時間點，對於 NFT 市場是極具指標性。
@@ -24,9 +26,13 @@ RTFKT 旗下的 CloneX 與村上隆的 NFT 合作項目：它簡直是商業＆�
 
 3. 2021年12月 RTFKT Studio 被 NIKE 正式收購。
 
+![NIKE、Jordan、Converse 與 RTFKT 的標誌並列](./images/rtfkt-and-murakami-02.jpg)
+
 ## 如何看 RTFKT Studio
 
 純粹搞 3D 或是使用什麼遊戲引擎，這些行為本身不具備任何商業目的。而 RTFKT Studio 強調自己，是使用最新的遊戲引擎作為開發基礎。但價值核心仍圍繞在創建虛擬穿搭並結合區塊鏈與 NFT，提供虛擬上的品牌體驗，加入 NIKE 家族後，等同成為 NIKE 在虛擬世界的軍火庫。
+
+![影片畫面：街頭抬起的腳上疊加了 RTFKT 虛擬球鞋](./images/rtfkt-and-murakami-03.jpg)
 
 ## 村上隆為自己賦能
 
@@ -46,6 +52,7 @@ RTFKT 旗下的 CloneX 與村上隆的 NFT 合作項目：它簡直是商業＆�
 
 <div class="sources">
 
-來源：RTFKT IG & Twitter
+來源：RTFKT IG & Twitter\
+簡報截圖：Dino；圖中作品屬原作者與品牌所有
 
 </div>
