@@ -78,7 +78,7 @@ main {
 
 main { flex: 1; padding-block: clamp(3rem, 8vw, 6rem); }
 
-h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
+h1, h2, h3 { line-height: 1.35; }
 
 .page-title {
   margin: 0;
