@@ -109,6 +109,19 @@ Canva 自2013年創立以來，一直希望讓每個人都能做設計（Empower
 
 ---
 
+<div class="sources">
+
 參考來源
 
-Canva Visual Suite 2.0（2025/04）、The Next Era of Canva（2026/04/13）、Canva AI 2.0（2026/04/16）、Canva MCP Update、Canva Cora（2026/12）、Sacra（2026/03、11）、Australian Financial Review（2026/08/14）、Reuters、Fortune、TechCrunch、Computerworld（2026/12/08–09）。營運數據包含企業自行公布與第三方估算，商業策略與產業發展方向為分析推論。
+- Canva Visual Suite 2.0（2025/04）
+- The Next Era of Canva（2026/04/13）
+- Canva AI 2.0（2026/04/16）
+- Canva MCP Update
+- Canva Cora（2026/12）
+- Sacra（2026/03、11）
+- Australian Financial Review（2026/08/14）
+- Reuters、Fortune、TechCrunch、Computerworld（2026/12/08–09）
+
+營運數據包含企業自行公布與第三方估算，商業策略與產業發展方向為分析推論。
+
+</div>

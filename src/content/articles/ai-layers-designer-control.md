@@ -91,6 +91,18 @@ Nano Banana 3 讓設計師拿回了部分操作權，但真正的設計自主，
 
 ---
 
+<div class="sources">
+
 參考來源
 
-Figma（20261031）The TL;DR on Figma Weave；Figma（20261104）Q3 2026 Financial Results；Adobe（20261110）Adobe and Google Deepen Partnership；Canva（20261123）Magic Layers and AI Assistants；Google（20261208）Nano Banana 3、DeepMind Model Card、Google Cloud Developer’s Guide；TechCrunch（20261208）；Figurement（20261209）；Reddit／r/nanobanana（20261212）；WIRED（20261213）。
+- Figma（20261031）The TL;DR on Figma Weave
+- Figma（20261104）Q3 2026 Financial Results
+- Adobe（20261110）Adobe and Google Deepen Partnership
+- Canva（20261123）Magic Layers and AI Assistants
+- Google（20261208）Nano Banana 3、DeepMind Model Card、Google Cloud Developer’s Guide
+- TechCrunch（20261208）
+- Figurement（20261209）
+- Reddit／r/nanobanana（20261212）
+- WIRED（20261213）
+
+</div>

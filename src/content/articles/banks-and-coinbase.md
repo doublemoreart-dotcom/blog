@@ -89,6 +89,21 @@ JPMorgan、SWIFT、DTCC、Visa 與 Stripe 也在爭取同樣的地位，讓自�
 
 ---
 
+<div class="sources">
+
 參考來源
 
-JPMorgan（2025–2026年 JPM Coin、Kinexys 公告）、Citi（2026年9月28日合作公告）、美國 OCC（Coinbase National Trust Company 核准文件）、Coinbase（2026年第三季財報）、SWIFT（2026年7月9日）、DTCC（2026年10月28日）、Visa（Stablecoin Platform）、Circle（Arc 主網公告）、Stripe／Open Standard（OUSD）、Linux Foundation（x402 Foundation）。資料截至2026年11月25日。
+- JPMorgan（2025–2026年 JPM Coin、Kinexys 公告）
+- Citi（2026年9月28日合作公告）
+- 美國 OCC（Coinbase National Trust Company 核准文件）
+- Coinbase（2026年第三季財報）
+- SWIFT（2026年7月9日）
+- DTCC（2026年10月28日）
+- Visa（Stablecoin Platform）
+- Circle（Arc 主網公告）
+- Stripe／Open Standard（OUSD）
+- Linux Foundation（x402 Foundation）
+
+資料截至2026年11月25日。
+
+</div>

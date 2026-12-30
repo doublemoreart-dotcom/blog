@@ -1,5 +1,5 @@
 ---
-title: "“2025  UX 趨勢報告” 重點整理 | The State of UX in 2025"
+title: "2025 UX 趨勢報告重點整理｜The State of UX in 2025"
 description: "設計師需重新思考自身定位，在創新與責任、人性與效率之間找到新的平衡路徑。"
 date: 2025-05-07
 topic: 設計

@@ -31,6 +31,9 @@ export function relatedTo(article: Article, others: Article[], limit = 3): Artic
     .slice(0, limit);
 }
 
+/** 列表與文末導覽顯示的標題。 */
+export const listTitle = ({ data }: Article) => data.listTitle ?? data.title;
+
 /** 內文的純文字：去掉圖片、網址與排版符號，供搜尋與估算閱讀時間使用。 */
 export const plainText = (article: Article) =>
   (article.body ?? '')

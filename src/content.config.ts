@@ -8,6 +8,8 @@ const articles = defineCollection({
   loader: glob({ pattern: '[^_]*.md', base: './src/content/articles' }),
   schema: z.object({
     title: z.string(),
+    // 列表與文末導覽改用的標題，用在開頭相同的系列文章。
+    listTitle: z.string().optional(),
     description: z.string(),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),

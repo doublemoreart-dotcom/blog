@@ -140,6 +140,29 @@ AI 產業長期研究 AI Alignment（人工智慧對齊），試圖讓 AI 符合
 
 ---
 
+<div class="sources">
+
 參考資料
 
-Donella Meadows《Leverage Points》(1999)；Armstrong、Bostrom、Shulman《Racing to the Precipice》(2016)；AI Seoul Summit(2024.05)；Dario Amodei《Machines of Loving Grace》(2024.10)、《On DeepSeek and Export Controls》(2025.01)、《The Urgency of Interpretability》(2025.04)；Axios(2025.05.28)；Dario Amodei《The Adolescence of Technology》(2026.01)；Dwarkesh Podcast(2026.02.13)；Anthropic RSP 3.0(2026.02.24)；Anthropic Department of War Statement(2026.02.26)；Stanford《2026 AI Index Report》；Dario Amodei《Policy on the AI Exponential》(2026.06)；Stanford Digital Economy Lab(2026.08)；METR(2026.11.05)；Dario Amodei《We Must Pace the Frontier, Part 2》(2026.11.30)；BLS(2026.12.04)；Reuters(2026.12.07)；Anthropic《Risk Report Updates》(2026.12.10)。
+- Donella Meadows《Leverage Points》(1999)
+- Armstrong、Bostrom、Shulman《Racing to the Precipice》(2016)
+- AI Seoul Summit(2024.05)
+- Dario Amodei
+  - 《Machines of Loving Grace》(2024.10)
+  - 《On DeepSeek and Export Controls》(2025.01)
+  - 《The Urgency of Interpretability》(2025.04)
+- Axios(2025.05.28)
+- Dario Amodei《The Adolescence of Technology》(2026.01)
+- Dwarkesh Podcast(2026.02.13)
+- Anthropic RSP 3.0(2026.02.24)
+- Anthropic Department of War Statement(2026.02.26)
+- Stanford《2026 AI Index Report》
+- Dario Amodei《Policy on the AI Exponential》(2026.06)
+- Stanford Digital Economy Lab(2026.08)
+- METR(2026.11.05)
+- Dario Amodei《We Must Pace the Frontier, Part 2》(2026.11.30)
+- BLS(2026.12.04)
+- Reuters(2026.12.07)
+- Anthropic《Risk Report Updates》(2026.12.10)
+
+</div>

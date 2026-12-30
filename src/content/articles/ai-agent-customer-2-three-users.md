@@ -1,5 +1,6 @@
 ---
 title: "當 AI Agent 成為產品的客戶，UI/UX 還在為誰設計？（二）UI/UX 正在面對三種不同的使用者"
+listTitle: "UI/UX 正在面對三種不同的使用者｜當 AI Agent 成為產品的客戶（二）"
 description: "提出需求的人，不一定是操作介面的人。"
 date: 2026-12-01
 topic: 設計
@@ -92,9 +93,18 @@ UI/UX 正從人機互動走向人類、代理者與多個系統之間的協作�
 
 ---
 
+<div class="sources">
+
 參考來源
 
-a16z，Olivia Moore、Justine Moore，〈Welcome to the B2A Economy〉（2026年11月10日）、〈Welcome to the B2A Economy: How Agents Buy〉（2026年11月23日）；Model Context Protocol 官方文件。三層體驗架構與評估維度為本文延伸研究框架。
+- a16z，Olivia Moore、Justine Moore
+  - 〈Welcome to the B2A Economy〉（2026年11月10日）
+  - 〈Welcome to the B2A Economy: How Agents Buy〉（2026年11月23日）
+- Model Context Protocol 官方文件
+
+三層體驗架構與評估維度為本文延伸研究框架。
+
+</div>
 
 ---
 

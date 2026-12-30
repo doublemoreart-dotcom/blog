@@ -24,7 +24,7 @@ import { base } from '../articles';
 
   const entries = [...document.querySelectorAll<HTMLElement>('.entry')].map((element) => {
     const summary = element.querySelector<HTMLElement>('h4 + p')!;
-    return { element, summary, description: summary.textContent!, listed: normalize(element.textContent!), id: element.dataset.id!, body: '', text: '' };
+    return { element, summary, description: summary.textContent!, listed: normalize(`${element.textContent} ${element.dataset.title ?? ''}`), id: element.dataset.id!, body: '', text: '' };
   });
   const groups = [...document.querySelectorAll<HTMLElement>('.month, .year')];
 

@@ -1,5 +1,6 @@
 ---
 title: "當 AI Agent 成為產品的客戶，UI/UX 還在為誰設計？（四）2027年設計就業市場：職缺正在透露什麼訊號？"
+listTitle: "2027年設計就業市場：職缺正在透露什麼訊號？｜當 AI Agent 成為產品的客戶（四）"
 description: "企業已經透過招聘條件，重新定義它們需要什麼樣的設計人才。"
 date: 2026-12-08
 topic: 設計
@@ -117,9 +118,20 @@ Design Engineer 可能是高價值的複合職位，也可能只是企業降低�
 
 ---
 
+<div class="sources">
+
 參考來源
 
-a16z《Welcome to the B2A Economy》系列（2026/11/10、11/23）、Memorisely《We Studied 7,103 Tech Jobs. Here's What Gets You Hired in 2027.》（2026/11/20）、Hiring Tempo（2026/11/21）、Autodesk《2026 AI Jobs Report》、美國勞工統計局 BLS《Occupational Outlook Handbook》、104人力銀行公開招聘資料。本文以2026年底的招聘樣本觀察2027年市場，各研究統計範圍不同，不代表全球就業市場全貌，亦不足以單獨證明 AI 與職缺減少之間的因果關係。
+- a16z《Welcome to the B2A Economy》系列（2026/11/10、11/23）
+- Memorisely《We Studied 7,103 Tech Jobs. Here's What Gets You Hired in 2027.》（2026/11/20）
+- Hiring Tempo（2026/11/21）
+- Autodesk《2026 AI Jobs Report》
+- 美國勞工統計局 BLS《Occupational Outlook Handbook》
+- 104人力銀行公開招聘資料
+
+本文以2026年底的招聘樣本觀察2027年市場，各研究統計範圍不同，不代表全球就業市場全貌，亦不足以單獨證明 AI 與職缺減少之間的因果關係。
+
+</div>
 
 ---
 

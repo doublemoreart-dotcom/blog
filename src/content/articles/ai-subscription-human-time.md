@@ -99,8 +99,19 @@ AI 每個月值不值得續訂，我們算得很仔細。
 
 ---
 
+<div class="sources">
+
 參考資料
 
-Timebanking UK 〈How Timebanking Works〉、E. P. Thompson（1967）〈Time, Work-Discipline, and Industrial Capitalism〉、Arlie Hochschild（1989）《The Second Shift》、Noy & Zhang（2023）《Science》、Humlum & Vestergaard 〈Still Waters, Rapid Currents〉、Demirci 等人（2025）《Management Science》、NBER 〈Shifting Work Patterns with Generative AI〉、衛福部《113年15-64歲婦女生活狀況調查報告》。
+- Timebanking UK 〈How Timebanking Works〉
+- E. P. Thompson（1967）〈Time, Work-Discipline, and Industrial Capitalism〉
+- Arlie Hochschild（1989）《The Second Shift》
+- Noy & Zhang（2023）《Science》
+- Humlum & Vestergaard 〈Still Waters, Rapid Currents〉
+- Demirci 等人（2025）《Management Science》
+- NBER 〈Shifting Work Patterns with Generative AI〉
+- 衛福部《113年15-64歲婦女生活狀況調查報告》
 
 *文中設計報價、家庭分工與小店案例為假設推演。
+
+</div>

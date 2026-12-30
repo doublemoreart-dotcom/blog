@@ -1,6 +1,6 @@
 ---
 import Search from './Search.astro';
-import { base, getArticles, hrefOf, isoDate, tagHref, topicHref, type Article } from '../articles';
+import { base, getArticles, hrefOf, isoDate, listTitle, tagHref, topicHref, type Article } from '../articles';
 import { tagNames, topicNames, type Tag, type Topic } from '../taxonomy';
 
 interface Props {
@@ -47,10 +47,10 @@ for (const article of shown) {
           <h3 id={`y${year}-${month}`}>{Number(month)}月</h3>
           <ul>
             {articles.map((article) => {
-              const { title, description, date, topic, tags } = article.data;
+              const { description, date, topic, tags } = article.data;
               return (
-                <li class="entry" data-id={article.id}>
-                  <h4><a href={hrefOf(article)}>{title}</a></h4>
+                <li class="entry" data-id={article.id} data-title={article.data.listTitle && article.data.title}>
+                  <h4><a href={hrefOf(article)}>{listTitle(article)}</a></h4>
                   <p>{description}</p>
                   <p class="meta">
                     <time datetime={isoDate(date)}>{isoDate(date).slice(5).replace('-', '/')}</time>
