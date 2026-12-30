@@ -1,5 +1,7 @@
 ---
 import { render } from 'astro:content';
+import MoreArticles from '../components/MoreArticles.astro';
+import Prose from '../components/Prose.astro';
 import Share from '../components/Share.astro';
 import Base from '../layouts/Base.astro';
 import { base, coverOf, getArticles, isoDate, tagHref, topicHref } from '../articles';
@@ -34,8 +36,9 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
       <Share url={pageUrl} title={title} />
     </header>
     <div class="article-body">
-      <div class="prose"><Content /></div>
+      <Prose><Content /></Prose>
       <Share url={pageUrl} title={title} native />
+      <MoreArticles article={article} />
       <p class="back"><a href={base}>所有文章</a></p>
     </div>
   </article>

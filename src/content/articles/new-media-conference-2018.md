@@ -41,9 +41,9 @@ tags: [媒體與內容, 活動筆記]
 
 ---
 
-![](./images/new-media-conference-2018-02.jpg)
+![講者在台上介紹 GQ 實驗室的機場漫畫](./images/new-media-conference-2018-02.jpg)
 
-![](./images/new-media-conference-2018-03.jpg)
+![講者在台上介紹郵筒造型的品牌活動](./images/new-media-conference-2018-03.jpg)
 
 <figure>
 

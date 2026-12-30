@@ -16,7 +16,7 @@ tags: [AI 應用, 台灣觀察]
 
 <figure>
 
-![](./images/taiwan-ai-trends-2025-01.jpg)
+![Google 搜尋趨勢：台灣過去 30 天，ChatGPT 的搜尋熱度最高，Gemini 居次並在期末上升](./images/taiwan-ai-trends-2025-01.jpg)
 
 <figcaption>
 
@@ -115,7 +115,7 @@ ChatGPT 穩居主流入口，Gemini 因 Google 的產品整合穩定成長，其
 
 -   [GMI Cloud](<https://www.gmicloud.ai/zh-tw>) 宣布在台投資 5 億美元建 AI 資料中心，將採用約 7000 顆 NVIDIA Blackwell GB300 GPU。預計 2026 前啟用，定位為 AI 工廠。
 
-[GMI Cloud攜輝達 砸5億美元在台建資料中心](<https://tw.stock.yahoo.com/news/gmi-cloud%E6%94%9C%E8%BC%9D%E9%81%94-%E7%A0%B85%E5%84%84%E7%BE%8E%E5%85%83%E5%9C%A8%E5%8F%B0%E5%BB%BA%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83-135952124.html>)
+GMI Cloud攜輝達 砸5億美元在台建資料中心（連結已失效）
 
 ### 政府資安政策，模型使用邊界
 
@@ -152,7 +152,7 @@ ChatGPT 穩居主流入口，Gemini 因 Google 的產品整合穩定成長，其
 
 <figure>
 
-![](./images/taiwan-ai-trends-2025-06.png)
+![五款 AI 付費方案比較表：ChatGPT Plus、Copilot Pro、Google AI Pro、Perplexity Pro、Claude Pro，月費都約 20 美元](./images/taiwan-ai-trends-2025-06.png)
 
 <figcaption>
 

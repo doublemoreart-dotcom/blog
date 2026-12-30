@@ -10,16 +10,16 @@ tags: [UX, AI 應用]
 
 <figure>
 
-![](./images/state-of-ux-2025-01.png)
+![UX Trends 2025 網站首頁，紫色、桃紅與黑色的幾何圖形](./images/state-of-ux-2025-01.png)
 
 <figcaption>
 
-[https://trends.uxdesign.cc/](<https://trends.uxdesign.cc/>)
+trends.uxdesign.cc（連結已失效）
 
 </figcaption>
 </figure>
 
-> [https://trends.uxdesign.cc/](<https://trends.uxdesign.cc/>)  
+> trends.uxdesign.cc（連結已失效）  
 > 原文來自 UX Collective 報告內容
 
 ### ▘本篇重新分類成四大重點：
@@ -206,7 +206,7 @@ End.
 \[6\] [The expanded scope and blurring boundaries of AI-powered design](<https://uxdesign.cc/the-future-of-ai-design-navigating-challenges-and-opportunities-2170c92d80bd>)  
 \[7\] [A design director’s dance with artificial intelligence in 2024](<https://uxdesign.cc/a-design-directors-dance-with-artificial-intelligence-in-2024-0285bda17153>)  
 \[8\] [AI’s 11 limitations for building digital products](<https://uxdesign.cc/ai-limitations-in-building-digital-product-product-designer-honest-review-01232447073b>)  
-\[9\] [The Relentless Inevitable](<https://jonlax.framer.ai/writing/the-relentless-inevitable>)  
+\[9\] The Relentless Inevitable（連結已失效）  
 \[10\] [Envisioning the near future](<https://jarango.com/2024/06/23/envisioning-near-future-ia-design/>)  
 \[11\] [Design doesn’t need to end like this](<https://medium.com/@heyjovo/it-doesnt-need-to-end-like-this-5565eb088d23>)  
 \[12\] [Vercel AI](<https://vercel.com/ai>)  

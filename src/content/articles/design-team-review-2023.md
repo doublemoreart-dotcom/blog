@@ -8,7 +8,7 @@ tags: [設計管理]
 
 ## 面臨團隊轉型的時刻，從個人找出團隊優勢。
 
-![](./images/design-team-review-2023-01.jpg)
+![手寫筆記：覆盤 2023 → 2024](./images/design-team-review-2023-01.jpg)
 
 ---
 

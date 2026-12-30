@@ -1,0 +1,27 @@
+---
+import { getArticles, hrefOf, relatedTo, type Article } from '../articles';
+
+interface Props {
+  article: Article;
+}
+
+const { article } = Astro.props;
+const all = await getArticles();
+// 列表由新到舊，所以前一項是較新的文章。
+const index = all.findIndex(({ id }) => id === article.id);
+const newer = all[index - 1];
+const older = all[index + 1];
+const related = relatedTo(article, all.filter((other) => other !== newer && other !== older));
+---
+<nav class="more" aria-label="更多文章">
+  <div class="pager">
+    {older && <a href={hrefOf(older)}><span>上一篇</span>{older.data.title}</a>}
+    {newer && <a class="newer" href={hrefOf(newer)}><span>下一篇</span>{newer.data.title}</a>}
+  </div>
+  <section>
+    <h2>相關文章</h2>
+    <ul>
+      {related.map((other) => <li><a href={hrefOf(other)}>{other.data.title}</a></li>)}
+    </ul>
+  </section>
+</nav>

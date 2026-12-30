@@ -35,7 +35,7 @@ Democratizing Design with Figma’s Dylan Field — [https://youtu.be/i2KEc-
 2.  AI 對設計工作的改變
 3.  設計師、開發者 與 AI 的關係
 
-![](./images/dylan-field-democratizing-design-02.png)
+![Dylan Field 坐在沙發上受訪](./images/dylan-field-democratizing-design-02.png)
 
 ### 1\. AI 會取代設計師嗎？
 
@@ -47,14 +47,14 @@ Democratizing Design with Figma’s Dylan Field — [https://youtu.be/i2KEc-
 -   「AI 會不會做所有設計？」  
     他指出，目前 AI 能做「第一稿草圖」但從草稿到最終產品仍需人團隊協作。換句話說，AI 是工具，而非代替者。
 
-![](./images/dylan-field-democratizing-design-03.png)
+![Dylan Field 在 FigJam 示範 Jambot 的白板畫面](./images/dylan-field-democratizing-design-03.png)
 
 ### 2\. AI 對設計工作的改變
 
 -   Dylan 提到 AI 將「降低門檻並提升上限」；意味著更多人可參與設計流程，同時間創作者能達到更高層次的創作。
 -   他以自身公司 Figma 的產品為例：如 FigJam（白板協作工具）、Dev Mode（設計轉碼工具）中，他們正探索如何把 AI 功能整合進設計流程中。比如 Jambot（他們的內部演示工具）在 FigJam 中可以從貼紙、草圖、提示（prompt）生成多種變化。
 
-![](./images/dylan-field-democratizing-design-04.png)
+![Dylan Field 與主持人在台上對談](./images/dylan-field-democratizing-design-04.png)
 
 ### 3\. 設計師、開發者 與 AI 的關係
 

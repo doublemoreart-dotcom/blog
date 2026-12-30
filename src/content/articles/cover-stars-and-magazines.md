@@ -6,7 +6,7 @@ topic: 社會與商業
 tags: [媒體與內容, 視覺設計]
 ---
 
-![](./images/cover-stars-and-magazines-01.jpg)
+![LINE TODAY 人物專題的手機截圖拼貼，上方寫著「封面人物 #今日筆記」](./images/cover-stars-and-magazines-01.jpg)
 
 ## #今日筆記<br>在LINE的體驗視角下<br>從 #封面人物 閒聊 #雜誌
 

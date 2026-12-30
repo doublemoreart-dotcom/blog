@@ -6,7 +6,7 @@ topic: AI 與科技
 tags: [Web3]
 ---
 
-![](./images/ideo-colab-01.png)
+![IDEO CoLab 網站首頁，標題為 IDEO's collaborative future lab](./images/ideo-colab-01.png)
 
 發現 #IDEOCoLab 近年成長與曝光快速\
 很早就開始佈局設計與區塊鏈之間的連結\
