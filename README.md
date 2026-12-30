@@ -1,6 +1,6 @@
 # dinopeng.com/blog
 
-Dino Peng 的文章精選，發布於 <https://dinopeng.com/blog/>。使用 Astro 產生靜態網頁，合併到 `main` 後由 GitHub Actions 自動上線。
+Dino's Blog，Dino Peng 的個人文章庫，發布於 <https://dinopeng.com/blog/>。使用 Astro 產生靜態網頁，合併到 `main` 後由 GitHub Actions 自動上線。
 
 ## 新增文章
 
