@@ -45,7 +45,11 @@ const email = 'doublemore.art@gmail.com';
   <body>
     <a class="skip-link" href="#main">跳到主要內容</a>
     <header class="site-header">
-      <a class="brand" href="https://dinopeng.com/">Dino Peng</a>
+      <p class="brand">
+        <a href="https://dinopeng.com/">Dino Peng</a>
+        <span aria-hidden="true">/</span>
+        <a href={base}>Dino's Blog</a>
+      </p>
       <nav aria-label="主要導覽">
         {nav.map(({ href, label }) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined}>{label}</a>)}
       </nav>

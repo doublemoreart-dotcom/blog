@@ -79,7 +79,8 @@ main {
 .site-footer p { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; margin: 0; }
 .site-footer p a { color: var(--paper); text-decoration: underline; }
 .site-footer p a:hover { color: var(--lime); }
-.brand { font-weight: 700; }
+.brand { display: flex; align-items: center; gap: 0.5em; margin: 0; font-weight: 700; }
+.brand span { color: var(--muted); font-weight: 400; }
 
 main { flex: 1; padding-block: clamp(3rem, 8vw, 6rem); }
 
