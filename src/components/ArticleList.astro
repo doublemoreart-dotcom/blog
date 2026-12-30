@@ -1,4 +1,5 @@
 ---
+import Search from './Search.astro';
 import { base, getArticles, hrefOf, isoDate, tagHref, topicHref, type Article } from '../articles';
 import { tagNames, topicNames, type Tag, type Topic } from '../taxonomy';
 
@@ -29,11 +30,13 @@ for (const article of shown) {
       <a href={topicHref(name)} aria-current={name === topic ? 'page' : undefined}>{name} <span class="count">{inTopic(name).length}</span></a>
     ))}
   </nav>
-  <nav class="tags" aria-label="文章標籤">
-    {tagNames.filter((name) => withTag(name).length > 0).map((name) => (
-      <a href={tagHref(name)} aria-current={name === tag ? 'page' : undefined}>#{name}</a>
-    ))}
-  </nav>
+  {shown === all && (
+    <Search>
+      <nav class="tags" aria-label="文章標籤">
+        {tagNames.filter((name) => withTag(name).length > 0).map((name) => <a href={tagHref(name)}>#{name}</a>)}
+      </nav>
+    </Search>
+  )}
 </div>
 {[...years].map(([year, months]) => (
   <section class="year" aria-labelledby={`y${year}`}>
@@ -46,7 +49,7 @@ for (const article of shown) {
             {articles.map((article) => {
               const { title, description, date, topic, tags } = article.data;
               return (
-                <li class="entry">
+                <li class="entry" data-id={article.id}>
                   <h4><a href={hrefOf(article)}>{title}</a></h4>
                   <p>{description}</p>
                   <p class="meta">
@@ -63,3 +66,10 @@ for (const article of shown) {
     </div>
   </section>
 ))}
+
+<script>
+  // 手機上分類可左右滑動，讓目前的分類一開始就看得到。
+  const topics = document.querySelector<HTMLElement>('.topics')!;
+  const current = topics.querySelector<HTMLElement>('[aria-current]');
+  if (current) topics.scrollLeft = current.offsetLeft - topics.offsetLeft - (topics.clientWidth - current.offsetWidth) / 2;
+</script>

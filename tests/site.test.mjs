@@ -23,6 +23,10 @@ test('站內連結與資源都在 /blog/ 底下且存在', () => {
   }
 });
 
+test('外部連結沒有夾帶反斜線', () => {
+  for (const page of pages) assert.doesNotMatch(read(page), /href="https?:[^"]*(?:\\|%5C)/, `${page}：網址夾帶反斜線`);
+});
+
 test('頁內錨點都有對應的標題', () => {
   for (const page of pages) {
     const html = read(page);
@@ -86,4 +90,18 @@ test('每篇文章都有下一步可走，圖片都有替代文字，且只有�
     assert.ok(images.slice(1).every((image) => image.includes('loading="lazy"')), `${slug}：後面的圖片不該優先載入`);
   });
   assert.ok(articles.some((slug) => read(`${slug}/index.html`).includes('fetchpriority="high"')), '沒有任何主圖優先載入');
+});
+
+test('搜尋資料涵蓋所有文章，文章都有閱讀時間', () => {
+  const home = read('index.html');
+  const ids = [...home.matchAll(/class="entry" data-id="([^"]+)"/g)].map(([, id]) => id);
+  const tagNav = home.match(/<nav class="tags"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  for (const [, href] of home.matchAll(/href="(\/blog\/tags\/[^"]+)"/g)) assert.ok(tagNav.includes(href), `搜尋裡缺少標籤 ${href}`);
+  const index = JSON.parse(read('search.json'));
+  assert.deepEqual(Object.keys(index).sort(), [...ids].sort());
+  for (const [id, text] of Object.entries(index)) {
+    assert.ok(text.length > 50, `${id}：搜尋內文太短`);
+    assert.doesNotMatch(text, /https?:\/\/|<\/?[a-z]+[ >]|!\[/, `${id}：搜尋內文殘留網址或標記`);
+    assert.match(read(`${id}/index.html`), /約 [1-9]\d* 分鐘/, `${id}：缺少閱讀時間`);
+  }
 });

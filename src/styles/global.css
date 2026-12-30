@@ -97,15 +97,48 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .masthead img { width: clamp(3.5rem, 10vw, 6rem); height: auto; border: 1px solid var(--line); border-radius: 50%; }
 .page-intro { max-width: 40em; margin: 1.25rem 0 0; color: var(--muted); font-size: 1.1rem; }
 
-.browse { display: grid; gap: 0.25rem; margin-top: 2rem; }
-.topics, .tags { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
-.topics a, .tags a { display: inline-flex; min-height: 44px; align-items: center; gap: 0.4em; text-decoration: none; }
-.tags { gap: 0 1.1rem; color: var(--muted); font-size: 0.9rem; }
+/* 找文章：只有一列。平常是分類與放大鏡，搜尋時換成搜尋框。 */
+.browse { display: flex; min-height: 44px; align-items: center; justify-content: space-between; gap: 0 1.25rem; margin-top: 2rem; }
+.topics { display: flex; min-width: 0; gap: 0 1.5rem; overflow-x: auto; scrollbar-width: none; }
+.topics a { display: inline-flex; flex: none; min-height: 44px; align-items: center; gap: 0.4em; text-decoration: none; }
+.topics a:focus-visible { outline-offset: -2px; }
 .count { color: var(--muted); font-family: var(--mono); font-size: 0.8em; }
 .browse a[aria-current] { color: var(--lime); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em; }
 
+.search-open { display: inline-flex; flex: none; width: 44px; height: 44px; align-items: center; justify-content: center; margin-right: -11px; padding: 0; border: 0; background: none; color: var(--paper); cursor: pointer; }
+.search-open:hover { color: var(--lime); }
+.search-open:focus-visible { outline: 2px solid var(--lime); }
+.search-open svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.browse:not(.searching) :is(.search, .found, .tags),
+.browse.searching :is(.topics, .search-open) { display: none; }
+.browse.searching { flex-wrap: wrap; }
+.tags { display: flex; flex-basis: 100%; flex-wrap: wrap; gap: 0 1.1rem; margin-top: 0.5rem; color: var(--muted); font-size: 0.9rem; }
+.tags a { display: inline-flex; min-height: 44px; align-items: center; text-decoration: none; }
+.tags a:hover { color: var(--lime); }
+.search { position: relative; display: flex; flex: 1; min-width: 0; align-items: center; max-width: 34rem; }
+.search label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.search svg { position: absolute; left: 0.9rem; width: 18px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
+.search input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0 0.9rem 0 2.6rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+.search input::placeholder { color: var(--muted); opacity: 1; }
+.search input:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+.found { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.entry mark { background: none; color: var(--lime); }
+[hidden] { display: none !important; }
+
 /* 三欄：年份、月份、文章。 */
 .year { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); margin-top: clamp(3rem, 7vw, 5rem); }
+.year:nth-child(1 of .year:not([hidden])) { margin-top: 2.5rem; }
 .month { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); }
 .year h2, .month h3 {
   margin: 0;
@@ -235,4 +268,6 @@ h1, h2, h3, h4 { line-height: 1.35; }
   .year, .month { display: block; }
   .year h2 { padding-block: 1rem; }
   .month h3 { padding-block: 0.8rem; }
+  .browse.searching .search { flex: 1 1 100%; }
+  .found:not(:empty) { flex-basis: 100%; padding-top: 0.75rem; }
 }
