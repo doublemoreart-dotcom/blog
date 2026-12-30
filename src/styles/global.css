@@ -196,22 +196,18 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.5em; }
 
-.more { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-.more a { text-decoration: none; }
-.more a:hover { color: var(--lime); }
-.pager { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 0.75rem; }
-.pager a { padding: 1rem 1.15rem; border: 1px solid var(--line); font-weight: 650; line-height: 1.5; }
-.pager a:hover { border-color: var(--lime); }
-.pager span { display: block; margin-bottom: 0.35rem; color: var(--muted); font-size: 0.875rem; font-weight: 400; }
-.more h2 { margin: 2.5rem 0 0.5rem; font-size: 1.1rem; }
+/* 文末只有一條線：手機版在分享上方，寬螢幕在這一區上方。其餘用留白與字重區分。 */
+.more { display: grid; gap: 2.5rem; margin-top: 2.5rem; }
+.more a { display: block; padding-block: 0.6rem; line-height: 1.5; text-decoration: none; }
+.more h2, .pager span { margin: 0; color: var(--muted); font-size: 0.875rem; font-weight: 400; line-height: 1.5; }
+.pager { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.5rem 2.5rem; }
+.pager a { padding-block: 0; font-weight: 650; }
+.pager span { display: block; margin-bottom: 0.35rem; }
 .more ul { margin: 0; padding: 0; list-style: none; }
-.more li { display: flex; align-items: baseline; justify-content: space-between; gap: 1.25rem; border-bottom: 1px solid var(--line); }
-.more li a { flex: 1; padding-block: 0.8rem; line-height: 1.5; }
-.more time { color: var(--muted); font-family: var(--mono); font-size: 0.8rem; }
 
 .page-text { max-width: 42rem; }
 
-.back { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.back { margin: 2.5rem 0 0; }
 
 @media (min-width: 960px) {
   .article {
@@ -232,6 +228,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
   /* 左欄一直看得到分享按鈕，文末就不重複。 */
   .article > header .share { display: block; margin-top: 1.5rem; }
   .article-body .share { display: none; }
+  .more { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 }
 
 @media (max-width: 700px) {
