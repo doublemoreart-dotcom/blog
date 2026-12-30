@@ -1,6 +1,36 @@
 ---
 import Base from '../layouts/Base.astro';
 import { base } from '../articles';
+
+const career = [
+  {
+    from: '2020/07', to: '現在', role: '創意總監', company: 'LeadBest',
+    text: '帶領設計團隊，以敏捷的方式協作，讓設計同時回應數位賦能與商業策略。',
+  },
+  {
+    from: '2020/02', to: '2020/07', role: '視覺總監', company: '台灣創新發展股份有限公司',
+    text: '加入集團的數位轉型團隊，從體驗與數據出發，協助優化會員體驗與品牌改造，並引導平面設計師建立數據思維與需求流程。',
+  },
+  {
+    from: '2018/12', to: '2020/02', role: '視覺設計總監', company: 'JUKSY',
+    text: '引導設計團隊建立工作流程，改善整體產品體驗與手機版介面，也為封面人物、影音節目與品牌廣編提供視覺風格。',
+  },
+  {
+    from: '2018/07', to: '2018/12', role: 'UI/UX 副理', company: 'udn 買東西',
+    text: '在電商競爭與集團轉型之際承接小型團隊，為產品體驗嘗試不同的可能。',
+  },
+  {
+    from: '2016/02', to: '2018/07', role: '藝術指導', company: 'Hiiir 時間軸科技／遠時數位科技 YSDT',
+    text: '改善 friDay 購物的電商體驗，並與公司高層協力，讓新商模「friDay 加購」落地。帶領設計中心的 UI/UX 設計師，與大團隊一同參與 Scrum。任職期間歷經集團合併。',
+  },
+  { from: '2014/06', to: '2016/01', role: '自由接案', company: 'Dinocreative' },
+  {
+    from: '2005/02', to: '2014/05', role: '共同創辦人暨總監', company: 'Doublemore Design Group',
+    text: '創立並經營設計公司超過九年，服務橫跨品牌識別、網站設計、整合行銷與媒體投放。曾為日商規劃年度品牌與廣告、協助美國廚具品牌在地化，也與藥商及肉乾品牌維持多年合作。',
+  },
+  { from: '2001/09', to: '2004/12', role: '創意執行', company: 'Comprador' },
+  { from: '1998/11', to: '1999/10', role: '網頁設計師', company: 'SYSTEX' },
+];
 ---
 <Base title="簡介｜Dino's Blog" description="Dino Peng，資深設計研究生 × AI 學習者。">
   <div class="masthead">
@@ -12,4 +42,18 @@ import { base } from '../articles';
     <p>長達 20 年以上的設計生涯，碰撞 AI 劇烈變動，並且正在持續重組所有產業。以往的經驗與 AI 帶來的衝擊，將我重新成為另一個身份，資深設計研究生，我期望透過 AI，重新學習如何研究、如何創作，也重新想像我的下一段人生。</p>
     <p>我不是用 AI 尋找捷徑，而是把它當成共同研究者、工具箱，也是迫使自己重新提問的練習對象。每件作品都是一次跨入陌生領域的學習：理解資料、拆解系統、提出問題，最後做出可以被使用的介面。這裡記錄的，不只是展示完成品，而是一個有經驗的設計工作者重新成為初學者的過程。</p>
   </div>
+  <section class="career" aria-labelledby="career">
+    <h2 id="career">工作經歷</h2>
+    <ol>
+      {career.map(({ from, to, role, company, text }) => (
+        <li>
+          <p class="period">{from} – {to}</p>
+          <div>
+            <h3>{role}<span>{company}</span></h3>
+            {text && <p>{text}</p>}
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
 </Base>
