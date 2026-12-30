@@ -95,6 +95,8 @@ test('每篇文章都有下一步可走，圖片都有替代文字，且只有�
 test('搜尋資料涵蓋所有文章，文章都有閱讀時間', () => {
   const home = read('index.html');
   const ids = [...home.matchAll(/class="entry" data-id="([^"]+)"/g)].map(([, id]) => id);
+  const tagNav = home.match(/<nav class="tags"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  for (const [, href] of home.matchAll(/href="(\/blog\/tags\/[^"]+)"/g)) assert.ok(tagNav.includes(href), `搜尋裡缺少標籤 ${href}`);
   const index = JSON.parse(read('search.json'));
   assert.deepEqual(Object.keys(index).sort(), [...ids].sort());
   for (const [id, text] of Object.entries(index)) {

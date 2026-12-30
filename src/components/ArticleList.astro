@@ -1,7 +1,7 @@
 ---
 import Search from './Search.astro';
 import { base, getArticles, hrefOf, isoDate, tagHref, topicHref, type Article } from '../articles';
-import { topicNames, type Tag, type Topic } from '../taxonomy';
+import { tagNames, topicNames, type Tag, type Topic } from '../taxonomy';
 
 interface Props {
   topic?: Topic;
@@ -30,7 +30,13 @@ for (const article of shown) {
       <a href={topicHref(name)} aria-current={name === topic ? 'page' : undefined}>{name} <span class="count">{inTopic(name).length}</span></a>
     ))}
   </nav>
-  {shown === all && <Search />}
+  {shown === all && (
+    <Search>
+      <nav class="tags" aria-label="文章標籤">
+        {tagNames.filter((name) => withTag(name).length > 0).map((name) => <a href={tagHref(name)}>#{name}</a>)}
+      </nav>
+    </Search>
+  )}
 </div>
 {[...years].map(([year, months]) => (
   <section class="year" aria-labelledby={`y${year}`}>

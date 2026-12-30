@@ -8,6 +8,7 @@ import { base } from '../articles';
   <input id="q" type="search" placeholder="搜尋標題、標籤或內文" enterkeyhint="search" />
 </search>
 <p class="found" role="status"></p>
+<slot />
 <noscript><style is:inline>.search-open { display: none !important; }</style></noscript>
 
 <script>
@@ -15,6 +16,7 @@ import { base } from '../articles';
   const input = search.querySelector('input')!;
   const browse = search.closest<HTMLElement>('.browse')!;
   const opener = browse.querySelector<HTMLButtonElement>('.search-open')!;
+  const tags = browse.querySelector<HTMLElement>('.tags')!;
   const status = document.querySelector<HTMLElement>('.found')!;
   // 全形英數視同半形。逐字轉換、長度不變，摘錄才能對回原文的位置。
   const normalize = (text: string) =>
@@ -62,14 +64,21 @@ import { base } from '../articles';
       summarize(entry, match ? words : []);
     }
     for (const group of groups) group.hidden = !group.querySelector('.entry:not([hidden])');
+    tags.hidden = words.length > 0;
     status.textContent = !words.length ? '' : !ready ? '搜尋中…' : found ? `找到 ${found} 篇` : '找不到相關文章，試試較短的關鍵字';
   }
 
-  // 平常只顯示分類與放大鏡；搜尋時，搜尋框取代分類那一列。
+  // 平常只顯示分類與放大鏡；點開後，搜尋框取代分類，下方列出標籤。
   const toggle = (open: boolean) => browse.classList.toggle('searching', open);
   opener.addEventListener('click', () => { toggle(true); input.focus(); });
-  input.addEventListener('blur', () => { if (!input.value.trim()) { input.value = ''; toggle(false); } });
-  input.addEventListener('keydown', (event) => {
+  browse.addEventListener('focusout', (event) => {
+    if (input.value.trim() || browse.contains(event.relatedTarget as Node | null)) return;
+    input.value = '';
+    toggle(false);
+  });
+  // 按下標籤時不讓搜尋框失去焦點，否則標籤會在點到之前先收起來。
+  tags.addEventListener('mousedown', (event) => event.preventDefault());
+  browse.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape' || event.isComposing) return;
     event.preventDefault();
     input.value = '';
