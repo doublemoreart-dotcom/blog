@@ -213,11 +213,11 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .view-switch:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
 .view-switch .icon { width: 22px; height: 22px; }
 .cards .view-switch .icon-grid_view, html:not(.cards) .view-switch .icon-view_agenda { display: none; }
-.cards .year { display: block; }
-.cards .year h2 { padding-top: 0; border: 0; }
-.cards .month h3 { display: none; }
-.cards .year > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1rem; margin-top: 1.25rem; }
-.cards :is(.month, .month ul) { display: contents; }
+/* 年份、月份沿用條列的左側欄位；只在年份之間留一條線。 */
+.cards .year { padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.cards .month + .month { margin-top: 2rem; }
+.cards :is(.year h2, .month h3) { padding-top: 1.4rem; border: 0; }
+.cards .month ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, max(15rem, 34%)), 1fr)); gap: 1rem; }
 .cards .entry { display: flex; flex-direction: column; padding: 1.5rem; border: 0; border-radius: 8px; background: var(--surface); }
 .cards .entry h4 { font-size: 1.125rem; line-height: 1.5; }
 .cards .entry > p { font-size: 0.9375rem; }
@@ -371,6 +371,9 @@ h1, h2, h3, h4 { line-height: 1.35; }
   .years::backdrop { background: rgb(0 0 0 / 60%); }
   .year h2 { padding-block: 1rem; }
   .month h3 { padding-block: 0.8rem; }
+  .cards .year { padding-top: 0; }
+  .cards .year h2 { padding-block: 1.25rem 0; }
+  .cards .month h3 { padding-block: 1rem; }
   .found:not(:empty) { flex-basis: 100%; padding-top: 0.75rem; }
 }
 
