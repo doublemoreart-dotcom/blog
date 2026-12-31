@@ -15,6 +15,7 @@ const { years, scope } = Astro.props;
   <button type="button" value="" aria-pressed="true">全部 <span class="count">{years.reduce((sum, { count }) => sum + count, 0)}</span></button>
   {years.map(({ year, count }) => <button type="button" value={year} aria-pressed="false">{year} <span class="count">{count}</span></button>)}
 </div>
+<button type="button" class="view-switch" aria-label="改為卡片瀏覽"><Icon name="grid_view" /><Icon name="view_agenda" /></button>
 <button type="button" class="search-open" aria-label="搜尋文章與標籤"><Icon name="search" /></button>
 <search class="search" data-index={`${base}search.json`}>
   <label for="q">搜尋文章</label>
@@ -23,7 +24,7 @@ const { years, scope } = Astro.props;
 </search>
 <p class="found" role="status"></p>
 <slot />
-<noscript><style is:inline>.search-open, .year-open { display: none !important; }</style></noscript>
+<noscript><style is:inline>.search-open, .year-open, .view-switch { display: none !important; }</style></noscript>
 
 <script>
   const search = document.querySelector<HTMLElement>('.search')!;
@@ -103,6 +104,17 @@ const { years, scope } = Astro.props;
     // 停在原本的位置往下讀；鍵盤焦點移到第一篇新出現的文章。
     entries.slice(entries.indexOf(next!) + 1).find(({ element }) => !element.hidden)?.element.querySelector<HTMLElement>('h4 a')!.focus({ preventScroll: true });
     scrollTo({ top, behavior: 'instant' });
+  });
+
+  // 切換卡片與條列，記住讀者的選擇。
+  const view = browse.querySelector<HTMLButtonElement>('.view-switch')!;
+  const root = document.documentElement;
+  const labelView = () => view.setAttribute('aria-label', root.classList.contains('cards') ? '改為條列瀏覽' : '改為卡片瀏覽');
+  labelView();
+  view.addEventListener('click', () => {
+    const cards = root.classList.toggle('cards');
+    labelView();
+    try { localStorage.setItem('view', cards ? 'cards' : 'list'); } catch { /* 無法儲存時只在這一頁生效。 */ }
   });
 
   // 平常只顯示分類與放大鏡；點開後，搜尋框取代分類，下方列出標籤。

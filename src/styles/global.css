@@ -207,6 +207,24 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .entry .meta a { position: relative; z-index: 1; }
 .meta time { font-family: var(--mono); }
 
+/* 卡片瀏覽：同一份列表換個排法。 */
+.view-switch { display: inline-flex; flex: none; width: 44px; height: 44px; align-items: center; justify-content: center; padding: 0; border: 0; background: none; color: var(--paper); cursor: pointer; }
+.view-switch:hover { color: var(--lime); }
+.view-switch:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+.view-switch .icon { width: 22px; height: 22px; }
+.cards .view-switch .icon-grid_view, html:not(.cards) .view-switch .icon-view_agenda { display: none; }
+.cards .year { display: block; }
+.cards .year h2 { padding-top: 0; border: 0; }
+.cards .month h3 { display: none; }
+.cards .year > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.cards :is(.month, .month ul) { display: contents; }
+.cards .entry { display: flex; flex-direction: column; padding: 1.5rem; border: 0; border-radius: 8px; background: var(--surface); }
+.cards .entry h4 { font-size: 1.125rem; line-height: 1.5; }
+.cards .entry > p { font-size: 0.9375rem; }
+/* 日期與分類固定在卡片底部，同一排才會對齊。 */
+.cards .entry > .meta { margin-top: auto; padding-top: 1.25rem; font-size: 0.875rem; }
+.cards .meta .tag { display: none; }
+
 /* 文章頁：寬螢幕時左欄固定標題與作者，右欄是內文。 */
 .article { max-width: 42rem; margin-inline: auto; }
 .article > header { padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
@@ -348,6 +366,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
   .browse { column-gap: 0.5rem; }
   /* 手機只留圖示，把空間讓給分類；年份從畫面底部滑出。 */
   .year-open:not(.active) span { display: none; }
+  .browse.searching .view-switch { display: none; }
   .years { position: fixed; inset: auto 0 0; width: auto; max-width: none; padding: 1rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom)); border-radius: 18px 18px 0 0; }
   .years::backdrop { background: rgb(0 0 0 / 60%); }
   .year h2 { padding-block: 1rem; }
