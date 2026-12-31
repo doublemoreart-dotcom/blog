@@ -89,11 +89,11 @@ tags: [平台經濟]
 
 <figure>
 
-![重磅！京东外卖App已完成开发，订单量会进一步吗？](./images/china-food-delivery-war-03.jpg)
+![重磅！京东外卖 App 已完成开发，订单量会进一步吗？](./images/china-food-delivery-war-03.jpg)
 
 <figcaption>
 
-[重磅！京东外卖App已完成开发，订单量会进一步吗？](<https://t.cj.sina.com.cn/articles/view/2842484907/a96ce0ab001016cgm>)
+[重磅！京东外卖 App 已完成开发，订单量会进一步吗？](<https://t.cj.sina.com.cn/articles/view/2842484907/a96ce0ab001016cgm>)
 
 </figcaption>
 </figure>
@@ -157,11 +157,11 @@ tags: [平台經濟]
 
 <figure>
 
-![Fortune雜誌─阿里美團京東又掀大戰，誰在買單？](./images/china-food-delivery-war-06.png)
+![Fortune 雜誌─阿里美團京東又掀大戰，誰在買單？](./images/china-food-delivery-war-06.png)
 
 <figcaption>
 
-[Fortune雜誌─阿里美團京東又掀大戰，誰在買單？](<https://hao.cnyes.com/post/181409>)
+[Fortune 雜誌─阿里美團京東又掀大戰，誰在買單？](<https://hao.cnyes.com/post/181409>)
 
 </figcaption>
 </figure>

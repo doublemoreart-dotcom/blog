@@ -67,7 +67,7 @@ tags: [AI 應用, Web3]
 
 這段時間裡，幾乎所有人都近乎相信著：元宇宙將成為下一代網路，而當下是最佳時機。
 
-> 延伸閱讀：[OpenSea前品牌經理、富比世30菁英又落馬，區塊鏈新創Kalder創辦人被控詐欺](<https://abmedia.io/kalder-founder-in-forbe-30-under-30-curese>)
+> 延伸閱讀：[OpenSea 前品牌經理、富比世30菁英又落馬，區塊鏈新創 Kalder 創辦人被控詐欺](<https://abmedia.io/kalder-founder-in-forbe-30-under-30-curese>)
 
 ---
 
@@ -117,7 +117,7 @@ Meta 自身也面臨同樣問題。[Reality Labs 投入數百億美元發展元�
 
 過去人們關心的是如何進入虛擬世界，到了今天是讓 AI 如何理解與代理操作真實世界。
 
-> 延伸閱讀：[Deepmind CEO專訪：Genie 3 世界模型革命來臨，AI從理解語言邁向理解現實](<https://www.patreon.com/ieo/posts/deepmind-fang-3-136299860>)
+> 延伸閱讀：[Deepmind CEO 專訪：Genie 3 世界模型革命來臨，AI 從理解語言邁向理解現實](<https://www.patreon.com/ieo/posts/deepmind-fang-3-136299860>)
 
 ---
 
@@ -144,7 +144,7 @@ Meta 自身也面臨同樣問題。[Reality Labs 投入數百億美元發展元�
 
 剩餘的則是在被大型科技公司收購後逐漸邊緣化。許多 VR 團隊在被吸收後，最終遭遇裁撤或重組，而原本投入元宇宙的資源，也重新流向 AI。
 
-> 延伸閱讀：[孩子愈玩愈躁，Roblox是讓全球家長焦慮的「下一個抖音」？](<https://www.cw.com.tw/article/5140801>)
+> 延伸閱讀：[孩子愈玩愈躁，Roblox 是讓全球家長焦慮的「下一個抖音」？](<https://www.cw.com.tw/article/5140801>)
 
 ---
 

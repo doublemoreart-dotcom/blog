@@ -96,7 +96,7 @@ ChatGPT 穩居主流入口，Gemini 因 Google 的產品整合穩定成長，其
 </figcaption>
 </figure>
 
-[馬斯克預測：3年內AI將解決38兆美元美債，20年後人類已不需要工作](<https://www.blocktempo.com/elon-musk-ai-forecast-us-debt-crisis-end-of-human-work/>)
+[馬斯克預測：3年內 AI 將解決38兆美元美債，20年後人類已不需要工作](<https://www.blocktempo.com/elon-musk-ai-forecast-us-debt-crisis-end-of-human-work/>)
 
 <figure>
 
@@ -115,14 +115,14 @@ ChatGPT 穩居主流入口，Gemini 因 Google 的產品整合穩定成長，其
 
 -   [GMI Cloud](<https://www.gmicloud.ai/zh-tw>) 宣布在台投資 5 億美元建 AI 資料中心，將採用約 7000 顆 NVIDIA Blackwell GB300 GPU。預計 2026 前啟用，定位為 AI 工廠。
 
-GMI Cloud攜輝達 砸5億美元在台建資料中心（連結已失效）
+GMI Cloud 攜輝達 砸5億美元在台建資料中心（連結已失效）
 
 ### 政府資安政策，模型使用邊界
 
 -   2025 年初政府明確禁止公部門使用 DeepSeek，理由包括資料外流與審查風險。（＊[公務機關不得使用 Deepseek AI 服務以防範資安風險](<https://moda.gov.tw/press/press-releases/15104>)）
 -   中系模型在台灣的採用空間受到限制，美系平台及本地模型因此獲得制度優勢。
 
-[DeepSeek新AI模型「匹敵Gemini和ChatGPT」](<https://hk.finance.yahoo.com/news/deepseek%E7%99%BC%E5%B8%83%E6%96%B0%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A8%A1%E5%9E%8B-%E7%A8%B1%E8%A1%A8%E7%8F%BE%E5%8F%AF%E8%88%87gemini%E5%92%8Cchatgpt%E7%9B%B8%E5%8C%B9%E6%95%B5-172129415.html>)
+[DeepSeek 新 AI 模型「匹敵 Gemini 和 ChatGPT」](<https://hk.finance.yahoo.com/news/deepseek%E7%99%BC%E5%B8%83%E6%96%B0%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A8%A1%E5%9E%8B-%E7%A8%B1%E8%A1%A8%E7%8F%BE%E5%8F%AF%E8%88%87gemini%E5%92%8Cchatgpt%E7%9B%B8%E5%8C%B9%E6%95%B5-172129415.html>)
 
 ### 台灣企業啟動，模型國產化布局
 
@@ -141,7 +141,7 @@ GMI Cloud攜輝達 砸5億美元在台建資料中心（連結已失效）
 
 [在 X 查看原貼文](<https://x.com/GeminiApp/status/1995534313044238347>)
 
-[Gemini、ChatGPT、Perplexity免費版哪個好用？5大常用AI工具特色、適用情境完整整理](<https://www.bnext.com.tw/article/84751/ai-free-tool-differences>)
+[Gemini、ChatGPT、Perplexity 免費版哪個好用？5大常用 AI 工具特色、適用情境完整整理](<https://www.bnext.com.tw/article/84751/ai-free-tool-differences>)
 
 ### 市場從好奇階段進入實用階段
 

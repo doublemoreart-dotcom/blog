@@ -8,26 +8,26 @@ tags: [Web3, 消費與品牌]
 
 ![LOUIS THE GAME 遊戲畫面：主角走在紫色城市中](./images/nft-luxury-louis-vuitton-01.jpg)
 
-因應Louis Vuitton 創辦人200年誕辰\
-推出了LOUIS THE GAME\
-這麼巧，遇到NFT爆發前的宇宙交叉處\
-LV集團除了與 Beeple\
-在新平台 WENEW 合作販售NFT外\
+因應 Louis Vuitton 創辦人200年誕辰\
+推出了 LOUIS THE GAME\
+這麼巧，遇到 NFT 爆發前的宇宙交叉處\
+LV 集團除了與 Beeple\
+在新平台 WENEW 合作販售 NFT 外\
 聽說 LOUISTHEGAME 的遊戲過程\
-還會預藏NFT的彩蛋等著大家來檢\
-拜託如果你們撿到了要截圖給我XD
+還會預藏 NFT 的彩蛋等著大家來檢\
+拜託如果你們撿到了要截圖給我 XD
 
 對於精品老店，這次合作 Beeple 話題十足\
 也會喚醒數位圈的吸引力\
-從遊戲化嘗試、到販售NFT標的手法\
+從遊戲化嘗試、到販售 NFT 標的手法\
 讓極少頻率涉獵區塊鏈的受眾\
 使用遊戲框架抓住用戶眼球\
-百年故事用於NFT跨領域的行銷方式\
+百年故事用於 NFT 跨領域的行銷方式\
 人們對於精品圈後續\
 或許新品發表除了實體場域的互動外\
 會多出幾分科技上的曖昧想像
 
-科技Ｘ行銷Ｘ精品：IP遊戲化、VR世代、NFT話題效應\
+科技Ｘ行銷Ｘ精品：IP 遊戲化、VR 世代、NFT 話題效應\
 皆暗示著 後精品時代\
 正在重新建構的數位語言\
 對於數位原住民們，創建新的品牌價值
@@ -44,7 +44,7 @@ LV集團除了與 Beeple\
 
 [iOS 下載處](https://apps.apple.com/us/app/louis-the-game/id1574401807)
 
-＊Android整體評價偏低，大概太吃效能＋各廠硬體整合差異性不齊，除了很多人異口同聲說，玩起來太暈了之外，後續效應持續觀察。
+＊Android 整體評價偏低，大概太吃效能＋各廠硬體整合差異性不齊，除了很多人異口同聲說，玩起來太暈了之外，後續效應持續觀察。
 
 > Louis Vuitton is issuing its first NFT collection along with, “Louis The Game”. WENEW is proud to partner on LOUIS200 by presenting the NFTs minted from the Louis Vuitton Ethereum wallet. Download the game here: https://louisvuitton.com/eng-us/stories/louis-200#!/videogame
 
