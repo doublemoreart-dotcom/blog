@@ -10,7 +10,7 @@ tags: [設計師職涯, 台灣觀察]
 
 ![機棚裡的大型聚光燈，把光集中打在遠處牆面](./images/design-stars-and-resources-01.jpg)
 
-<figcaption>聚光燈。照片：<a href="https://commons.wikimedia.org/wiki/File:Dryden_Model_Shop%27s_Tony_Frakowiak_remotely_flies_an_experimental_model_aircraft_being_powered_by_a_spotlight_operated_by_student_intern_Derrick_Barrett_(EC02-0179-2).jpg">NASA</a>，公有領域，已縮小尺寸</figcaption>
+<figcaption>聚光燈。照片：<a href="https://commons.wikimedia.org/wiki/File:Dryden_Model_Shop%27s_Tony_Frakowiak_remotely_flies_an_experimental_model_aircraft_being_powered_by_a_spotlight_operated_by_student_intern_Derrick_Barrett_(EC02-0179-2).jpg">NASA</a>，公有領域</figcaption>
 </figure>
 
 不談「設計明星」具有光環效應，但「資源集中」這件事情，確確實實發生著。

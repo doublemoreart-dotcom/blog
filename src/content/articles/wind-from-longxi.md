@@ -10,7 +10,7 @@ tags: [影視]
 
 ![山谷間的劍門關關樓](./images/wind-from-longxi-01.jpg)
 
-<figcaption>蜀道上的劍門關。照片：<a href="https://commons.wikimedia.org/wiki/File:Jianmenguan.JPG">Munford</a>，<a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a>，已縮小尺寸</figcaption>
+<figcaption>蜀道上的劍門關。照片：<a href="https://commons.wikimedia.org/wiki/File:Jianmenguan.JPG">Munford</a>，<a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></figcaption>
 </figure>
 
 風起隴西，從失守街亭拉起諜戰序幕，蜀漢育出司空曹專門設計給魏的諜報機構，但魏也不是吃素的，同時設立間軍司來對抗蜀漢的反情報機構。雙方情報精銳，在曹魏天水臥底多年的白帝，因街亭情報，遭對方另一臥底燭龍破解，司空曹內部不僅遭受政治內鬥，同時還需揪出內諜，蜀魏雙方算計機關，在各種情報流程中用盡心計，解除了外患卻發現不到隱憂，找出內賊卻苦於纏鬥三國不安的情勢中...

@@ -10,7 +10,7 @@ tags: [影視]
 
 ![房間角落的老式映像管電視](./images/long-vacation-kitagawa-01.jpg)
 
-<figcaption>老式映像管電視。照片：<a href="https://commons.wikimedia.org/wiki/File:-_panoramio_(253).jpg">hospedaje dodero</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>，已縮小尺寸</figcaption>
+<figcaption>老式映像管電視。照片：<a href="https://commons.wikimedia.org/wiki/File:-_panoramio_(253).jpg">hospedaje dodero</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></figcaption>
 </figure>
 
 重溫日劇「長假」，網飛這次上架神來一筆。

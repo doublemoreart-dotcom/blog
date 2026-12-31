@@ -10,7 +10,7 @@ tags: [設計師職涯]
 
 ![轉動中的蒸汽機飛輪](./images/slowest-flywheel-01.jpg)
 
-<figcaption>轉動中的飛輪。照片：<a href="https://commons.wikimedia.org/wiki/File:Duncan_Stewart_%26_Co_engine_flywheel_Crossness_Pumping_Station_London_England.jpg">Acabashi</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>，已縮小尺寸</figcaption>
+<figcaption>轉動中的飛輪。照片：<a href="https://commons.wikimedia.org/wiki/File:Duncan_Stewart_%26_Co_engine_flywheel_Crossness_Pumping_Station_London_England.jpg">Acabashi</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption>
 </figure>
 
 經過四十歲以後\

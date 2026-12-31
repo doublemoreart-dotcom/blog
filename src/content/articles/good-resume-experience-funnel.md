@@ -10,7 +10,7 @@ tags: [設計師職涯]
 
 ![面試中的兩人，桌上放著一份履歷](./images/good-resume-experience-funnel-01.jpg)
 
-<figcaption>面試現場。照片：<a href="https://www.flickr.com/photos/141761303@N08/24835247668">amtec_photos</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant">CC BY-SA 2.0</a>，未經修改</figcaption>
+<figcaption>面試現場。照片：<a href="https://www.flickr.com/photos/141761303@N08/24835247668">amtec_photos</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant">CC BY-SA 2.0</a></figcaption>
 </figure>
 
 我覺得一份好的履歷\

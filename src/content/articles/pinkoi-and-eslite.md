@@ -10,7 +10,7 @@ tags: [消費與品牌, 平台經濟]
 
 ![誠品敦南店以書堆成的倒數計時裝置，上方懸掛著書本](./images/pinkoi-and-eslite-01.jpg)
 
-<figcaption>誠品敦南店倒數閉店，2020 年 5 月 31 日。照片：<a href="https://commons.wikimedia.org/wiki/File:%E8%AA%A0%E5%93%81%E6%9B%B8%E5%BA%97%E6%95%A6%E5%8D%97%E5%BA%97_countdown_closure_20200531.jpg">MiNe</a>，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant">CC BY 2.0</a>，已裁切並縮小尺寸</figcaption>
+<figcaption>誠品敦南店倒數閉店，2020 年 5 月 31 日。照片：<a href="https://commons.wikimedia.org/wiki/File:%E8%AA%A0%E5%93%81%E6%9B%B8%E5%BA%97%E6%95%A6%E5%8D%97%E5%BA%97_countdown_closure_20200531.jpg">MiNe</a>，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant">CC BY 2.0</a></figcaption>
 </figure>
 
 Pinkoi，不是靠行銷亮點和產品開發多厲害起家的，或許瞇著眼看，與誠品基因有那麼相似感。

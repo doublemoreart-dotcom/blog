@@ -10,7 +10,7 @@ tags: [影視]
 
 ![好萊塢星光大道上的一顆星](./images/the-substance-01.jpg)
 
-<figcaption>好萊塢星光大道。照片：<a href="https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_Hollywood_Boulevard,_The_Doors_--_2012_--_5040.jpg">Dietmar Rabich</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>，已縮小尺寸</figcaption>
+<figcaption>好萊塢星光大道。照片：<a href="https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_Hollywood_Boulevard,_The_Doors_--_2012_--_5040.jpg">Dietmar Rabich</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption>
 </figure>
 
 《懼裂》（The Substance）

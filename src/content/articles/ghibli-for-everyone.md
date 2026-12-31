@@ -10,7 +10,7 @@ tags: [AI 應用, 視覺設計]
 
 ![樹林間的吉卜力美術館外觀](./images/ghibli-for-everyone-01.jpg)
 
-<figcaption>三鷹之森吉卜力美術館。照片：<a href="https://commons.wikimedia.org/wiki/File:Ext%C3%A9rieur_du_Mus%C3%A9e_Ghibli.jpg">Madame Tatillonne</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>，已縮小尺寸</figcaption>
+<figcaption>三鷹之森吉卜力美術館。照片：<a href="https://commons.wikimedia.org/wiki/File:Ext%C3%A9rieur_du_Mus%C3%A9e_Ghibli.jpg">Madame Tatillonne</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption>
 </figure>
 
 吉卜力的心血，被 AI 寫輪眼，天天的，每人每天，展示著自己的吉卜力生活。

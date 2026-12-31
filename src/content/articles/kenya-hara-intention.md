@@ -10,7 +10,7 @@ tags: [視覺設計]
 
 ![無印良品店面，招牌下有逛街的人](./images/kenya-hara-intention-01.jpg)
 
-<figcaption>無印良品新加坡門市，原研哉長期擔任品牌的藝術總監。照片：<a href="https://commons.wikimedia.org/wiki/File:Muji_Plaza_Singapura,_Singapore,_July_2017.jpg">Banej</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>，已縮小尺寸</figcaption>
+<figcaption>無印良品新加坡門市，原研哉長期擔任品牌的藝術總監。照片：<a href="https://commons.wikimedia.org/wiki/File:Muji_Plaza_Singapura,_Singapore,_July_2017.jpg">Banej</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></figcaption>
 </figure>
 
 原研哉\

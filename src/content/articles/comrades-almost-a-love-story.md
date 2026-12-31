@@ -10,7 +10,7 @@ tags: [影視]
 
 ![夜晚的香港街頭，路邊停著腳踏車，一人背對鏡頭](./images/comrades-almost-a-love-story-01.jpg)
 
-<figcaption>香港土瓜灣夜景。照片：<a href="https://commons.wikimedia.org/wiki/File:HK_Kln_City_%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%8D%80_Kowloon_City_District_%E9%A6%AC%E9%A0%AD%E8%A7%92_Ma_Tau_Kok_%E5%9C%9F%E7%93%9C%E7%81%A3_To_Kwa_Wan_%E7%BE%8E%E6%99%AF%E8%A1%97_Mei_King_Street_night_December_2021_SS2_01.jpg">Saidaim Baingmwooid</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>，已縮小尺寸</figcaption>
+<figcaption>香港土瓜灣夜景。照片：<a href="https://commons.wikimedia.org/wiki/File:HK_Kln_City_%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%8D%80_Kowloon_City_District_%E9%A6%AC%E9%A0%AD%E8%A7%92_Ma_Tau_Kok_%E5%9C%9F%E7%93%9C%E7%81%A3_To_Kwa_Wan_%E7%BE%8E%E6%99%AF%E8%A1%97_Mei_King_Street_night_December_2021_SS2_01.jpg">Saidaim Baingmwooid</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption>
 </figure>
 
 1. 1996年的大城小愛\

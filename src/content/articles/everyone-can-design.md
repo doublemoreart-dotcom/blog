@@ -10,7 +10,7 @@ tags: [AI 應用, 設計師職涯]
 
 ![圍成一圈的彩色鉛筆](./images/everyone-can-design-01.jpg)
 
-<figcaption>彩色鉛筆。照片：<a href="https://commons.wikimedia.org/wiki/File:Creative-desk-pens-school-2_(24300233966).jpg">Pixel.la</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>，已縮小尺寸</figcaption>
+<figcaption>彩色鉛筆。照片：<a href="https://commons.wikimedia.org/wiki/File:Creative-desk-pens-school-2_(24300233966).jpg">Pixel.la</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption>
 </figure>
 
 因為 AI 誕生，每個人都可以做「設計」。卻也將真正的設計師困在效率與品質的兩難。

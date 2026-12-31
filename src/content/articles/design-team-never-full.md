@@ -10,7 +10,7 @@ tags: [設計管理]
 
 ![空蕩的開放式辦公室](./images/design-team-never-full-01.jpg)
 
-<figcaption>無人的辦公空間。照片：<a href="https://commons.wikimedia.org/wiki/File:LOOM_office_workspaces.jpg">Loominade</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>，已縮小尺寸</figcaption>
+<figcaption>無人的辦公空間。照片：<a href="https://commons.wikimedia.org/wiki/File:LOOM_office_workspaces.jpg">Loominade</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption>
 </figure>
 
 設計團隊從啟動的建置也是如此\

@@ -10,7 +10,7 @@ tags: [AI 應用]
 
 ![從圓頂天窗望見的藍天](./images/ai-is-not-your-ceiling-01.jpg)
 
-<figcaption>圓頂天窗外的天空。照片：<a href="https://commons.wikimedia.org/wiki/File:Gateway_to_Heavens.jpg">Shubhanshu Dubey</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>，已縮小尺寸</figcaption>
+<figcaption>圓頂天窗外的天空。照片：<a href="https://commons.wikimedia.org/wiki/File:Gateway_to_Heavens.jpg">Shubhanshu Dubey</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption>
 </figure>
 
 普通人遇到使用 AI 最大的困境，是誤將 AI 當成他們的天花板。而且是「無限高的那種」。偏偏自我的經驗和認知，反而侷限了你對 AI 的能力偏見。

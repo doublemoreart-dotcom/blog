@@ -10,7 +10,7 @@ tags: [影視, 台灣觀察]
 
 ![台南神農街老屋的正面](./images/little-big-women-01.jpg)
 
-<figcaption>台南神農街。照片：<a href="https://commons.wikimedia.org/wiki/File:Shennong_Street,_Tainan_-_TainanShennong5495.jpg">lumoplank</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>，已縮小尺寸</figcaption>
+<figcaption>台南神農街。照片：<a href="https://commons.wikimedia.org/wiki/File:Shennong_Street,_Tainan_-_TainanShennong5495.jpg">lumoplank</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption>
 </figure>
 
 昨日《孤味》\

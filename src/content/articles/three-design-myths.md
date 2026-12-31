@@ -10,7 +10,7 @@ tags: [設計管理, 設計師職涯]
 
 ![貼滿各色便利貼的牆面](./images/three-design-myths-01.jpg)
 
-<figcaption>便利貼牆。照片：<a href="https://www.flickr.com/photos/9411449@N05/41634488012">Rosenfeld Media</a>，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant">CC BY 2.0</a>，已縮小尺寸</figcaption>
+<figcaption>便利貼牆。照片：<a href="https://www.flickr.com/photos/9411449@N05/41634488012">Rosenfeld Media</a>，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant">CC BY 2.0</a></figcaption>
 </figure>
 
 協作、細節、管理，僅供參考

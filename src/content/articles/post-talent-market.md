@@ -10,7 +10,7 @@ tags: [設計師職涯, 設計管理]
 
 ![空無一人的會議桌與椅子](./images/post-talent-market-01.jpg)
 
-<figcaption>會議室。照片：<a href="https://www.flickr.com/photos/60723528@N00/3946708876">Tim Dorr</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant">CC BY-SA 2.0</a>，已縮小尺寸</figcaption>
+<figcaption>會議室。照片：<a href="https://www.flickr.com/photos/60723528@N00/3946708876">Tim Dorr</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant">CC BY-SA 2.0</a></figcaption>
 </figure>
 
 前陣子在面試人以及跟一些公司老闆交談後，從人才端回看設計端，我醞釀一點現階段的感想與感覺。
