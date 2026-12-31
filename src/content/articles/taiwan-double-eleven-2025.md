@@ -63,7 +63,7 @@ tags: [台灣觀察, 平台經濟]
 -   [韓國電商巨頭 Coupang 以「Rocket Delivery」聞名](<https://www.bnext.com.tw/article/64927/coupang-xinyi-district>)，在韓國能做到下單後24小時內送達。這套模式於2022年起逐步進入台灣，並曾登上應用程式下載榜前列。根據摩根士丹利分析，Coupang 的台灣布局將成為其長期成長動能之一。
 -   該巨頭帶來的刺激是他們的服務標準。當它將「快速、準時、可追蹤」的履約效率引入市場後，台灣平台也不得不調整節奏。電商之間的比較，已從價格戰轉為配送戰與體驗戰。
 
-[Coupang酷澎「雙11」 母嬰品類業績成長強勁 紙尿布銷售增逾200％](<https://tw.news.yahoo.com/coupang%E9%85%B7%E6%BE%8E-%E9%9B%9911-%E6%AF%8D%E5%AC%B0%E5%93%81%E9%A1%9E%E6%A5%AD%E7%B8%BE%E6%88%90%E9%95%B7%E5%BC%B7%E5%8B%81-%E7%B4%99%E5%B0%BF%E5%B8%83%E9%8A%B7%E5%94%AE%E5%A2%9E%E9%80%BE200-034653508.html>)
+[Coupang 酷澎「雙11」 母嬰品類業績成長強勁 紙尿布銷售增逾200％](<https://tw.news.yahoo.com/coupang%E9%85%B7%E6%BE%8E-%E9%9B%9911-%E6%AF%8D%E5%AC%B0%E5%93%81%E9%A1%9E%E6%A5%AD%E7%B8%BE%E6%88%90%E9%95%B7%E5%BC%B7%E5%8B%81-%E7%B4%99%E5%B0%BF%E5%B8%83%E9%8A%B7%E5%94%AE%E5%A2%9E%E9%80%BE200-034653508.html>)
 
 <figure>
 
@@ -84,7 +84,7 @@ tags: [台灣觀察, 平台經濟]
 -   同時，物流速度與售後可靠性正在取代折扣幅度成為新關鍵。市場研究指出，越來越多消費者在意「24小時內到貨」或「免運門檻」這些服務細節。
 
 -   [從 PChome 24h 到蝦皮當日到貨，電商物流戰場將走向何方？ - INSIDE](<https://www.inside.com.tw/article/39644-where-is-the-ecommerce-logistics-battlefield-heading>)
--   [蝦皮推「全站大免運」！店取滿199、宅配滿490就OK，背後看中什麼效益？](<https://www.bnext.com.tw/article/85200/shopee-free-shipping>)
+-   [蝦皮推「全站大免運」！店取滿199、宅配滿490就 OK，背後看中什麼效益？](<https://www.bnext.com.tw/article/85200/shopee-free-shipping>)
 
 ## ➏ 新一輪的競爭
 

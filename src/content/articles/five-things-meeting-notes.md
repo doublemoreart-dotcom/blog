@@ -43,6 +43,6 @@ Atlassian 的 Confluence 後\
 對它們會有更多期待外\
 應是目前不可或缺的好工具之一
 
-與Confluence類似的工具很多\
-Notion其實也有其替代性\
+與 Confluence 類似的工具很多\
+Notion 其實也有其替代性\
 選擇合適的而非評價最好的

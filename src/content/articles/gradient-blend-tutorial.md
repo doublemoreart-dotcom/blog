@@ -9,7 +9,7 @@ tags: [視覺設計]
 扁平化設計，將視覺拉回純粹的詮釋。\
 設計師其實大多時候需要，純真。
 
-## 1. 開啟iPhone模板
+## 1. 開啟 iPhone 模板
 
 ![Illustrator 新增文件視窗，選取行動裝置的 iPhone 模板](./images/gradient-blend-tutorial-01.png)
 

@@ -66,12 +66,12 @@ tags: [設計管理, 活動筆記]
 設計轉前端的起手式 — Cat\
 體驗與數據的經驗論 — 嘉莉\
 品牌在數位上的創意 — KIWI (來賓：Richard)\
-金融業UIUX之旅 — Oly\
+金融業 UIUX 之旅 — Oly\
 潮流視覺風格的設計專家 — 鑾\
 資訊設計硬核之道 — XX\
 網頁設計的結構 — Yauko\
 數位廣告行銷&amp;GA — 大四\
-UX提案解密 — Rock
+UX 提案解密 — Rock
 
 ![三人在 LeadBest 標誌牆前合影，中間的人拿著紅色海報](./images/lcg-design-sharing-2021-02.jpg)
 

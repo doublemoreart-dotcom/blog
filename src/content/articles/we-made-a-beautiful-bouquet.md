@@ -13,7 +13,7 @@ tags: [影視]
 <figcaption>一束罌粟花。照片：<a href="https://commons.wikimedia.org/wiki/File:Poppies_bouquet_2017_G1.jpg">George Chernilevsky</a>，公有領域</figcaption>
 </figure>
 
-在MOD上翻到了花束般的戀愛\
+在 MOD 上翻到了花束般的戀愛\
 沒抱著太高期待，反而獲得更多慰藉\
 山音麥和八谷絹深夜的偶然相遇\
 起手式像極日版的愛在日落巴黎時\
