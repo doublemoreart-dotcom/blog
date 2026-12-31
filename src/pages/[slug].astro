@@ -30,8 +30,8 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
           {updated && <span>更新於 <time datetime={isoDate(updated)}>{isoDate(updated).replaceAll('-', '/')}</time></span>}
         </p>
       </div>
+      <p class="meta"><a href={topicHref(topic)}>{topic}</a></p>
       <p class="meta">
-        <a href={topicHref(topic)}>{topic}</a>
         {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
       </p>
       <Share url={pageUrl} title={title} />

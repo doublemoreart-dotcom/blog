@@ -22,6 +22,10 @@ for (const article of shown) {
   months.set(month, [...(months.get(month) ?? []), article]);
   years.set(year, months);
 }
+/** 先顯示最新的幾篇，按「繼續顯示」再往下加；其餘仍在頁面裡，搜尋引擎與未啟用 JavaScript 的讀者都看得到。 */
+const pageSize = 20;
+const later = new Set(shown.slice(pageSize));
+const allLater = (articles: Article[]) => articles.every((article) => later.has(article));
 const yearCounts = [...years].map(([year, months]) => ({ year, count: [...months.values()].flat().length }));
 ---
 <div class="browse">
@@ -40,17 +44,17 @@ const yearCounts = [...years].map(([year, months]) => ({ year, count: [...months
   </Search>
 </div>
 {[...years].map(([year, months]) => (
-  <section class="year" data-year={year} aria-labelledby={`y${year}`}>
+  <section class="year" data-year={year} hidden={allLater([...months.values()].flat())} aria-labelledby={`y${year}`}>
     <h2 id={`y${year}`}>{year}</h2>
     <div>
       {[...months].map(([month, articles]) => (
-        <section class="month" aria-labelledby={`y${year}-${month}`}>
+        <section class="month" hidden={allLater(articles)} aria-labelledby={`y${year}-${month}`}>
           <h3 id={`y${year}-${month}`}>{Number(month)}月</h3>
           <ul>
             {articles.map((article) => {
               const { description, date, topic, tags } = article.data;
               return (
-                <li class="entry" data-id={article.id} data-title={article.data.listTitle && article.data.title}>
+                <li class="entry" hidden={later.has(article)} data-id={article.id} data-title={article.data.listTitle && article.data.title}>
                   <h4><a href={hrefOf(article)}>{listTitle(article)}</a></h4>
                   <p>{description}</p>
                   <p class="meta">
@@ -67,8 +71,22 @@ const yearCounts = [...years].map(([year, months]) => ({ year, count: [...months
     </div>
   </section>
 ))}
+<button type="button" class="show-more" data-size={pageSize} hidden={later.size === 0}>繼續顯示 <span class="count">還有 {later.size} 篇</span></button>
+<noscript><style is:inline>.year[hidden], .month[hidden] { display: grid !important; } .entry[hidden] { display: list-item !important; } .show-more { display: none; }</style></noscript>
 
 <script>
+  // 捲到畫面內才上浮；同時進入畫面的項目依序間隔 140ms，最多等 420ms。數值與主站首頁相同。
+  if (document.documentElement.classList.contains('motion')) {
+    const observer = new IntersectionObserver((items) => {
+      items.filter((item) => item.isIntersecting).forEach(({ target }, index) => {
+        (target as HTMLElement).style.setProperty('--delay', `${Math.min(index, 3) * 140}ms`);
+        target.classList.add('is-visible');
+        observer.unobserve(target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    for (const target of document.querySelectorAll('.year h2, .month h3, .entry')) observer.observe(target);
+  }
+
   // 手機上分類可左右滑動，讓目前的分類一開始就看得到。
   const topics = document.querySelector<HTMLElement>('.topics')!;
   const current = topics.querySelector<HTMLElement>('[aria-current]');

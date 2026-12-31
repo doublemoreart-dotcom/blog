@@ -171,6 +171,10 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .entry mark { background: none; color: var(--lime); }
 [hidden] { display: none !important; }
 
+.show-more { display: flex; min-height: 48px; align-items: center; gap: 0.75em; margin: 2.5rem auto 0; padding: 0 1.5rem; border: 0; border-radius: 6px; background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
+.show-more:hover { color: var(--lime); }
+.show-more:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+
 /* 三欄：年份、月份、文章。 */
 .year { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); margin-top: clamp(3rem, 7vw, 5rem); }
 .year:nth-child(1 of .year:not([hidden])) { margin-top: 2.5rem; }
@@ -218,7 +222,8 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .byline .author::before { content: ""; position: absolute; left: 0; top: 50%; width: 48px; height: 48px; border-radius: 50%; transform: translateY(-50%); }
 .byline .author:hover { color: var(--lime); text-decoration-color: currentColor; }
 .byline time { font-family: var(--mono); }
-.article .meta { margin: 1rem 0 0; }
+.article .meta { margin: 1.25rem 0 0; }
+.article .meta + .meta { margin-top: 0; }
 .article .meta a { display: inline-flex; min-height: 32px; align-items: center; }
 
 .share p { margin: 0; color: var(--muted); font-size: 0.875rem; }
@@ -322,7 +327,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
 @media (min-width: 960px) and (min-height: 640px) {
   .article > header { position: sticky; top: 2rem; }
   /* 左欄一直看得到分享按鈕，文末就不重複。 */
-  .article > header .share { display: block; margin-top: 1.5rem; }
+  .article > header .share { display: block; margin-top: 3rem; }
   .article-body .share { display: none; }
   .more { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 }
@@ -354,3 +359,15 @@ h1, h2, h3, h4 { line-height: 1.35; }
   .years:popover-open { animation: years-in 0.18s ease-out; }
 }
 @keyframes years-in { from { opacity: 0; translate: 0 1rem; } }
+
+/* 列表頁的柔和上浮，節奏與主站首頁相同；系統設定減少動態時不套用。 */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .motion main > :is(.masthead, .page-title, .page-intro, .browse),
+  .motion .is-visible { animation: fade-up 900ms cubic-bezier(0.215, 0.61, 0.355, 1) var(--delay, 0ms) backwards; }
+  .motion main > .page-intro { --delay: 140ms; }
+  .motion main > .browse { --delay: 280ms; }
+  .motion :is(.year h2, .month h3, .entry):not(.is-visible) { opacity: 0; }
+}
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(18px); }
+}

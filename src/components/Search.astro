@@ -46,6 +46,12 @@ const { years, scope } = Astro.props;
   });
   const groups = [...document.querySelectorAll<HTMLElement>('.month, .year')];
 
+  // 一次多顯示 20 篇；換年份或關鍵字時從頭算起。
+  const more = document.querySelector<HTMLButtonElement>('.show-more')!;
+  const pageSize = Number(more.dataset.size);
+  let limit = pageSize;
+  const remember = (state: { year?: string; limit?: number }) => history.replaceState({ ...history.state, ...state }, '');
+
   // 內文等到要搜尋時才下載；下載前或失敗時，仍可搜尋標題、摘要與標籤。
   let loading: Promise<void> | undefined;
   let ready = false;
@@ -77,14 +83,27 @@ const { years, scope } = Astro.props;
     let found = 0;
     for (const entry of entries) {
       const match = (!year || entry.year === year) && words.every((word) => entry.listed.includes(word) || entry.text.includes(word));
-      entry.element.hidden = !match;
       if (match) found += 1;
+      entry.element.hidden = !match || found > limit;
       summarize(entry, match ? words : []);
     }
     for (const group of groups) group.hidden = !group.querySelector('.entry:not([hidden])');
+    more.hidden = found <= limit;
+    more.querySelector('span')!.textContent = `還有 ${found - limit} 篇`;
     tags.hidden = words.length > 0;
     status.textContent = !words.length ? '' : !ready ? '搜尋中…' : found ? `找到 ${found} 篇` : '找不到相關文章，試試較短的關鍵字';
   }
+
+  more.addEventListener('click', () => {
+    const next = entries.filter(({ element }) => !element.hidden).at(-1);
+    const top = scrollY;
+    limit += pageSize;
+    update();
+    remember({ limit });
+    // 停在原本的位置往下讀；鍵盤焦點移到第一篇新出現的文章。
+    entries.slice(entries.indexOf(next!) + 1).find(({ element }) => !element.hidden)?.element.querySelector<HTMLElement>('h4 a')!.focus({ preventScroll: true });
+    scrollTo({ top, behavior: 'instant' });
+  });
 
   // 平常只顯示分類與放大鏡；點開後，搜尋框取代分類，下方列出標籤。
   const toggle = (open: boolean) => browse.classList.toggle('searching', open);
@@ -100,10 +119,16 @@ const { years, scope } = Astro.props;
     if (event.key !== 'Escape' || event.isComposing || !browse.classList.contains('searching')) return;
     event.preventDefault();
     input.value = '';
+    restart();
     update();
     toggle(false);
     opener.focus();
   });
+
+  function restart() {
+    limit = pageSize;
+    remember({ limit });
+  }
 
   function pickYear(value: string) {
     year = value;
@@ -116,16 +141,17 @@ const { years, scope } = Astro.props;
   years.addEventListener('click', (event) => {
     const button = (event.target as Element).closest('button');
     if (!button) return;
+    restart();
     pickYear(button.value);
     // 記在這一筆瀏覽紀錄裡，從文章按「上一頁」回來時才能還原。
-    history.replaceState({ ...history.state, year }, '');
+    remember({ year });
     years.hidePopover();
     yearOpener.focus();
   });
   // 再點一次目前所在的分類（例如「全部」）會清除年份，重新列出所有文章。
   document.addEventListener('click', (event) => {
     const link = (event.target as Element).closest('a');
-    if (link?.href === location.href.split('#')[0]) history.replaceState({ ...history.state, year: '' }, '');
+    if (link?.href === location.href.split('#')[0]) remember({ year: '', limit: pageSize });
   });
   // 寬螢幕時面板對齊按鈕右下方；手機由樣式固定在畫面底部。
   const placeYears = () => {
@@ -139,13 +165,25 @@ const { years, scope } = Astro.props;
   });
   addEventListener('resize', () => { if (years.matches(':popover-open')) placeYears(); });
   input.addEventListener('focus', load);
-  input.addEventListener('input', () => { load(); update(); });
+  input.addEventListener('input', () => {
+    // 打字時結果要立刻出現，不播放上浮動態。
+    document.documentElement.classList.remove('motion');
+    restart();
+    load();
+    update();
+  });
   // 手機鍵盤按「搜尋」後收起鍵盤，讓結果露出來。
   input.addEventListener('keydown', (event) => { if (event.key === 'Enter' && !event.isComposing) input.blur(); });
   // 從文章按「上一頁」回來時，瀏覽器會還原關鍵字，這裡還原年份與結果。
+  function restore() {
+    const saved = history.state?.year ?? '';
+    limit = history.state?.limit ?? pageSize;
+    pickYear(yearButtons.some((button) => button.value === saved) ? saved : '');
+  }
+  // 先還原一次，頁面夠長，瀏覽器才回得到原本的捲動位置。
+  restore();
   addEventListener('pageshow', () => {
     if (input.value) { toggle(true); load(); }
-    const saved = history.state?.year ?? '';
-    if (yearButtons.some((button) => button.value === saved)) pickYear(saved);
+    restore();
   });
 </script>

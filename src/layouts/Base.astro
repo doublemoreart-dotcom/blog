@@ -12,9 +12,11 @@ interface Props {
   crumb?: string;
   /** 所在的分類或標籤，顯示在頁首，並讓「文章」維持亮起。 */
   section?: { label: string; href: string };
+  /** 列表頁：進入畫面的內容依序上浮，與主站首頁相同。 */
+  motion?: boolean;
 }
 
-const { title, description, type = 'website', noindex = false, image, crumb, section } = Astro.props;
+const { title, description, type = 'website', noindex = false, image, crumb, section, motion } = Astro.props;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 const imageUrl = new URL(image ?? '/assets/og-home.png', Astro.site).href;
 const { pathname } = Astro.url;
@@ -54,6 +56,12 @@ const analyticsId = 'G-58P1G2HS6C';
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="alternate" type="application/rss+xml" title="Dino's Blog" href={`${base}rss.xml`} />
     <link rel="sitemap" href={`${base}sitemap-index.xml`} />
+    {motion && (
+      <script is:inline>
+        // 從文章按「上一頁」回來時直接顯示，不重播動態。
+        if ('IntersectionObserver' in window && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') document.documentElement.classList.add('motion');
+      </script>
+    )}
     <!-- Google Analytics：只在正式網站載入，本機預覽不計入流量。 -->
     <script is:inline define:vars={{ analyticsId }}>
       if (location.hostname === 'dinopeng.com') {

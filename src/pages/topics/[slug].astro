@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 
 const { name } = Astro.props;
 ---
-<Base title={`${name}｜Dino's Blog`} description={`Dino Peng 的文章，分類：${name}。`} section={{ label: name, href: topicHref(name) }}>
+<Base title={`${name}｜Dino's Blog`} description={`Dino Peng 的文章，分類：${name}。`} section={{ label: name, href: topicHref(name) }} motion>
   <h1 class="page-title compact">{name}</h1>
   <ArticleList topic={name} />
 </Base>
