@@ -290,6 +290,11 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .more ul { margin: 0; padding: 0; list-style: none; }
 
 .page-text { max-width: 42rem; }
+/* 說明性質的頁面（隱私權）：字級比文章小一階。 */
+.page-title.compact { font-size: clamp(1.75rem, 4vw, 2.25rem); }
+.prose.compact { margin-top: 1.5rem; font-size: 0.9375rem; line-height: 1.8; }
+.prose.compact > * { margin-bottom: 1em; }
+.prose.compact h2 { margin-top: 2em; margin-bottom: 0.5em; font-size: 1.125rem; }
 
 .back { margin: 2.5rem 0 0; }
 .article .back a { display: inline-flex; align-items: center; gap: 0.5em; }
