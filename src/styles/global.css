@@ -107,20 +107,31 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .count { color: var(--muted); font-family: var(--mono); font-size: 0.8em; }
 .browse a[aria-current] { color: var(--lime); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em; }
 
+.year-open { display: inline-flex; flex: none; min-width: 44px; height: 44px; align-items: center; justify-content: center; gap: 0.4rem; padding: 0; border: 0; background: none; color: var(--paper); font: inherit; cursor: pointer; }
+.year-open .icon { width: 22px; height: 22px; }
+.year-open.active span { font-family: var(--mono); }
+.year-open:is(:hover, .active), .year-open:has(+ .years:popover-open) { color: var(--lime); }
+.year-open:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
 .years {
-  flex: none;
-  height: 44px;
-  padding: 0 1.3rem 0 0;
+  position: absolute;
+  inset: var(--top) var(--right) auto auto;
+  width: 19rem;
+  margin: 0;
+  padding: 0.6rem;
   border: 0;
-  appearance: none;
-  background: linear-gradient(45deg, transparent 50%, currentColor 50%) right 6px center / 5px 5px no-repeat, linear-gradient(-45deg, transparent 50%, currentColor 50%) right 1px center / 5px 5px no-repeat;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 18px 50px rgb(0 0 0 / 65%);
   color: var(--paper);
-  font: inherit;
-  cursor: pointer;
 }
-.years option { background: var(--surface); }
-.years:hover, .years:has(option:checked:not([value=""])) { color: var(--lime); }
-.years:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+.years:popover-open { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.25rem; }
+.years button { display: grid; min-height: 60px; place-content: center; padding: 0; border: 0; border-radius: 8px; background: none; color: inherit; font: 1rem/1.4 var(--mono); cursor: pointer; }
+.years button:first-child { display: flex; grid-column: 1 / -1; min-height: 44px; align-items: center; justify-content: center; gap: 0.5em; font-family: inherit; }
+.years button:is(:hover, [aria-pressed="true"]) { background: #1c2b27; }
+.years button:is(:hover, [aria-pressed="true"]), .years [aria-pressed="true"] .count { color: var(--lime); }
+.years button:focus-visible { outline: 2px solid var(--lime); outline-offset: -2px; }
+/* 不支援面板的舊瀏覽器不顯示年份篩選。 */
+@supports not selector(:popover-open) { .year-open, .years { display: none; } }
 .search-open { display: inline-flex; flex: none; width: 44px; height: 44px; align-items: center; justify-content: center; margin-right: -11px; padding: 0; border: 0; background: none; color: var(--paper); cursor: pointer; }
 .search-open:hover { color: var(--lime); }
 .search-open:focus-visible { outline: 2px solid var(--lime); }
@@ -313,7 +324,17 @@ h1, h2, h3, h4 { line-height: 1.35; }
 @media (max-width: 700px) {
   .career li { grid-template-columns: minmax(0, 1fr); }
   .year, .month { display: block; }
+  .browse { column-gap: 0.5rem; }
+  /* 手機只留圖示，把空間讓給分類；年份從畫面底部滑出。 */
+  .year-open:not(.active) span { display: none; }
+  .years { position: fixed; inset: auto 0 0; width: auto; max-width: none; padding: 1rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom)); border-radius: 18px 18px 0 0; }
+  .years::backdrop { background: rgb(0 0 0 / 60%); }
   .year h2 { padding-block: 1rem; }
   .month h3 { padding-block: 0.8rem; }
   .found:not(:empty) { flex-basis: 100%; padding-top: 0.75rem; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .years:popover-open { animation: years-in 0.18s ease-out; }
+}
+@keyframes years-in { from { opacity: 0; translate: 0 1rem; } }

@@ -22,6 +22,7 @@ for (const article of shown) {
   months.set(month, [...(months.get(month) ?? []), article]);
   years.set(year, months);
 }
+const yearCounts = [...years].map(([year, months]) => ({ year, count: [...months.values()].flat().length }));
 ---
 <div class="browse">
   <nav class="topics" aria-label="文章分類">
@@ -30,7 +31,7 @@ for (const article of shown) {
       <a href={topicHref(name)} aria-current={name === topic ? 'page' : undefined}>{name} <span class="count">{inTopic(name).length}</span></a>
     ))}
   </nav>
-  <Search years={[...years.keys()]} scope={topic ?? (tag && `#${tag}`)}>
+  <Search years={yearCounts} scope={topic ?? (tag && `#${tag}`)}>
     <nav class="tags" aria-label="文章標籤">
       {tagNames.filter((name) => withTag(name).length > 0).map((name) => (
         <a href={tagHref(name)} aria-current={name === tag ? 'page' : undefined}>#{name}</a>
