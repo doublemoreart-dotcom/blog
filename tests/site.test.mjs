@@ -6,8 +6,11 @@ const dist = new URL('../dist/', import.meta.url);
 const read = (path) => readFileSync(new URL(path, dist), 'utf8');
 const pages = readdirSync(dist, { recursive: true }).filter((file) => file.endsWith('.html'));
 
+// 這四個圖示由主站提供，是唯一允許的網域根目錄資源。
+const siteIcons = ['/favicon.ico', '/favicon-96.png', '/favicon.svg', '/apple-touch-icon.png'];
+
 test('產生必要檔案', () => {
-  for (const file of ['index.html', '404.html', 'rss.xml', 'sitemap-index.xml', 'favicon.png']) {
+  for (const file of ['index.html', '404.html', 'rss.xml', 'sitemap-index.xml']) {
     assert.ok(existsSync(new URL(file, dist)), `缺少 ${file}`);
   }
 });
@@ -15,6 +18,7 @@ test('產生必要檔案', () => {
 test('站內連結與資源都在 /blog/ 底下且存在', () => {
   for (const page of pages) {
     for (const [, url] of read(page).matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
+      if (siteIcons.includes(url)) continue;
       assert.ok(url.startsWith('/blog/'), `${page}：${url} 不在 /blog/ 底下`);
       const path = decodeURIComponent(url.slice('/blog/'.length));
       const file = path === '' || path.endsWith('/') ? `${path}index.html` : path;
@@ -65,6 +69,17 @@ test('每篇文章都能分享自己的網址，且分享縮圖存在', () => {
     const image = html.match(/property="og:image" content="https:\/\/dinopeng\.com([^"]+)"/)?.[1];
     assert.ok(image, `${slug}：缺少分享縮圖`);
     if (image.startsWith('/blog/')) assert.ok(existsSync(new URL(decodeURIComponent(image.slice(6)), dist)), `${slug}：找不到 ${image}`);
+  }
+});
+
+test('每一頁都使用主站圖示，非文章頁使用主站分享圖', () => {
+  for (const page of pages.filter((file) => !/^google[0-9a-f]+\.html$/.test(file))) {
+    const html = read(page);
+    const icons = [...html.matchAll(/<link rel="(?:icon|apple-touch-icon)"[^>]*href="([^"]+)"/g)].map(([, url]) => url);
+    assert.deepEqual(icons, siteIcons, `${page}：圖示不正確`);
+    if (html.includes('property="og:type" content="website"')) {
+      assert.ok(html.includes('property="og:image" content="https://dinopeng.com/assets/og-home.png"'), `${page}：分享圖不正確`);
+    }
   }
 });
 
