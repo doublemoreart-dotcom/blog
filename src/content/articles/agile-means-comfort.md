@@ -10,7 +10,7 @@ tags: [設計管理]
 
 ![貼著便利貼的看板，分成 To Do、Doing、Done 三欄](./images/agile-means-comfort-01.jpg)
 
-<figcaption>看板。照片：<a href="https://commons.wikimedia.org/wiki/File:Simple-kanban-board-.jpg">Jeff.lasovski</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hant">CC BY-SA 3.0</a>，已縮小尺寸</figcaption>
+<figcaption>看板。照片：<a href="https://commons.wikimedia.org/wiki/File:Simple-kanban-board-.jpg">Jeff.lasovski</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hant">CC BY-SA 3.0</a></figcaption>
 </figure>
 
 ## 其實嘛

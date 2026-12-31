@@ -10,7 +10,7 @@ tags: [視覺設計, 設計師職涯]
 
 ![車站外縱橫交錯、各自分岔的鐵道](./images/visual-vs-product-design-01.jpg)
 
-<figcaption>倫敦 Clapham Junction 站外的鐵道。照片：<a href="https://commons.wikimedia.org/wiki/File:Railway_tracks_and_points_at_Clapham_Junction_-_geograph.org.uk_-_2552768.jpg">Bill Boaden</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant">CC BY-SA 2.0</a>，已縮小尺寸</figcaption>
+<figcaption>倫敦 Clapham Junction 站外的鐵道。照片：<a href="https://commons.wikimedia.org/wiki/File:Railway_tracks_and_points_at_Clapham_Junction_-_geograph.org.uk_-_2552768.jpg">Bill Boaden</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant">CC BY-SA 2.0</a></figcaption>
 </figure>
 
 面向視覺設計與產品設計，是兩種不同類型的軌道。一旦落入細節，很多人其實並不想知道。他們只想用最快的速度，透過設計們的腦袋與手法，獲取他們想像的完成品。

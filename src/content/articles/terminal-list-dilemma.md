@@ -10,7 +10,7 @@ tags: [影視]
 
 ![一隻手正在移動西洋棋子](./images/terminal-list-dilemma-01.jpg)
 
-<figcaption>下一步棋。照片：<a href="https://commons.wikimedia.org/wiki/File:A_woman%27s_hand_holding_a_chess_piece._(51627977872).jpg">Nenad Stojkovic</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>，已縮小尺寸</figcaption>
+<figcaption>下一步棋。照片：<a href="https://commons.wikimedia.org/wiki/File:A_woman%27s_hand_holding_a_chess_piece._(51627977872).jpg">Nenad Stojkovic</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption>
 </figure>
 
 TheTerminalList\

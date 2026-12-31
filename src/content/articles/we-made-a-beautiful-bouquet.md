@@ -10,7 +10,7 @@ tags: [影視]
 
 ![玻璃瓶裡的紅色花束，花瓣落在桌上](./images/we-made-a-beautiful-bouquet-01.jpg)
 
-<figcaption>一束罌粟花。照片：<a href="https://commons.wikimedia.org/wiki/File:Poppies_bouquet_2017_G1.jpg">George Chernilevsky</a>，公有領域，已縮小尺寸</figcaption>
+<figcaption>一束罌粟花。照片：<a href="https://commons.wikimedia.org/wiki/File:Poppies_bouquet_2017_G1.jpg">George Chernilevsky</a>，公有領域</figcaption>
 </figure>
 
 在MOD上翻到了花束般的戀愛\

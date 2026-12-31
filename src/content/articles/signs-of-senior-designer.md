@@ -10,7 +10,7 @@ tags: [設計師職涯, 設計管理]
 
 ![桌上散放的手繪設計草圖](./images/signs-of-senior-designer-01.jpg)
 
-<figcaption>設計草圖。照片：<a href="https://www.flickr.com/photos/38869431@N00/9791626204">juhansonin</a>，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant">CC BY 2.0</a>，已縮小尺寸</figcaption>
+<figcaption>設計草圖。照片：<a href="https://www.flickr.com/photos/38869431@N00/9791626204">juhansonin</a>，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant">CC BY 2.0</a></figcaption>
 </figure>
 
 1. 不要看他說了什麼，而要看他為結果付出了什麼。

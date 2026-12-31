@@ -10,7 +10,7 @@ tags: [影視]
 
 ![台北關渡的夜色與河岸燈火](./images/the-soul-genre-mix-01.jpg)
 
-<figcaption>台北關渡夜景。照片：<a href="https://commons.wikimedia.org/wiki/File:112,_Taiwan,_%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E9%97%9C%E6%B8%A1%E9%87%8C_-_panoramio.jpg">Woodford Yang</a>，<a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>，已縮小尺寸</figcaption>
+<figcaption>台北關渡夜景。照片：<a href="https://commons.wikimedia.org/wiki/File:112,_Taiwan,_%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E9%97%9C%E6%B8%A1%E9%87%8C_-_panoramio.jpg">Woodford Yang</a>，<a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></figcaption>
 </figure>
 
 演員表現實在，張震、張鈞甯，及大陸新生代孫安可，為劇情增色不少。

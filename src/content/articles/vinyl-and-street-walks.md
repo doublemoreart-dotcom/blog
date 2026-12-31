@@ -10,7 +10,7 @@ tags: [媒體與內容]
 
 ![澀谷宇田川町的 Manhattan Records 黑膠唱片行店面](./images/vinyl-and-street-walks-01.jpg)
 
-<figcaption>澀谷宇田川町的 Manhattan Records，2019 年。照片：<a href="https://commons.wikimedia.org/wiki/File:Manhattan_Records,_Shibuya,_Tokyo_-_Apr_15,_2019.jpg">Mike Steele</a>，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant">CC BY 2.0</a>，已縮小尺寸</figcaption>
+<figcaption>澀谷宇田川町的 Manhattan Records，2019 年。照片：<a href="https://commons.wikimedia.org/wiki/File:Manhattan_Records,_Shibuya,_Tokyo_-_Apr_15,_2019.jpg">Mike Steele</a>，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant">CC BY 2.0</a></figcaption>
 
 </figure>
 

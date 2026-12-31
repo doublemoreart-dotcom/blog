@@ -10,7 +10,7 @@ tags: [設計管理]
 
 ![紅松鼠站在木欄杆上，舉起一隻手像在發問](./images/ask-dumb-questions-01.jpg)
 
-<figcaption>舉手發問的紅松鼠。照片：<a href="https://commons.wikimedia.org/wiki/File:Directing_the_Human_Traffic_(23406471769).jpg">Peter Trimming</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>，已裁切並縮小尺寸</figcaption>
+<figcaption>舉手發問的紅松鼠。照片：<a href="https://commons.wikimedia.org/wiki/File:Directing_the_Human_Traffic_(23406471769).jpg">Peter Trimming</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption>
 </figure>
 
 一直有朋友在問敏捷，要我給設計跑敏捷一點意見，我常說我仍是初心者和小嫩嫩，要給意見，不如舉例說說大家常遇到的問題。

@@ -10,7 +10,7 @@ tags: [影視]
 
 ![紅色霓虹燈下的香港街道與計程車](./images/my-wong-kar-wai-01.jpg)
 
-<figcaption>香港的霓虹街頭。照片：<a href="https://commons.wikimedia.org/wiki/File:Neon_lights_of_Hong_Kong_(51062882517).jpg">Raita Futo from Tokyo, Japan</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>，已縮小尺寸</figcaption>
+<figcaption>香港的霓虹街頭。照片：<a href="https://commons.wikimedia.org/wiki/File:Neon_lights_of_Hong_Kong_(51062882517).jpg">Raita Futo from Tokyo, Japan</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption>
 </figure>
 
 「東成西就」是在我國中時上映的。當時年少不識王家衛，港片對我們那些少年郎來說，就是一個喜劇盛世。第一次認識王家衛三個字應是在「春光乍洩」的海報裡；1997的這部電影，正適逢香港回歸。

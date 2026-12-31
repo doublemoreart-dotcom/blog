@@ -10,7 +10,7 @@ tags: [設計管理]
 
 ![空蕩的會議室，長桌兩側排著椅子](./images/discussion-provokes-thinking-01.jpg)
 
-<figcaption>會議開始之前。照片：<a href="https://commons.wikimedia.org/wiki/File:Benjamin_Child_2015_(Unsplash).jpg">Benjamin Child</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>，已縮小尺寸</figcaption>
+<figcaption>會議開始之前。照片：<a href="https://commons.wikimedia.org/wiki/File:Benjamin_Child_2015_(Unsplash).jpg">Benjamin Child</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption>
 </figure>
 
 討論是用來引發思考能力。

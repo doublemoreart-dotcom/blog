@@ -10,7 +10,7 @@ tags: [設計管理, 視覺設計]
 
 ![NASA 1975 年識別標準手冊的封面](./images/identity-system-difficulty-01.jpg)
 
-<figcaption>NASA 識別標準手冊，1975。照片：<a href="https://www.flickr.com/photos/90949166@N00/26259964894">davidgsteadman</a>，<a href="https://creativecommons.org/publicdomain/mark/1.0/deed.zh-hant">公有領域</a>，已縮小尺寸</figcaption>
+<figcaption>NASA 識別標準手冊，1975。照片：<a href="https://www.flickr.com/photos/90949166@N00/26259964894">davidgsteadman</a>，<a href="https://creativecommons.org/publicdomain/mark/1.0/deed.zh-hant">公有領域</a></figcaption>
 </figure>
 
 一家公司要嘗試識別上的系統性有多困難？並不是製造文件規範而已，而是平時要看到沒統一的地方就要雞婆提醒，讓團隊不斷地被催眠的過程。

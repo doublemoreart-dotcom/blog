@@ -10,7 +10,7 @@ tags: [設計管理]
 
 ![空拍台灣高山的稜線與茶園](./images/team-over-strongest-01.jpg)
 
-<figcaption>台中梨山的稜線。照片：<a href="https://commons.wikimedia.org/wiki/File:Lishan_High_Mountain_Tea_Plantation_Aerial_Ridge,_Taichung,_Taiwan.jpg">茶好玩</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>，已縮小尺寸</figcaption>
+<figcaption>台中梨山的稜線。照片：<a href="https://commons.wikimedia.org/wiki/File:Lishan_High_Mountain_Tea_Plantation_Aerial_Ridge,_Taichung,_Taiwan.jpg">茶好玩</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption>
 </figure>
 
 用人的小小看法。

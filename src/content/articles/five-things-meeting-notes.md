@@ -10,7 +10,7 @@ tags: [設計管理]
 
 ![鋼筆放在橘色筆記本上](./images/five-things-meeting-notes-01.jpg)
 
-<figcaption>鋼筆與筆記本。照片：<a href="https://commons.wikimedia.org/wiki/File:1902_John_Holland_(4317755160).jpg">Charles Barilleaux</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>，已縮小尺寸</figcaption>
+<figcaption>鋼筆與筆記本。照片：<a href="https://commons.wikimedia.org/wiki/File:1902_John_Holland_(4317755160).jpg">Charles Barilleaux</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption>
 </figure>
 
 深夜工作盤點分享

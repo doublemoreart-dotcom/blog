@@ -10,7 +10,7 @@ tags: [設計師職涯]
 
 ![木桌上的空白素描本、畫筆與水彩](./images/portfolio-as-life-stages-01.jpg)
 
-<figcaption>空白的素描本。照片：<a href="https://commons.wikimedia.org/wiki/File:A_notebook_with_paint_brushes.jpg">Tim Arterbury</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>，已縮小尺寸</figcaption>
+<figcaption>空白的素描本。照片：<a href="https://commons.wikimedia.org/wiki/File:A_notebook_with_paint_brushes.jpg">Tim Arterbury</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption>
 </figure>
 
 深深覺得這個世代\

@@ -10,7 +10,7 @@ tags: [影視, 台灣觀察]
 
 ![林森北路路牌與夜晚的霓虹牌樓](./images/light-the-night-gold-leaf-01.jpg)
 
-<figcaption>台北林森北路夜景。照片：<a href="https://commons.wikimedia.org/wiki/File:2009-04-25_%E5%8F%B0%E5%8C%97%E6%96%B0%E7%A6%8F%E5%AE%AE_%E6%81%AD%E7%A5%9D%E4%BF%9D%E5%84%80%E5%A4%A7%E5%A4%AB%E6%9A%A8%E4%BF%9D%E5%84%80%E5%B0%8A%E7%8E%8B%E8%81%96%E8%AA%95.jpg">rambler.panoramio</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>，已縮小尺寸</figcaption>
+<figcaption>台北林森北路夜景。照片：<a href="https://commons.wikimedia.org/wiki/File:2009-04-25_%E5%8F%B0%E5%8C%97%E6%96%B0%E7%A6%8F%E5%AE%AE_%E6%81%AD%E7%A5%9D%E4%BF%9D%E5%84%80%E5%A4%A7%E5%A4%AB%E6%9A%A8%E4%BF%9D%E5%84%80%E5%B0%8A%E7%8E%8B%E8%81%96%E8%AA%95.jpg">rambler.panoramio</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></figcaption>
 </figure>
 
 *提醒：以下會提到兩部劇的劇情。*
@@ -59,7 +59,7 @@ tags: [影視, 台灣觀察]
 
 ![黑白照片：戴斗笠的採茶人](./images/light-the-night-gold-leaf-02.jpg)
 
-<figcaption>約 1933 年的台灣茶園。照片：<a href="https://commons.wikimedia.org/wiki/File:Tea_plantation_in_Taiwan_around_1933.jpg">台灣總督府</a>，公有領域，已縮小尺寸</figcaption>
+<figcaption>約 1933 年的台灣茶園。照片：<a href="https://commons.wikimedia.org/wiki/File:Tea_plantation_in_Taiwan_around_1933.jpg">台灣總督府</a>，公有領域</figcaption>
 </figure>
 
 茶金的整體感觸...\
