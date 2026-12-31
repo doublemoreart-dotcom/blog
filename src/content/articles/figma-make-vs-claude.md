@@ -6,7 +6,7 @@ topic: AI 與科技
 tags: [AI 應用, 設計師職涯]
 ---
 
-![Figma Make 依「製作一個 Web3錢包的 App」產生的錢包介面](./images/figma-make-vs-claude-01.jpg)
+![Figma Make 依「製作一個 Web3 錢包的 App」產生的錢包介面](./images/figma-make-vs-claude-01.jpg)
 
 模糊需求測試生成情境\
 模型統一使用 Sonnet 4.6
