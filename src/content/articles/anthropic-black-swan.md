@@ -8,7 +8,7 @@ tags: [AI 應用, 平台經濟]
 
 ![資訊圖：Anthropic 從 AI 天花板到治理爭議，依時間列出模型迭代與爭議事件](./images/anthropic-black-swan-01.jpg)
 
-Dario Amodei 今年初曾公開主張政府應有權封殺 AI 模型。時間來到6月中旬，Anthropic 真的被美國政府下架（Mythos 5 與 Fable 5）。接著，又傳出最新報導指出，Anthropic 正與美國政府持續協商，希望很快能恢復 Fable 5 的服務。
+Dario Amodei 今年初曾公開主張政府應有權封殺 AI 模型。時間來到6月中旬，Anthropic 真的因美國政府的禁令，停用了 Mythos 5 與 Fable 5。接著，又傳出最新報導指出，Anthropic 正與美國政府持續協商，希望很快能恢復 Fable 5 的服務。
 
 過去三年，如果要挑一家公司最能代表 AI 產業的矛盾，OpenAI 可能遠遠不及 Anthropic。
 
