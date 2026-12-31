@@ -8,9 +8,9 @@ tags: [設計管理]
 
 <figure>
 
-![鐵捲門上貼滿彩色便利貼](./images/ask-dumb-questions-01.jpg)
+![紅松鼠站在木欄杆上，舉起一隻手像在發問](./images/ask-dumb-questions-01.jpg)
 
-<figcaption>貼滿意見的便利貼牆，攝於蘇黎世。照片：<a href="https://commons.wikimedia.org/wiki/File:%27Occupy_Paradeplatz%27_in_Z%C3%BCrich_2011-10-22_14-46-00_ShiftN.jpg">Roland zh</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>，已縮小尺寸</figcaption>
+<figcaption>舉手發問的紅松鼠。照片：<a href="https://commons.wikimedia.org/wiki/File:Directing_the_Human_Traffic_(23406471769).jpg">Peter Trimming</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>，已裁切並縮小尺寸</figcaption>
 </figure>
 
 一直有朋友在問敏捷，要我給設計跑敏捷一點意見，我常說我仍是初心者和小嫩嫩，要給意見，不如舉例說說大家常遇到的問題。
