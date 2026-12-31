@@ -89,6 +89,9 @@ main {
   .site-header:has(.brand [aria-current]) nav { gap: 1rem; }
 }
 
+/* 分類、標籤與文章頁：手機收起第一層，讓所在位置放得下。 */
+@media (max-width: 480px) { .in-section .home { display: none; } }
+
 main { flex: 1; padding-block: clamp(3rem, 8vw, 6rem); }
 
 h1, h2, h3, h4 { line-height: 1.35; }

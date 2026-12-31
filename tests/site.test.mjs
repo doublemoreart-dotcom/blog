@@ -143,3 +143,16 @@ test('搜尋資料涵蓋所有文章，文章都有閱讀時間', () => {
     assert.match(read(`${id}/index.html`), /約 [1-9]\d* 分鐘/, `${id}：缺少閱讀時間`);
   }
 });
+
+test('分類、標籤與文章頁的頁首都顯示所在位置', () => {
+  const skip = ['404.html', 'index.html', 'about/index.html', 'privacy/index.html'];
+  for (const page of pages) {
+    if (skip.includes(page) || page.startsWith('google')) continue;
+    const header = read(page).match(/<header class="site-header"[\s\S]*?<\/header>/)[0];
+    assert.match(header, /aria-current="true"[^>]*>文章</, `${page}：「文章」沒有亮起`);
+    const [, href, label] = header.match(/Dino(?:'|&#39;)s Blog<\/a>\s*<span[^>]*>\/<\/span>\s*<a href="([^"]+)"[^>]*>([^<]+)</) ?? [];
+    assert.ok(label, `${page}：頁首沒有所在位置`);
+    if (/^(topics|tags)\//.test(page)) assert.equal(`${href}index.html`, `/blog/${page}`, `${page}：所在位置不符`);
+    else assert.match(href, /^\/blog\/topics\//, `${page}：所在位置不是分類`);
+  }
+});

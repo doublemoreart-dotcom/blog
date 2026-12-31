@@ -1,5 +1,5 @@
 ---
-import { getArticles } from '../../articles';
+import { getArticles, topicHref } from '../../articles';
 import ArticleList from '../../components/ArticleList.astro';
 import Base from '../../layouts/Base.astro';
 import { topics, topicNames } from '../../taxonomy';
@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 
 const { name } = Astro.props;
 ---
-<Base title={`${name}｜Dino's Blog`} description={`Dino Peng 的文章，分類：${name}。`}>
+<Base title={`${name}｜Dino's Blog`} description={`Dino Peng 的文章，分類：${name}。`} section={{ label: name, href: topicHref(name) }}>
   <h1 class="page-title">{name}</h1>
   <ArticleList topic={name} />
 </Base>

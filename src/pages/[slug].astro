@@ -17,7 +17,7 @@ const { title, description, date, updated, topic, tags } = article.data;
 const { Content } = await render(article);
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 ---
-<Base title={`${title}｜Dino Peng`} description={description} type="article" image={coverOf(article) && `${base}og/${article.id}.jpg`}>
+<Base title={`${title}｜Dino Peng`} description={description} type="article" image={coverOf(article) && `${base}og/${article.id}.jpg`} section={{ label: topic, href: topicHref(topic) }}>
   <article class="article">
     <header>
       <p class="return"><a href={base}><Icon name="arrow_back" />所有文章</a></p>
