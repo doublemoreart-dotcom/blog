@@ -106,9 +106,11 @@ test('首頁、分類頁與標籤頁都能篩選年份並展開全部標籤', ()
   for (const page of ['index.html', 'topics/design/index.html', 'tags/web3/index.html']) {
     const html = read(page);
     const listed = [...html.matchAll(/class="year" data-year="(\d{4})"/g)].map(([, year]) => year);
-    const options = [...html.matchAll(/<option>(\d{4})<\/option>/g)].map(([, year]) => year);
+    const options = [...html.matchAll(/<button type="button" value="(\d{4})"[^>]*>\d{4} <span class="count">(\d+)</g)];
+    const counts = html.split('class="year" data-year="').slice(1).map((part) => part.split('class="entry"').length - 1);
     assert.ok(listed.length > 0);
-    assert.deepEqual(options, listed, `${page}：年份選項與列表不符`);
+    assert.deepEqual(options.map(([, year]) => year), listed, `${page}：年份選項與列表不符`);
+    assert.deepEqual(options.map(([, , count]) => Number(count)), counts, `${page}：年份篇數與列表不符`);
     assert.deepEqual(tagLinks(html), all, `${page}：標籤不完整`);
   }
 });

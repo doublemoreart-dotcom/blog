@@ -3,17 +3,18 @@ import Icon from './Icon.astro';
 import { base } from '../articles';
 
 interface Props {
-  years: string[];
+  years: { year: string; count: number }[];
   /** 分類或標籤頁只搜尋該頁的文章。 */
   scope?: string;
 }
 
 const { years, scope } = Astro.props;
 ---
-<select class="years" aria-label="篩選年份">
-  <option value="">年份</option>
-  {years.map((year) => <option>{year}</option>)}
-</select>
+<button type="button" class="year-open" popovertarget="years" aria-label="篩選年份"><Icon name="calendar_today" /><span>年份</span></button>
+<div id="years" class="years" popover role="group" aria-label="篩選年份">
+  <button type="button" value="" aria-pressed="true">全部 <span class="count">{years.reduce((sum, { count }) => sum + count, 0)}</span></button>
+  {years.map(({ year, count }) => <button type="button" value={year} aria-pressed="false">{year} <span class="count">{count}</span></button>)}
+</div>
 <button type="button" class="search-open" aria-label="搜尋文章與標籤"><Icon name="search" /></button>
 <search class="search" data-index={`${base}search.json`}>
   <label for="q">搜尋文章</label>
@@ -22,14 +23,17 @@ const { years, scope } = Astro.props;
 </search>
 <p class="found" role="status"></p>
 <slot />
-<noscript><style is:inline>.search-open, .years { display: none !important; }</style></noscript>
+<noscript><style is:inline>.search-open, .year-open { display: none !important; }</style></noscript>
 
 <script>
   const search = document.querySelector<HTMLElement>('.search')!;
   const input = search.querySelector('input')!;
   const browse = search.closest<HTMLElement>('.browse')!;
   const opener = browse.querySelector<HTMLButtonElement>('.search-open')!;
-  const years = browse.querySelector<HTMLSelectElement>('.years')!;
+  const yearOpener = browse.querySelector<HTMLButtonElement>('.year-open')!;
+  const years = browse.querySelector<HTMLElement>('.years')!;
+  const yearButtons = [...years.querySelectorAll('button')];
+  let year = '';
   const tags = browse.querySelector<HTMLElement>('.tags')!;
   const status = document.querySelector<HTMLElement>('.found')!;
   // 全形英數視同半形。逐字轉換、長度不變，摘錄才能對回原文的位置。
@@ -72,7 +76,7 @@ const { years, scope } = Astro.props;
     const words = normalize(input.value).split(/\s+/).filter(Boolean);
     let found = 0;
     for (const entry of entries) {
-      const match = (!years.value || entry.year === years.value) && words.every((word) => entry.listed.includes(word) || entry.text.includes(word));
+      const match = (!year || entry.year === year) && words.every((word) => entry.listed.includes(word) || entry.text.includes(word));
       entry.element.hidden = !match;
       if (match) found += 1;
       summarize(entry, match ? words : []);
@@ -101,14 +105,47 @@ const { years, scope } = Astro.props;
     opener.focus();
   });
 
-  years.addEventListener('change', update);
+  function pickYear(value: string) {
+    year = value;
+    for (const button of yearButtons) button.setAttribute('aria-pressed', String(button.value === year));
+    yearOpener.classList.toggle('active', year !== '');
+    yearOpener.querySelector('span')!.textContent = year || '年份';
+    yearOpener.setAttribute('aria-label', year ? `篩選年份，目前是 ${year}` : '篩選年份');
+    update();
+  }
+  years.addEventListener('click', (event) => {
+    const button = (event.target as Element).closest('button');
+    if (!button) return;
+    pickYear(button.value);
+    // 記在這一筆瀏覽紀錄裡，從文章按「上一頁」回來時才能還原。
+    history.replaceState({ ...history.state, year }, '');
+    years.hidePopover();
+    yearOpener.focus();
+  });
+  // 再點一次目前所在的分類（例如「全部」）會清除年份，重新列出所有文章。
+  document.addEventListener('click', (event) => {
+    const link = (event.target as Element).closest('a');
+    if (link?.href === location.href.split('#')[0]) history.replaceState({ ...history.state, year: '' }, '');
+  });
+  // 寬螢幕時面板對齊按鈕右下方；手機由樣式固定在畫面底部。
+  const placeYears = () => {
+    const { bottom, right } = yearOpener.getBoundingClientRect();
+    years.style.setProperty('--top', `${bottom + scrollY + 8}px`);
+    years.style.setProperty('--right', `${document.documentElement.clientWidth - right}px`);
+  };
+  years.addEventListener('beforetoggle', (event) => { if (event.newState === 'open') placeYears(); });
+  years.addEventListener('toggle', (event) => {
+    if (event.newState === 'open') yearButtons.find((button) => button.value === year)?.focus({ preventScroll: true });
+  });
+  addEventListener('resize', () => { if (years.matches(':popover-open')) placeYears(); });
   input.addEventListener('focus', load);
   input.addEventListener('input', () => { load(); update(); });
   // 手機鍵盤按「搜尋」後收起鍵盤，讓結果露出來。
   input.addEventListener('keydown', (event) => { if (event.key === 'Enter' && !event.isComposing) input.blur(); });
-  // 從文章按「上一頁」回來時，瀏覽器會還原關鍵字與年份，這裡還原結果。
+  // 從文章按「上一頁」回來時，瀏覽器會還原關鍵字，這裡還原年份與結果。
   addEventListener('pageshow', () => {
     if (input.value) { toggle(true); load(); }
-    if (input.value || years.value) update();
+    const saved = history.state?.year ?? '';
+    if (yearButtons.some((button) => button.value === saved)) pickYear(saved);
   });
 </script>
