@@ -60,7 +60,7 @@ const yearCounts = [...years].map(([year, months]) => ({ year, count: [...months
                   <p class="meta">
                     <time datetime={isoDate(date)}>{isoDate(date).slice(5).replace('-', '/')}</time>
                     <a href={topicHref(topic)}>{topic}</a>
-                    {tags.map((name) => <a href={tagHref(name)}>#{name}</a>)}
+                    {tags.map((name) => <a class="tag" href={tagHref(name)}>#{name}</a>)}
                   </p>
                 </li>
               );

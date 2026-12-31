@@ -60,6 +60,8 @@ const analyticsId = 'G-58P1G2HS6C';
       <script is:inline>
         // 從文章按「上一頁」回來時直接顯示，不重播動態。
         if ('IntersectionObserver' in window && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') document.documentElement.classList.add('motion');
+        // 畫面出現前先套用讀者上次選的瀏覽方式。
+        try { if (localStorage.getItem('view') === 'cards') document.documentElement.classList.add('cards'); } catch {}
       </script>
     )}
     <!-- Google Analytics：只在正式網站載入，本機預覽不計入流量。 -->
