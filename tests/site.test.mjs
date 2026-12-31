@@ -132,7 +132,7 @@ test('首頁、分類頁與標籤頁都能篩選年份並展開全部標籤', ()
 
 test('搜尋資料涵蓋所有文章，文章都有閱讀時間', () => {
   const home = read('index.html');
-  const ids = [...home.matchAll(/class="entry" data-id="([^"]+)"/g)].map(([, id]) => id);
+  const ids = [...home.matchAll(/class="entry"(?: hidden)? data-id="([^"]+)"/g)].map(([, id]) => id);
   const tagNav = home.match(/<nav class="tags"[\s\S]*?<\/nav>/)?.[0] ?? '';
   for (const [, href] of home.matchAll(/href="(\/blog\/tags\/[^"]+)"/g)) assert.ok(tagNav.includes(href), `搜尋裡缺少標籤 ${href}`);
   const index = JSON.parse(read('search.json'));
@@ -154,5 +154,17 @@ test('分類、標籤與文章頁的頁首都顯示所在位置', () => {
     assert.ok(label, `${page}：頁首沒有所在位置`);
     if (/^(topics|tags)\//.test(page)) assert.equal(`${href}index.html`, `/blog/${page}`, `${page}：所在位置不符`);
     else assert.match(href, /^\/blog\/topics\//, `${page}：所在位置不是分類`);
+  }
+});
+
+test('列表先顯示最新 20 篇，其餘等讀者按「繼續顯示」', () => {
+  for (const page of pages.filter((file) => file === 'index.html' || /^(topics|tags)\//.test(file))) {
+    const html = read(page);
+    const entries = [...html.matchAll(/<li class="entry"( hidden)?/g)].map(([, hidden]) => !hidden);
+    const first = Math.min(20, entries.length);
+    assert.deepEqual(entries, entries.map((_, index) => index < first), `${page}：先顯示的篇數不符`);
+    const [, hidden, rest] = html.match(/<button type="button" class="show-more"[^>]*?( hidden)?>繼續顯示 <span class="count">還有 (\d+) 篇/);
+    assert.equal(Number(rest), entries.length - first, `${page}：剩餘篇數不符`);
+    assert.equal(Boolean(hidden), entries.length <= 20, `${page}：「繼續顯示」的顯示狀態不符`);
   }
 });
