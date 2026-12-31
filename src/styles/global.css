@@ -297,6 +297,7 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose .accent { color: var(--lime); font-weight: 600; }
 /* 說明性質的頁面（隱私權）：字級比文章小一階。 */
 .page-title.compact { font-size: clamp(1.75rem, 4vw, 2.25rem); }
+.page-title.compact + .browse { margin-top: 1.25rem; }
 .prose.compact { margin-top: 1.5rem; color: var(--muted); font-size: 0.9375rem; line-height: 1.8; }
 .prose.compact > * { margin-bottom: 1em; }
 .prose.compact h2 { margin-top: 2em; margin-bottom: 0.5em; font-size: 1.125rem; }
