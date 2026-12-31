@@ -8,9 +8,11 @@ interface Props {
   type?: 'website' | 'article';
   noindex?: boolean;
   image?: string;
+  /** 接在頁首「Dino's Blog」後面的目前頁名。 */
+  crumb?: string;
 }
 
-const { title, description, type = 'website', noindex = false, image } = Astro.props;
+const { title, description, type = 'website', noindex = false, image, crumb } = Astro.props;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 const imageUrl = new URL(image ?? '/assets/og-home.png', Astro.site).href;
 const nav = [
@@ -67,6 +69,7 @@ const analyticsId = 'G-58P1G2HS6C';
         <a href="https://dinopeng.com/">Dino Peng</a>
         <span aria-hidden="true">/</span>
         <a href={base}>Dino's Blog</a>
+        {crumb && <><span aria-hidden="true">/</span><a href={Astro.url.pathname} aria-current="page">{crumb}</a></>}
       </p>
       <nav aria-label="主要導覽">
         {nav.map(({ href, label }) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined}>{label}</a>)}
