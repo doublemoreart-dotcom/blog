@@ -4,6 +4,7 @@ description: "數位就是無限賽局的領跑員。"
 date: 2023-10-28
 topic: AI 與科技
 tags: [媒體與內容]
+lead: center
 ---
 
 <figure>

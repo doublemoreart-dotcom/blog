@@ -10,11 +10,11 @@ UX 不再只是設計「好用」的體驗，而是設計「捨不得關掉」�
 
 <figure>
 
-![攝影師：Miguel Á. Padriñán: https://www.pexels.com/zh-tw/photo/1111367/](./images/dark-patterns-01.jpg)
+![攝影師：Miguel Á. Padriñán](./images/dark-patterns-01.jpg)
 
 <figcaption>
 
-攝影師：Miguel Á. Padriñán: [https://www.pexels.com/zh-tw/photo/1111367/](<https://www.pexels.com/zh-tw/photo/1111367/>)
+攝影師：Miguel Á. Padriñán，[Pexels](<https://www.pexels.com/zh-tw/photo/1111367/>)
 
 </figcaption>
 </figure>
@@ -294,4 +294,4 @@ Photo by [Markus Winkler](<https://unsplash.com/@markuswinkler>) on [Unsplash](
 
 ↓
 
-<em>※ 本文部分內容與案例取材自 TED 講者 Sally Woellner 的演講〈Dark Patterns: How Design Seeks to Control Us〉。原始影片與文字稿請見：</em>[<em>https://www.ted.com/talks/sally\_woellner\_dark\_patterns\_how\_design\_seeks\_to\_control\_us?language=zh-cn</em>](<https://www.ted.com/talks/sally_woellner_dark_patterns_how_design_seeks_to_control_us?language=zh-cn>)
+<em>※ 本文部分內容與案例取材自 TED 講者 Sally Woellner 的演講〈Dark Patterns: How Design Seeks to Control Us〉。原始影片與文字稿請見：</em>[<em>TED 演講頁面</em>](<https://www.ted.com/talks/sally_woellner_dark_patterns_how_design_seeks_to_control_us?language=zh-cn>)

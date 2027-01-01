@@ -4,6 +4,7 @@ description: "設計是近代產物，目前台灣仍是磨合期"
 date: 2023-09-05
 topic: 設計
 tags: [台灣觀察, 設計管理]
+lead: center
 ---
 
 <figure>

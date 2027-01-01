@@ -4,6 +4,7 @@ description: "生態系的框，企業有時是看不到的，價值結構是一
 date: 2022-11-28
 topic: 社會與商業
 tags: [平台經濟]
+lead: center
 ---
 
 ![貼在牆上的手寫便利貼，整理生態系競爭策略第一章的重點](./images/ecosystem-strategy-chapter-1-01.jpg)

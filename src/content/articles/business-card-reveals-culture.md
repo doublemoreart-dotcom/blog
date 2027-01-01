@@ -4,6 +4,7 @@ description: "若說成本控制是專業，合適的企業管理便是修養。
 date: 2020-06-06
 topic: 設計
 tags: [視覺設計, 消費與品牌]
+lead: center
 ---
 
 <figure>

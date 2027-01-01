@@ -4,6 +4,7 @@ description: "人類的邊界等同它的養份。"
 date: 2022-12-04
 topic: AI 與科技
 tags: [AI 應用, 媒體與內容]
+lead: center
 ---
 
 <figure>

@@ -4,6 +4,7 @@ description: "身體與疾病的機遇，正是人與脆弱間的拔河"
 date: 2022-07-25
 topic: 社會與商業
 tags: [台灣觀察]
+lead: center
 ---
 
 <figure>

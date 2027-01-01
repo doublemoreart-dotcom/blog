@@ -280,6 +280,19 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose img { display: block; max-width: 100%; height: auto; margin-inline: auto; border-radius: 8px; }
 /* 深色主圖會融進背景，用淡外框讓圓角看得出來。 */
 .prose img[data-lead], .prose .gallery:has(img[data-lead]) img { outline: 1px solid rgb(255 255 255 / 0.14); outline-offset: -1px; }
+/* 過高的主圖：固定 4:3，底部漸層淡出，點開看完整圖片。 */
+.prose .fold { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 8px; cursor: zoom-in; }
+.prose .fold img { width: 100%; height: 100%; object-fit: cover; object-position: top; outline: 0; }
+.prose .fold.center img { object-position: center; }
+.prose .fold::after { position: absolute; inset: 55% 0 0; background: linear-gradient(to bottom, transparent, var(--bg) 96%); content: ""; }
+.prose .fold span { position: absolute; z-index: 1; bottom: 1rem; left: 50%; padding: 0.45rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: rgb(7 16 15 / 0.85); color: var(--ink); font-size: 0.875rem; line-height: 1.5; white-space: nowrap; transform: translateX(-50%); }
+.prose .fold:hover span { border-color: var(--lime); color: var(--lime); }
+.viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 1rem; border: 0; background: rgb(4 9 8 / 0.94); cursor: zoom-out; }
+.viewer[open] { display: grid; place-items: center; }
+.viewer::backdrop { background: none; }
+.viewer img { display: block; max-width: 100%; max-height: calc(100dvh - 2rem); border-radius: 8px; }
+.viewer button { position: fixed; top: 1rem; right: 1rem; display: grid; width: 44px; height: 44px; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--ink); cursor: pointer; }
+html:has(.viewer[open]) { overflow: hidden; }
 .prose figure { margin: 2em 0; }
 .prose figure p { margin: 0; }
 .prose figcaption { margin-top: 0.7rem; color: var(--muted); font-size: 0.875rem; line-height: 1.6; text-align: center; }
@@ -295,6 +308,9 @@ h1, h2, h3, h4 { line-height: 1.35; }
 .prose .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 /* 橫式畫面截圖用寬版比例，避免裁掉左右內容。 */
 .prose .gallery.wide img { aspect-ratio: 16 / 9; }
+/* 漫畫、畫作等不適合裁切的圖，照原比例完整顯示。 */
+.prose .gallery.full p { align-items: start; }
+.prose .gallery.full img { height: auto; aspect-ratio: auto; }
 /* 參考來源：字級最小、顏色最暗，和內文分出層級。 */
 .prose .sources { margin-top: 2.5rem; color: var(--faint); font-size: 0.8125rem; line-height: 1.7; }
 .prose .sources :is(h2, h3) { margin: 1.4em 0 0.4em; color: inherit; font-size: inherit; }

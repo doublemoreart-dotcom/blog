@@ -4,6 +4,7 @@ description: "更多是與自己內在競爭的心理狀態吧。"
 date: 2021-07-25
 topic: 社會與商業
 tags: [媒體與內容]
+lead: center
 ---
 
 ![印有 Tokyo 2020 標誌的藍色紙扇，掛在白色洞洞板上](./images/tokyo-olympics-no-audience-01.jpg)

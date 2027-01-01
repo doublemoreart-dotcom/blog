@@ -4,6 +4,7 @@ description: "有人的地方必有一個虛空。"
 date: 2021-07-08
 topic: AI 與科技
 tags: [Web3]
+lead: center
 ---
 
 <figure>

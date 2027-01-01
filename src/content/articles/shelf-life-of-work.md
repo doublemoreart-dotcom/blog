@@ -4,6 +4,7 @@ description: "所有的工作結果都有其鑑賞期"
 date: 2023-06-27
 topic: 設計
 tags: [設計師職涯]
+lead: center
 ---
 
 <figure>

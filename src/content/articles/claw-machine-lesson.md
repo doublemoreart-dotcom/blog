@@ -4,6 +4,7 @@ description: "這是一個角度，只要坐下來，一定拿得出來。"
 date: 2020-12-15
 topic: 設計
 tags: [UX]
+lead: center
 ---
 
 ![夾娃娃機的取物洞口，旁邊是《航海王》公仔盒](./images/claw-machine-lesson-01.jpg)

@@ -4,6 +4,7 @@ description: "一個人對待團隊什麼態度，團隊就怎樣回應你。"
 date: 2019-12-04
 topic: 團隊與工作
 tags: [設計管理]
+lead: center
 ---
 
 <figure>

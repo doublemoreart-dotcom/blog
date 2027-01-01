@@ -22,7 +22,7 @@ trends.uxdesign.cc（連結已失效）
 > trends.uxdesign.cc（連結已失效）  
 > 原文來自 UX Collective 報告內容
 
-### ▘本篇重新分類成四大重點：
+## 本篇重新分類成四大重點：
 
 -   Planet（環境永續）
 -   People（人群關懷）
@@ -46,7 +46,7 @@ trends.uxdesign.cc（連結已失效）
 </figcaption>
 </figure>
 
-### \- 設計倫理與永續議題受到挑戰：
+### 設計倫理與永續議題受到挑戰：
 
 -   在追求商業成長的壓力下，許多企業的設計決策開始偏離對使用者與環境的關懷。過去強調的「以人為本、善待世界」的設計初心逐漸被數字指標掩蓋。
 -   例如，為了提高營收與使用率，黑暗模式（Dark Patterns，欺瞞性設計）層出不窮，逼使使用者做出不情願的選擇。
@@ -63,7 +63,7 @@ trends.uxdesign.cc（連結已失效）
 </figcaption>
 </figure>
 
-### <strong>\- 永續與責任設計的呼聲：</strong>
+### 永續與責任設計的呼聲：
 
 -   雖然「以地球為中心」進行永續設計的理念受到關注，但現實是多數公司尚未將環境永續當作設計績效指標。設計師逐漸意識到產品對環境與社會的影響，提倡減少濫用使用者注意力與資源，避免設計只追求短期商業利益而忽視長遠的社會責任。
 -   例如，有觀點指出現在的 UX 圈對使用者的關懷只停留在表面光環，實際上2024年大家直截了當地「用數據說話」，以成長數據壓過了有意義、有價值的體驗。這提醒我們在設計時應平衡商業與道德，將永續發展納入考量，打造對人類和地球友善的產品體驗。
@@ -85,7 +85,7 @@ trends.uxdesign.cc（連結已失效）
 </figcaption>
 </figure>
 
-### <strong>\- 同理心讓位於演算法：</strong>
+### 同理心讓位於演算法：
 
 -   使用者層面上，業界發現過度依賴數據與演算法，導致對人的同理與理解減少。高度個人化推薦和複雜演算法雖帶來精準體驗，但也可能將使用者困在同溫層並產生意料之外的負面影響。許多團隊甚至以 A/B 測試和數據結果取代使用者研究，讓「資料」代替設計師做決策。這種只看點擊率、不問使用者感受的風氣，導致產品漸漸「為機器而非為人」而設計。
 -   今年就有實例證明一味崇信數據可能誤導方向：Nike 因過度迷信「數位數據驅動」而犯下價值250億美元的決策失誤，說明忽視人性與脈絡的設計將付出巨大代價。設計趨勢因此強調重新找回對人的關注，在設計中注入同理心與人性考量，避免讓使用者沦為數據的附庸。
@@ -101,7 +101,7 @@ trends.uxdesign.cc（連結已失效）
 </figcaption>
 </figure>
 
-### <strong>\- 設計師生態與社群變遷：</strong>
+### 設計師生態與社群變遷：
 
 -   2024年對設計從業者而言挑戰重重。大環境經濟不穩使裁員成為揮之不去的陰影，許多設計師擔心工作不保，工作重心從追求卓越轉為求生存。在企業內部，設計團隊花大量時間周旋於會議和協調，為「利害關係人對齊」與平衡商業／用戶需求耗盡心力，反而沒有餘裕專注設計本身。
 -   為求自保，不少設計師開始經營個人品牌：在 LinkedIn 等社群媒體發表聳動的見解以博取曝光，彌補在工作中得不到的認可。然而這也造成線上討論氛圍兩極化，缺乏深入對話。有觀察指出設計圈的社群媒體充斥負能量，專業討論反而演變成「偷走彼此喜悅」的內耗。
@@ -125,7 +125,7 @@ AI 產品熱顯示出業界急於追風口而，但充斥市面的半成熟產�
 </figcaption>
 </figure>
 
-### <strong>\- AI 熱潮下的產品迷思：</strong>
+### AI 熱潮下的產品迷思：
 
 -   今年各種產品一窩蜂導入生成式 AI 功能，但許多功能其實尚未成熟就匆忙上線。結果就是大量「半成品」充斥市場 — from AI 軟體到硬體皆是如此。2024 年最著名的例子之一，是初創公司 Humane 推出的 AI 可穿戴裝置在大肆宣傳後上市，卻因體驗不佳而慘敗，媒體直呼其為 AI 裝置的巨大翻車案例。甚至連蘋果的新款 iPhone 也被揶揄缺乏“智慧”，因為並未搭載時下流行的生成式 AI 噱頭。
 -   這波 AI 產品熱顯示出業界急於追風口而忽略產品基本品質的現象：許多企業抱持著“快速失敗，快速學習”的心態推出未完成的功能，但充斥市面的半成熟產品反而損害了使用者信任，到處可見兌現不了承諾的服務。設計趨勢因此開始檢討這種「先開火再瞄準」的做法— 或許我們該在開發時就更審慎，確保產品基本到位再與用戶見面，而非事後再來修正。
@@ -141,7 +141,7 @@ AI 產品熱顯示出業界急於追風口而，但充斥市面的半成熟產�
 </figcaption>
 </figure>
 
-### <strong>\- 從體驗到博弈：</strong>
+### 從體驗到博弈：
 
 -   過去一年我們也看到許多數位產品設計從追求良好體驗轉向追求上癮式參與。為了榨取用戶注意力，有些產品體驗被故意設計得令人上癮甚至困惑，用戶流程優先考量點擊率而非清晰度。這類過度逐利的設計讓產品淪為「誘捕使用者的陷阱」而非實用工具，引發道德上的質疑。
 -   與此同時，大模型時代的來臨也引發產品形態的轉變：搜尋體驗因 AI 摻入而改觀（如 Google 的生成式搜尋讓使用者反而更難找到可信資訊），語言界面開始挑戰傳統 GUI 界面等等。
@@ -164,7 +164,7 @@ AI 產品熱顯示出業界急於追風口而，但充斥市面的半成熟產�
 </figcaption>
 </figure>
 
-### <strong>\- 設計流程的自動化變革：</strong>
+### 設計流程的自動化變革：
 
 -   隨著 AI 設計工具崛起，設計流程正在經歷根本轉變。我們愈來愈多地將設計工作交給演算法和自動化工具處理。例如，Figma 引入的生成式 AI 設計功能可以自動產生介面，Vercel、Canva 等平台也紛紛推出類似 AI 設計助手。雖然有人擔心這會讓設計師失業，也有人樂觀看待能提高效率，但不可否認的是：AI 工具正在改變「誰能設計、設計要花多久、以及設計價值幾何」的既有認知。
 -   隨著越來越多機械性的設計任務自動化，企業可能調整人力需求，將設計師角色轉向更策略或更創意的方向。設計師因此需要重新定位自身價值，培養 AI 無法取代的能力，例如系統性思考、創意發想和用戶洞察。
@@ -181,7 +181,7 @@ AI 產品熱顯示出業界急於追風口而，但充斥市面的半成熟產�
 </figcaption>
 </figure>
 
-### <strong>\- 協作文化與組織流程演進：</strong>
+### 協作文化與組織流程演進：
 
 -   另一方面，設計團隊的協作方式和職能分工也在改變。現在的設計師日常所花的時間，大部分已不再是繪製精美介面，而是花在溝通協調上：與 PM、開發、數據分析師反覆對齊需求，在會議中尋求共識。
 -   設計決策權從設計師轉移到了更複雜的利益網絡，包括資料驅動決策、高層意志等。這意味著傳統由設計師主導創意的流程被打破，設計師需要懂得在限制中協調，甚至學會 navigating 職場政治來推動設計方案。面對這些轉變，一些設計從業者開始探索新的角色定位：例如專注於設計系統策略的 Design Ops、結合業務戰略的設計領導、或專門研究資料與內容結構的“本體論主管”等未來職位。
@@ -196,9 +196,9 @@ End.
 
 <div class="sources">
 
-## 外部來源 **Works Cited**
+## 外部來源 Works Cited
 
-### **AI & design**
+### AI & design
 
 \[1\] [Introducing Figma AI](<https://www.figma.com/blog/introducing-figma-ai/>)  
 \[2\] [The story of Figma: living long enough as a hero to become a villain?](<https://uxdesign.cc/the-story-of-figma-living-long-enough-as-a-hero-to-become-a-villain-233e2a30b478>)  
@@ -214,7 +214,7 @@ End.
 \[12\] [Vercel AI](<https://vercel.com/ai>)  
 \[13\] [Canva Magic Design](<https://www.canva.com/magic-design/>)
 
-### **Growth & ethics**
+### Growth & ethics
 
 \[14\] [Ethics in times of growth design](<https://www.doc.cc/articles/ethics-in-times-of-growth-design>)  
 \[15\] [Product Design is overtaking UX](<https://uxdesign.cc/product-design-is-overtaking-ux-and-its-because-we-re-in-a-weak-economy-3f53d71a312>)  
@@ -226,7 +226,7 @@ End.
 \[21\] [(No) ethical design under capitalism](<https://fmjansen.com/posts/capitalism-and-design/>)  
 \[22\] [The aura of care in UX](<https://www.doc.cc/articles/the-aura-of-care-in-ux>)
 
-### **Empathy & care**
+### Empathy & care
 
 \[23\] [Nike’s $25B blunder shows us the limits of “data-driven”](<https://uxdesign.cc/nikes-25b-blunder-shows-us-the-limits-of-data-driven-ad30b6e3d938>)  
 \[24\] [What no one tells you about personalization](<https://uxdesign.cc/what-no-one-tells-you-about-personalization-150c9064ae8e?sk=8d55c3dca93e76a065bbf2f9ca35a47c>)  
@@ -238,7 +238,7 @@ End.
 \[30\] [Humane AI Pin review: not even close](<https://www.theverge.com/24126502/humane-ai-pin-review>)  
 \[31\] [‘This Is Going to Be Painful’: How a Bold A.I. Device Flopped](<https://www.nytimes.com/2024/06/06/technology/humane-ai-pin.html>)
 
-### **Career & industry**
+### Career & industry
 
 \[32\] [Talk about craft and quality is cheap and the buzzword of 2024.](<https://x.com/krispuckett/status/1821347093694271573>)  
 \[33\] [You don’t have to be stupid to work here, but it helps](<https://aeon.co/essays/you-don-t-have-to-be-stupid-to-work-here-but-it-helps>)  
@@ -252,7 +252,7 @@ End.
 \[41\] [The Great Tech Reset: Unpacking The Layoff Surge Of 2024](<https://www.forbes.com/sites/emilsayegh/2024/08/19/the-great-tech-reset-unpacking-the-layoff-surge-of-2024/>)  
 \[42\] [A comprehensive list of 2024 tech layoffs](<https://techcrunch.com/2024/09/12/tech-layoffs-2024-list/>)
 
-### **Education & community**
+### Education & community
 
 \[43\] [Hi, it’s me from 2 days ago: the death of the chronological internet](<https://www.fastcompany.com/91140587/chronological-internet-social-media-algorithm>)  
 \[44\] [‘Cesspool of AI crap’ or smash hit? LinkedIn’s AI-powered collaborative articles offer a sobering peek at the future of content](<https://fortune.com/2024/04/18/linkedin-microsoft-collaborative-articles-generative-ai-feedback-loop-user-backlash/>)  
@@ -260,7 +260,7 @@ End.
 \[46\] [An Announcement from the Board Regarding the Future of IxDA](<https://ixda.org/an-announcement-from-the-board-regarding-the-future-of-ixda/>)  
 \[47\] [I’m leaving the UX industry](<https://www.linkedin.com/posts/activity-7239687397918056448-4jAe?utm_source=share&utm_medium=member_desktop>)
 
-### **Change & opportunity**
+### Change & opportunity
 
 \[48\] [Five Future Roles for Designers](<https://jarango.com/2024/01/21/five-future-roles-for-designers/>)  
 \[49\] [UX design isn’t dead, you’re just confused](<https://uxdesign.cc/ux-design-isnt-dead-you-re-just-confused-b96e422e7b53>)  

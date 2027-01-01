@@ -4,6 +4,7 @@ description: "問題往往不在這詞彙上，而是誰先定義了她，並且
 date: 2022-10-26
 topic: 設計
 tags: [視覺設計, 台灣觀察]
+lead: center
 ---
 
 ![藍天下的台灣老公寓，弧形陽台與鐵窗層層堆疊](./images/aesthetics-noun-or-verb-01.jpg)

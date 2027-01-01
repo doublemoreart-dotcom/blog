@@ -10,11 +10,11 @@ tags: [AI 應用, 設計師職涯]
 
 <figure>
 
-![Democratizing Design with Figma’s Dylan Field — https://youtu.be/i2KEc-VBzCc?si=MitAuQu-dCWZFPAG](./images/dylan-field-democratizing-design-01.png)
+![Democratizing Design with Figma’s Dylan Field](./images/dylan-field-democratizing-design-01.png)
 
 <figcaption>
 
-Democratizing Design with Figma’s Dylan Field — [https://youtu.be/i2KEc-VBzCc?si=MitAuQu-dCWZFPAG](<https://youtu.be/i2KEc-VBzCc?si=MitAuQu-dCWZFPAG>)
+Democratizing Design with Figma’s Dylan Field — [YouTube](<https://youtu.be/i2KEc-VBzCc?si=MitAuQu-dCWZFPAG>)
 
 </figcaption>
 </figure>

@@ -4,6 +4,7 @@ description: "慢學，是透過節奏認識了自己的極限，才逐漸得到
 date: 2022-05-23
 topic: 團隊與工作
 tags: [設計師職涯]
+lead: center
 ---
 
 ![夜裡鐵皮圍籬窄巷中，一個人站在路燈下](./images/after-forty-01.jpg)

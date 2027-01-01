@@ -4,6 +4,7 @@ description: "設計不是美感而已，大多是資源取捨與利害關係人
 date: 2023-06-21
 topic: 團隊與工作
 tags: [設計管理, 視覺設計]
+lead: center
 ---
 
 <figure>

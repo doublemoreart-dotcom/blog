@@ -4,6 +4,7 @@ description: "外包裝是動作片，骨子裡卻是圍繞家庭價值。"
 date: 2022-08-10
 topic: 社會與商業
 tags: [影視]
+lead: center
 ---
 
 <figure>

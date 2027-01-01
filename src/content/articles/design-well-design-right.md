@@ -4,6 +4,7 @@ description: "把設計做好，是品質；做對的設計，是策略"
 date: 2024-04-23
 topic: 設計
 tags: [設計師職涯]
+lead: center
 ---
 
 <figure>

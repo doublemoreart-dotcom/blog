@@ -1,13 +1,54 @@
 ---
+import Icon from './Icon.astro';
+
+interface Props {
+  centered?: boolean;
+}
+const { centered = false } = Astro.props;
 // 開頭主圖一進頁面就看得到，改為優先載入；其餘圖片維持捲到才載入。
 const source = await Astro.slots.render('default');
 // 第一張圖就是主圖，加上標記供樣式使用。
 const html = source.replace('<img', '<img data-lead');
 const start = html.indexOf('<img');
-const intro = html.slice(0, start).replace(/<[^>]*>|\s/g, '');
+const before = html.slice(0, Math.max(start, 0));
+const intro = before.replace(/<[^>]*>|\s/g, '');
 // 前言太長時，圖片不在第一個畫面內，不需要搶先載入。
-const output = start >= 0 && intro.length <= 200
-  ? html.slice(0, start) + html.slice(start).replace('loading="lazy"', 'loading="eager" fetchpriority="high"')
+let output = start >= 0 && intro.length <= 200
+  ? before + html.slice(start).replace('loading="lazy"', 'loading="eager" fetchpriority="high"')
   : html;
+
+// 主圖太高會把內文擠出畫面：收成固定高度，點開才看完整圖片。沒有 JavaScript 時，連結直接打開圖檔。
+const lead = output.match(/<img data-lead[^>]*>/)?.[0] ?? '';
+const size = (name: string) => Number(lead.match(new RegExp(` ${name}="(\\d+)"`))?.[1]);
+const inGallery = before.lastIndexOf('class="gallery') > before.lastIndexOf('</div>');
+const folded = size('height') / size('width') > 0.8 && !inGallery;
+if (folded) {
+  const src = lead.match(/ src="([^"]+)"/)?.[1];
+  output = output.replace(lead, () => `<a class="fold${centered ? ' center' : ''}" href="${src}">${lead}<span>看完整圖片</span></a>`);
+}
 ---
 <div class="prose" set:html={output} />
+{folded && (
+  <dialog class="viewer" aria-label="完整圖片">
+    <button type="button" aria-label="關閉"><Icon name="close" /></button>
+  </dialog>
+)}
+
+<script>
+  const fold = document.querySelector<HTMLAnchorElement>('.fold');
+  const viewer = document.querySelector<HTMLDialogElement>('.viewer');
+  if (fold && viewer) {
+    const image = viewer.appendChild(new Image());
+    fold.setAttribute('aria-haspopup', 'dialog');
+    fold.addEventListener('click', (event) => {
+      // 保留「在新分頁開啟」的操作。
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      image.src = fold.href;
+      image.alt = fold.querySelector('img')!.alt;
+      viewer.showModal();
+    });
+    // 點任何地方都能關閉；Esc 由瀏覽器處理。
+    viewer.addEventListener('click', () => viewer.close());
+  }
+</script>

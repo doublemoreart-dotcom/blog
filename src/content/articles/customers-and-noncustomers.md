@@ -4,6 +4,7 @@ description: "以客戶視角來發現需求，別問對方想要什麼"
 date: 2024-10-22
 topic: 社會與商業
 tags: [消費與品牌]
+lead: center
 ---
 
 <figure>

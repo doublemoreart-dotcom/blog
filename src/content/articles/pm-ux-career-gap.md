@@ -4,6 +4,7 @@ description: "若不想造成職涯斷層，應要關注大環境與自己企業
 date: 2021-04-05
 topic: 團隊與工作
 tags: [設計師職涯]
+lead: center
 ---
 
 <figure>

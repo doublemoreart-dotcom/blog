@@ -4,6 +4,7 @@ description: "哪個階段需要解讀使用者，又是哪個階段要去做焦
 date: 2021-02-02
 topic: 設計
 tags: [UX, 活動筆記]
+lead: center
 ---
 
 ![分享會後的合照，臉部已模糊處理](./images/ux-and-data-01.jpg)

@@ -4,6 +4,7 @@ description: "披著寄生獸的表面，劇情裡皆是關於女性角色的覺
 date: 2025-07-11
 topic: 社會與商業
 tags: [影視]
+lead: center
 ---
 
 ![彩色插畫封面上的手寫字卡「寄生獸 灰色部隊」](./images/parasyte-the-grey-01.jpg)

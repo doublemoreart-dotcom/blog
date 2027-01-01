@@ -4,6 +4,7 @@ description: "原本的工具和底層知識仍是可用的，只在於你怎麼
 date: 2023-04-25
 topic: 團隊與工作
 tags: [活動筆記]
+lead: center
 ---
 
 ![講者站在寫著 Steal Me, Please 的簡報前](./images/agile-pilgrimage-01.jpg)
