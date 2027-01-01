@@ -4,6 +4,7 @@ description: "你想要投入卻不想沾染商業氣息，得到快樂卻難以
 date: 2021-12-10
 topic: 社會與商業
 tags: [媒體與內容]
+lead: center
 ---
 
 ![1%Maz 編輯室視覺：街景照片上的「百分之一有感雜誌」](./images/one-percent-maz-01.jpg)

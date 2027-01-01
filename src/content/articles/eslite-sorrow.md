@@ -4,6 +4,7 @@ description: "從原創辦人的價值敘事，正轉向著不可逆的商業敘
 date: 2025-10-31
 topic: 社會與商業
 tags: [消費與品牌]
+lead: center
 ---
 
 ![誠品線上 App 開啟時跳出的 1111 狂購盛典活動視窗](./images/eslite-sorrow-01.jpg)

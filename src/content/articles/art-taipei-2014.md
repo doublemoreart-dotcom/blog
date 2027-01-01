@@ -4,6 +4,7 @@ description: "從藝術市場、展場動線到收藏，記錄 2014 年台北國
 date: 2014-11-02
 topic: 社會與商業
 tags: [藝術, 活動筆記]
+lead: center
 ---
 
 ![展場裡的觀眾背影，前方有人在牆面上作畫](./images/art-taipei-2014-01.jpg)
@@ -75,7 +76,7 @@ ART TAIPEI，對於一般民眾倒像劉姥姥逛大觀園；你無須懂得藝�
 
 個人覺得今年的部分無特別突出。不過，身為一個觀眾也希望本地能像香港藝博的那樣國際化。特別推薦三張精選，分別為：（請見以下照片，但當時第三張忘記名稱！從缺！）。
 
-<div class="gallery">
+<div class="gallery full">
 
 ![畫作：披著彩色花朵的女子](./images/art-taipei-2014-05.jpg)
 ![畫作：綠色水面旁，一人抱著倒臥的人](./images/art-taipei-2014-06.jpg)

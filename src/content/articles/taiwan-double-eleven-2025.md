@@ -21,7 +21,7 @@ tags: [台灣觀察, 平台經濟]
 
 <figcaption>
 
-[https://trends.google.com.tw/trends/](<https://trends.google.com.tw/trends/>)
+[Google 搜尋趨勢](<https://trends.google.com.tw/trends/>)
 
 </figcaption>
 </figure>
@@ -67,12 +67,12 @@ tags: [台灣觀察, 平台經濟]
 
 <figure>
 
-![「大信任危機」強襲！人人都能用 AI，顧客憑什麼只信你、跟你買？３步驟「強勢突圍」來源：https://www.managertoday.com.tw/articles/view/71073?utm_source=copyshare©經理人](./images/taiwan-double-eleven-2025-03.png)
+![「大信任危機」強襲！人人都能用 AI，顧客憑什麼只信你、跟你買？３步驟「強勢突圍」來源：經理人](./images/taiwan-double-eleven-2025-03.png)
 
 <figcaption>
 
 「大信任危機」強襲！人人都能用 AI，顧客憑什麼只信你、跟你買？３步驟「強勢突圍」  
-來源：[https://www.managertoday.com.tw/articles/view/71073?utm\_source=copyshare](<https://www.managertoday.com.tw/articles/view/71073?utm_source=copyshare>)  
+來源：[經理人文章](<https://www.managertoday.com.tw/articles/view/71073?utm_source=copyshare>)  
 ©經理人
 
 </figcaption>

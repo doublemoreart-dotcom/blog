@@ -4,6 +4,7 @@ description: "當萬物皆可運算，藝術會變得極端，獨一無二與隨
 date: 2025-04-01
 topic: AI 與科技
 tags: [AI 應用, 視覺設計]
+lead: center
 ---
 
 <figure>

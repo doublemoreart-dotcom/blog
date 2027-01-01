@@ -4,6 +4,7 @@ description: "生命滋味是自己的，無法取代。"
 date: 2018-09-17
 topic: 社會與商業
 tags: [媒體與內容]
+lead: center
 ---
 
 <figure>

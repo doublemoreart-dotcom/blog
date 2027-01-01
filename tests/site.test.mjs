@@ -168,3 +168,21 @@ test('列表先顯示最新 20 篇，其餘等讀者按「繼續顯示」', () =
     assert.equal(Boolean(hidden), entries.length <= 20, `${page}：「繼續顯示」的顯示狀態不符`);
   }
 });
+
+test('過高的主圖收成固定高度，並能打開完整圖片', () => {
+  let folded = 0;
+  for (const page of pages) {
+    const html = read(page);
+    const image = html.match(/<img data-lead[^>]*>/)?.[0];
+    if (!image) continue;
+    const [width, height] = ['width', 'height'].map((name) => Number(image.match(new RegExp(` ${name}="(\\d+)"`))[1]));
+    const src = image.match(/ src="([^"]+)"/)[1];
+    const before = html.slice(0, html.indexOf(image));
+    const inGallery = before.lastIndexOf('class="gallery') > before.lastIndexOf('</div>');
+    const expected = height / width > 0.8 && !inGallery;
+    assert.equal(new RegExp(`<a class="fold(?: center)?" href="${src}">$`).test(before), expected, `${page}：主圖高度處理不正確`);
+    assert.equal(html.includes('<dialog class="viewer"'), expected, `${page}：彈出視窗不正確`);
+    if (expected) folded += 1;
+  }
+  assert.ok(folded > 0);
+});

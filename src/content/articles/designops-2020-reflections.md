@@ -4,6 +4,7 @@ description: "誠實面對弱項，打出長板優勢，同時想盡辦法迭代
 date: 2020-08-31
 topic: 團隊與工作
 tags: [設計管理, 活動筆記]
+lead: center
 ---
 
 ![2020 DesignOps 設計營運實務研討現場，從觀眾席望向舞台](./images/designops-2020-reflections-01.jpg)

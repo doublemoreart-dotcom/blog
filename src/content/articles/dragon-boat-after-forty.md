@@ -4,6 +4,7 @@ description: "沒有預期的人生，卻獲取未知的勇氣。"
 date: 2023-08-01
 topic: 團隊與工作
 tags: [台灣觀察]
+lead: center
 ---
 
 ![龍舟隊在「仲夏臺北 同舟一心」布條前合影，臉部已模糊處理](./images/dragon-boat-after-forty-01.jpg)

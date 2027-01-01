@@ -32,7 +32,7 @@ tags: [AI 應用]
    僅僅是坐在那裡，就在眼前匯流\
    轉述、創造另一個濃縮後的我們
 
-<div class="gallery">
+<div class="gallery full">
 
 ![AI 生成的四格漫畫，水墨風](./images/four-writings-of-ai-02.jpg)
 ![AI 生成的四格漫畫，霓虹賽博風](./images/four-writings-of-ai-03.jpg)

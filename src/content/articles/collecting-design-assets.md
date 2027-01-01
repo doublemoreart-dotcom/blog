@@ -4,6 +4,7 @@ description: "如何掌握推進原則＆如何收納整理經驗"
 date: 2022-04-21
 topic: 團隊與工作
 tags: [設計管理]
+lead: center
 ---
 
 <figure>

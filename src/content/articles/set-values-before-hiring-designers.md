@@ -4,6 +4,7 @@ description: "視覺設計與 UIUX 設計，偶有交集卻又各為主題。"
 date: 2022-02-11
 topic: 設計
 tags: [設計管理, 設計師職涯]
+lead: center
 ---
 
 <figure>

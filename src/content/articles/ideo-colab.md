@@ -8,7 +8,7 @@ tags: [Web3]
 
 ![IDEO CoLab 網站首頁，標題為 IDEO's collaborative future lab](./images/ideo-colab-01.png)
 
-發現 #IDEOCoLab 近年成長與曝光快速\
+發現 IDEO CoLab 近年成長與曝光快速\
 很早就開始佈局設計與區塊鏈之間的連結\
 讓人聯想身處台灣的我們\
 所謂的設計產業仍停留在製造\
@@ -19,14 +19,14 @@ tags: [Web3]
 不應該只有某些設計或是技術獨有\
 而是每個人對於大環境的感知與渴望升級的能力？\
 當然，對應未來，本就是一件極度困難的事\
-疫情持續性的特徵，反應了 #黑天鵝 常態\
-我們，只能持續升級自己的 #反脆弱
+疫情持續性的特徵，反應了黑天鵝常態\
+我們，只能持續升級自己的反脆弱
 
 個人小感想：\
-#近期涉入 NFT 研究越深\
-#發現所知遠遠不足以應付未來\
-#有些新知識體系是跳出解決問題\
-#比如有科幻感的推測設計
+近期涉入 NFT 研究越深\
+發現所知遠遠不足以應付未來\
+有些新知識體系是跳出解決問題\
+比如有科幻感的推測設計
 
 ---
 
@@ -51,9 +51,9 @@ IDEO CoLab 基本上驅動模式\
 台灣應沒有像 IDEO 這樣子類型的量體\
 可能有？但我現階段似乎沒有找到\
 想像組織內必須涵蓋數位思維\
-與目標來 #共創 或成立 #設計孵化器\
+與目標來共創或成立設計孵化器\
 及擁有 VC 的領投資源\
-以設計師的角度來看 #台灣設計研究院 的能量\
+以設計師的角度來看台灣設計研究院的能量\
 仍是數位化不足和特有數位領域的專家缺乏\
 很難透過設計的角度去驅動如區塊鏈等\
 這類非常未知與未來應用的題目\
@@ -62,18 +62,18 @@ IDEO CoLab 基本上驅動模式\
 
 ⇀
 
-① IDEO CoLab\
-② IDEO CoLab Ventures\
-③ IDEO’s Startup Studio\
-④ IDEO Founder Collective\
-⑤ Venture Collective
+1. IDEO CoLab
+2. IDEO CoLab Ventures
+3. IDEO’s Startup Studio
+4. IDEO Founder Collective
+5. Venture Collective
 
 ---
 
-IDEO CoLab 早於2019年，與 #Amazon、#Deloitte、#Messari 等公司跨界聯合組成 #區塊鏈加速器：Startup Studio。
+IDEO CoLab 早於2019年，與 Amazon、Deloitte、Messari 等公司跨界聯合組成區塊鏈加速器：Startup Studio。
 
 新聞補充：\
-「從2015年起，IDEO 已經合作開發了30多個區塊鏈協議，共同創建了12個、投資了9個新興創業公司，此外，該公司計劃每年投資大約12個新的區塊鏈計劃。」－ 摘自 #鏈新聞
+「從2015年起，IDEO 已經合作開發了30多個區塊鏈協議，共同創建了12個、投資了9個新興創業公司，此外，該公司計劃每年投資大約12個新的區塊鏈計劃。」－ 摘自鏈新聞
 
 ⇀
 
@@ -87,7 +87,7 @@ IDEO CoLab 早於2019年，與 #Amazon、#Deloitte、#Messari 等公司跨界聯
 
 <div class="sources">
 
-以上來源 #鏈聞\
+以上來源鏈聞\
 [https://www.ideocolab.com/](<https://www.ideocolab.com/>)
 
 </div>

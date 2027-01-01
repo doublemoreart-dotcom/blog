@@ -4,6 +4,7 @@ description: "工作有時也是一本形而上學"
 date: 2021-01-13
 topic: 團隊與工作
 tags: [設計管理]
+lead: center
 ---
 
 ![辦公桌上坐著一隻橘貓，身後是電腦螢幕](./images/team-and-peanuts-01.jpg)

@@ -4,6 +4,7 @@ description: "生命，就是經常性的，自己與自己拔著河。"
 date: 2021-02-17
 topic: 社會與商業
 tags: [影視, 台灣觀察]
+lead: center
 ---
 
 <figure>

@@ -4,6 +4,7 @@ description: "很殘酷但持續發生中。"
 date: 2023-08-22
 topic: AI 與科技
 tags: [AI 應用, 設計師職涯]
+lead: center
 ---
 
 <figure>

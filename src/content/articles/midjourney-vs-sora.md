@@ -4,6 +4,7 @@ description: "想要追求精確，就要承受訓練時間；想要享受驚喜
 date: 2025-04-19
 topic: AI 與科技
 tags: [AI 應用]
+lead: center
 ---
 
 ![AI 生成圖像：戴墨鏡、叼著菸的人物，被做成一張撲克牌](./images/midjourney-vs-sora-01.jpg)

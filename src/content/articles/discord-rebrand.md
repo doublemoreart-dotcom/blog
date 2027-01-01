@@ -31,9 +31,8 @@ Discord 這次的品牌改版是面向大眾市場做溝通，找到老牌互動
 Discord 本身獨具特性的產品視覺，因應面向遊戲平台的種種因素，在 UI 調性已非常鮮明，經過 AKQA 接手微調，同時加入了 IP 化元素，透過 AKQA 擅長的動態創意，將"點"這件事情放入品牌動態系統做出了定義，也讓 Discord 瞬間擁有面向大眾溝通：更好的設計原則，運用於社群到實體場域間。
 
 實體案例請參考～\
-https://www.behance.net/gallery/149619231/Discord-Brand-Design-System-Guidelines
+[Discord Brand Design System Guidelines](https://www.behance.net/gallery/149619231/Discord-Brand-Design-System-Guidelines)
 
 ---
 
-微軟求親也不賣：成立七年、市值147億美元的遊戲社群平台 Discord，如何改寫社群網站規則？\
-https://www.thenewslens.com/article/173403
+[微軟求親也不賣：成立七年、市值147億美元的遊戲社群平台 Discord，如何改寫社群網站規則？](https://www.thenewslens.com/article/173403)

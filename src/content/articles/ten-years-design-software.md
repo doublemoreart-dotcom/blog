@@ -4,6 +4,7 @@ description: "真能一路備份下來的內容，是最昂貴的記憶。"
 date: 2023-10-31
 topic: 設計
 tags: [視覺設計]
+lead: center
 ---
 
 <figure>

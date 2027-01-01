@@ -37,7 +37,7 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
       <Share url={pageUrl} title={title} />
     </header>
     <div class="article-body">
-      <Prose><Content /></Prose>
+      <Prose centered={article.data.lead === 'center'}><Content /></Prose>
       <Share url={pageUrl} title={title} native />
       <MoreArticles article={article} />
       <p class="back"><a href={base}><Icon name="arrow_back" />所有文章</a></p>

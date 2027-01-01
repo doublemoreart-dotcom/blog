@@ -4,6 +4,7 @@ description: "世界的底層邏輯適用灰度認知。"
 date: 2023-08-22
 topic: 設計
 tags: [UX]
+lead: center
 ---
 
 <figure>

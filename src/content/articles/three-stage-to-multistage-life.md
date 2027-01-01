@@ -54,6 +54,6 @@ tags: [設計師職涯]
 
 <div class="sources">
 
-Source : https://twitter.com/mitsmr/status/1532924606071316486/photo/1
+Source : [MIT Sloan Management Review 的貼文](https://twitter.com/mitsmr/status/1532924606071316486/photo/1)
 
 </div>

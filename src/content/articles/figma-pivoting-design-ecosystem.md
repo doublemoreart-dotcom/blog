@@ -4,6 +4,7 @@ description: "深度是 Figma 的優勢也是弱項"
 date: 2021-06-06
 topic: 設計
 tags: [視覺設計, 平台經濟]
+lead: center
 ---
 
 <figure>

@@ -4,6 +4,7 @@ description: "所有設計類型，都無法脫離流程制定。"
 date: 2023-07-02
 topic: 設計
 tags: [設計管理, 視覺設計]
+lead: center
 ---
 
 <figure>

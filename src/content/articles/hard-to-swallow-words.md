@@ -4,6 +4,7 @@ description: "時間，終究是最貴的無形資源。"
 date: 2023-08-20
 topic: 社會與商業
 tags: [媒體與內容]
+lead: center
 ---
 
 <figure>

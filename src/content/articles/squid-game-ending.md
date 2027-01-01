@@ -4,6 +4,7 @@ description: "真實人生是，夢醒時分總在瞬間發生。"
 date: 2025-07-04
 topic: 社會與商業
 tags: [影視]
+lead: center
 ---
 
 ![毛筆字反覆書寫的「魷魚遊戲」](./images/squid-game-ending-01.jpg)

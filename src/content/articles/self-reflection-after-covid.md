@@ -4,6 +4,7 @@ description: "不要被知識焦慮牽引，而是重新找回獲得知識的喜
 date: 2022-08-03
 topic: 團隊與工作
 tags: [設計師職涯]
+lead: center
 ---
 
 <figure>

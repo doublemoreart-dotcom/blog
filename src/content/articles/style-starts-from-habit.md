@@ -4,6 +4,7 @@ description: "好的習慣，成就細節；一個人的工作習慣，等於創
 date: 2021-04-07
 topic: 設計
 tags: [活動筆記, 視覺設計]
+lead: center
 ---
 
 ![分享會後的合照，人物臉部已模糊處理](./images/style-starts-from-habit-01.jpg)

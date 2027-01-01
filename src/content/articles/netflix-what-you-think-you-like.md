@@ -4,6 +4,7 @@ description: "你以為的喜好、你以為的驚喜，可能不知不覺影響
 date: 2021-06-29
 topic: AI 與科技
 tags: [媒體與內容, UX]
+lead: center
 ---
 
 <figure>

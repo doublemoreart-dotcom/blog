@@ -4,6 +4,7 @@ description: "今天進統一超商採買午餐，大概一口氣把 BUG 都踩�
 date: 2021-05-17
 topic: 設計
 tags: [UX, 台灣觀察]
+lead: center
 ---
 
 <figure>

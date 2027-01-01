@@ -30,7 +30,7 @@ OpenAI 發布最新的 Sora，該官網釋出的生成影片著實令人驚艷�
 
 > A stylish woman walks down a Tokyo street filled with warm glowing neon and animated city signage. She wears a black leather jacket, a long red dress, and black boots, and carries a black purse. She wears sunglasses and red lipstick. She walks confidently and casually. The street is damp and reflective, creating a mirror effect of the colorful lights. Many pedestrians walk about.
 
-<div class="gallery">
+<div class="gallery full">
 
 ![同一段 Prompt 的 Midjourney 生成圖，第 2 張](./images/sora-prompt-in-midjourney-02.jpg)
 ![同一段 Prompt 的 Midjourney 生成圖，第 3 張](./images/sora-prompt-in-midjourney-03.jpg)

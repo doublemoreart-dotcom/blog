@@ -4,6 +4,7 @@ description: "談美不只是視覺，而是五感經驗的累積，也是對生
 date: 2022-06-22
 topic: 設計
 tags: [視覺設計]
+lead: center
 ---
 
 ![美術用品社貨架上的水彩顏料與色票](./images/beauty-happens-randomly-01.jpg)

@@ -4,6 +4,7 @@ description: "人透過貨幣作為媒介，產生具體行為，並引發人與
 date: 2021-03-13
 topic: 設計
 tags: [活動筆記, UX]
+lead: center
 ---
 
 ![分享會後的合照，人物臉部已模糊處理](./images/financial-ux-01.jpg)
